@@ -320,7 +320,8 @@ Utiliser le template `templates/liasse-fiscale-2033.md` pour préparer :
 **Vérification croisée** :
 - 2033-A actif = 2033-A passif
 - 2033-B bénéfice ou perte (ligne 310) = 2033-A résultat de l'exercice (ligne 136)
-- 2033-C valeurs fin = 2033-A immobilisations brutes
+- 2033-C valeurs fin (case 496, immobilisations financières comprises) = 2033-A immobilisations brutes (010 + 014 + 028 + 040)
+- Option pour le report en arrière d'un déficit (IS) : ligne 356 de la 2033-B
 - 2065 résultat fiscal cohérent avec 2033-B + réintégrations
 
 ### Étape 12 : Documents de dépôt

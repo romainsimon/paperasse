@@ -91,14 +91,19 @@ Numéros de ligne du formulaire n° 2033-A-SD (millésime 2026). Pour l'actif : 
 | Ligne | Libellé | Montant |
 |---|---|---:|
 | 120 | Capital social ou individuel | |
+| 124 | Écarts de réévaluation | |
 | 126 | Réserve légale | |
+| 130 | Réserves réglementées | |
 | 132 | Autres réserves | |
 | 134 | Report à nouveau | |
 | 136 | Résultat de l'exercice | |
+| 137 | Subventions d'investissement | |
+| 140 | Provisions réglementées | |
 | 142 | Total I (capitaux propres) | |
 | | | |
 | 154 | Total II (provisions pour risques et charges) | |
 | 156 | Emprunts et dettes assimilées | |
+| 164 | Avances et acomptes reçus sur commandes en cours (4191) | |
 | 166 | Fournisseurs et comptes rattachés | |
 | 172 | Dettes fiscales et sociales (dont TVA : case 169) | |
 | 173 | Comptes courants d'associés | |
@@ -164,6 +169,7 @@ Numéros de ligne du formulaire n° 2033-B-SD (millésime 2026). Les sous-totaux
 | 330 | Divers à réintégrer | |
 | 350 | Divers à déduire | |
 | 352 / 354 | Résultat fiscal avant imputation des déficits antérieurs : bénéfice (col. 1) ou déficit (col. 2) | |
+| 356 | Déficit de l'exercice reporté en arrière (option de l'art. 220 quinquies CGI, IS uniquement ; limité au bénéfice de l'exercice précédent et à 1 000 000 €) | |
 | 360 | Déficits antérieurs imputés sur le résultat (entreprises à l'IS uniquement) | |
 | 370 / 372 | **Résultat fiscal après imputation des déficits** : bénéfice (col. 1) ou déficit (col. 2) | |
 
@@ -173,20 +179,25 @@ Numéros de ligne du formulaire n° 2033-B-SD (millésime 2026). Les sous-totaux
 
 ### Tableau des immobilisations
 
-| Libellé | Valeur début | Acquisitions | Cessions | Valeur fin |
-|---|---:|---:|---:|---:|
-| Immo. incorporelles | | | | |
-| Immo. corporelles | | | | |
-| dont matériel informatique | | | | |
-| **Total** | | | | |
+Numéros de case du formulaire n° 2033-C-SD (millésime 2026) : valeur début / augmentations / diminutions / valeur fin.
+
+| Cases | Libellé | Valeur début | Acquisitions | Cessions | Valeur fin |
+|---|---|---:|---:|---:|---:|
+| 400 à 416 | Immo. incorporelles | | | | |
+| 420 à 476 | Immo. corporelles | | | | |
+| | dont matériel informatique | | | | |
+| 480 / 482 / 484 / 486 | Immo. financières (dépôts et cautionnements, titres) | | | | |
+| 490 / 492 / 494 / 496 | **Total** | | | | |
 
 ### Tableau des amortissements
 
-| Libellé | Cumul début | Dotation | Reprises (cessions) | Cumul fin |
-|---|---:|---:|---:|---:|
-| Immo. incorporelles | | | | |
-| Immo. corporelles | | | | |
-| **Total** | | | | |
+Les immobilisations financières ne s'amortissent pas : leurs dépréciations vont au 2033-D.
+
+| Cases | Libellé | Cumul début | Dotation | Reprises (cessions) | Cumul fin |
+|---|---|---:|---:|---:|---:|
+| 495 à 506 | Immo. incorporelles | | | | |
+| 510 à 566 | Immo. corporelles | | | | |
+| 570 / 572 / 574 / 576 | **Total** | | | | |
 
 ---
 
@@ -207,6 +218,8 @@ Numéros de ligne du formulaire n° 2033-B-SD (millésime 2026). Les sous-totaux
 | | | | |
 | **Total** | | | |
 
+Le déficit reporté en arrière (2033-B, ligne 356) ne s'ajoute pas aux déficits reportables en avant.
+
 ---
 
 ## 2033-E — Valeur ajoutée (si chiffre d'affaires > 152 500 € HT)
@@ -220,8 +233,11 @@ Les tableaux n° 2033-F-SD (composition du capital) et 2033-G-SD (filiales et pa
 ## Vérification
 
 - [ ] 2033-A actif = 2033-A passif
+- [ ] 2033-A Total I (142) = 120 + 124 + 126 + 130 + 132 + 134 + 136 + 137 + 140
+- [ ] 2033-A Total III (176) = 156 + 164 + 166 + 172 + 173 + 175 + 174
 - [ ] 2033-B bénéfice ou perte (ligne 310) = 2033-A résultat de l'exercice (ligne 136)
-- [ ] 2033-C valeur fin = 2033-A immobilisations brutes
-- [ ] 2033-C amort. fin = 2033-A amortissements
+- [ ] 2033-B ligne 356 ≤ déficit de la ligne 354 (et 0 pour une entreprise à l'IR)
+- [ ] 2033-C valeur fin (496) = 2033-A immobilisations brutes (010 + 014 + 028 + 040)
+- [ ] 2033-C amort. fin (576) + 2033-D dépréciations sur immobilisations (636) = 2033-A amortissements et provisions (012 + 016 + 030 + 042)
 - [ ] 2065 résultat fiscal cohérent avec 2033-B + réintégrations/déductions
 - [ ] IS calculé = 2065 case 7

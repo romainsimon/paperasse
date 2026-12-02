@@ -373,7 +373,7 @@ Pour un exercice clos le 31/12 :
 ### Franchise TVA
 
 - Pas de TVA collectée ni déductible
-- Seuil : 36 800 EUR pour les services (2025), 37 500 EUR (2026)
+- Seuil : 37 500 EUR pour les services (tolérance 41 250 EUR)
 - Surveiller le CA cumulé mois par mois
 - Si dépassement : obligation de collecte à partir de la date de dépassement
 

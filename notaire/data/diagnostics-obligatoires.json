@@ -18,7 +18,7 @@
         "realise_2018-01-01_a_2021-06-30": "valable jusqu'au 2024-12-31",
         "realise_depuis_2021-07-01": "10 ans"
       },
-      "note_validite": "Les DPE réalisés avant le 1er juillet 2021 (ancienne méthode) ne sont plus valables depuis le 1er janvier 2025 au plus tard : à refaire avant une vente ou une mise en location, même s'ils ont moins de 10 ans.",
+      "note_validite": "validite_dpe_anciens vaut pour la France métropolitaine : les DPE réalisés avant le 1er juillet 2021 (ancienne méthode) n'y sont plus valables depuis le 1er janvier 2025 au plus tard, à refaire avant une vente ou une mise en location, même s'ils ont moins de 10 ans. Cette péremption anticipée ne s'applique pas outre-mer : en Guadeloupe, le DPEG d'un bâtiment existant vaut 10 ans à compter de son émission, 3 ans pour le neuf (délibération du conseil régional du 31 octobre 2019, art. 27).",
       "base_legale": "Art. L126-26 CCH",
       "sanctions": "Annulation de la vente ou diminution du prix possible si absent",
       "classe_interdiction_location": {
@@ -142,7 +142,8 @@
       "calendrier_outre_mer": {
         "F_et_G": "2024-07-01",
         "E": "2028-01-01"
-      }
+      },
+      "note_outre_mer": "Le contenu de l'audit n'est défini que pour la France métropolitaine (arrêté du 4 mai 2022, art. 1). Avant de présenter l'audit comme pièce exigible pour une vente en Guadeloupe, en Martinique, en Guyane, à La Réunion ou à Mayotte, vérifier qu'un arrêté fixant son contenu outre-mer est paru : l'ANIL indique l'obligation reportée tant que ce texte n'est pas publié."
     }
   ],
   "resume_conditions": {

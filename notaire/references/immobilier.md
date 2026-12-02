@@ -89,7 +89,7 @@ Le Dossier de Diagnostic Technique (DDT) doit être annexé à la promesse de ve
 
 | Diagnostic | Condition | Validité | Base légale |
 |-----------|-----------|---------|-------------|
-| **DPE** (Performance énergétique) | Toujours | 10 ans, sauf DPE réalisés avant le 01/07/2021 (voir ci-dessous) | art. L126-26 CCH |
+| **DPE** (Performance énergétique) | Toujours | 10 ans, sauf DPE réalisés avant le 01/07/2021 en métropole (voir ci-dessous) | art. L126-26 CCH |
 | **ERP** (État des Risques et Pollutions) | Zone à risques | 6 mois | art. L125-5 C. env. |
 | **Loi Carrez** | Lots de copropriété | Illimitée | Loi n°96-1107 du 18/12/1996 |
 
@@ -97,7 +97,7 @@ Le Dossier de Diagnostic Technique (DDT) doit être annexé à la promesse de ve
 
 | Diagnostic | Condition | Validité | Base légale |
 |-----------|-----------|---------|-------------|
-| **Audit énergétique** | Maisons individuelles et immeubles en monopropriété DPE E, F ou G (D à partir du 01/01/2034) ; outre-mer : F ou G (E à partir du 01/01/2028) | 5 ans | art. L126-28-1 CCH |
+| **Audit énergétique** | Maisons individuelles et immeubles en monopropriété DPE E, F ou G (D à partir du 01/01/2034) ; outre-mer : F ou G (E à partir du 01/01/2028), sous réserve de la parution d'un arrêté fixant le contenu de l'audit outre-mer | 5 ans | art. L126-28-1 CCH |
 | **Amiante** (DAPP) | Permis avant 01/07/1997 | Illimitée si négatif | art. R1334-14 CSP |
 | **Plomb** (CREP) | Construction avant 01/01/1949 | Illimitée si négatif, 1 an si positif | art. L1334-5 CSP |
 | **Électricité** | Installation > 15 ans | 3 ans | art. L134-7 CCH |
@@ -107,7 +107,7 @@ Le Dossier de Diagnostic Technique (DDT) doit être annexé à la promesse de ve
 | **Bruit** | Proximité aéroport (zone PEB) | Informatif | art. L112-11 C. urb. |
 | **Mérule** | Zone déclarée par arrêté préfectoral | Informatif | art. L133-8 CCH |
 
-### Validité des DPE réalisés avant le 1er juillet 2021
+### Validité des DPE réalisés avant le 1er juillet 2021 (France métropolitaine)
 
 | DPE réalisé | Validité |
 |-------------|----------|
@@ -116,6 +116,10 @@ Le Dossier de Diagnostic Technique (DDT) doit être annexé à la promesse de ve
 | Depuis le 1er juillet 2021 | 10 ans |
 
 Un DPE de 2019 ou de 2020 a moins de dix ans mais n'est plus valable : il faut le refaire avant la promesse de vente.
+
+Cette péremption anticipée ne vaut pas outre-mer. En Guadeloupe, le DPEG d'un bâtiment existant vaut 10 ans à compter de son émission (3 ans pour le neuf) : délibération du conseil régional du 31 octobre 2019, art. 27.
+
+**Audit énergétique outre-mer** : le contenu de l'audit n'est défini que pour la France métropolitaine (arrêté du 4 mai 2022, art. 1). Vérifier qu'un arrêté outre-mer est paru avant de présenter l'audit comme exigible ; l'ANIL indique l'obligation reportée dans l'attente de ce texte.
 
 ### Passoires thermiques (interdiction de location)
 

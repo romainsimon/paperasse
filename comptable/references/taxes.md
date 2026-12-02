@@ -125,9 +125,21 @@ Revalorisation de +0,9% par rapport à 2025.
 
 **Base:** Valeur locative des biens passibles de taxe foncière.
 
-**Cotisation minimum:** Fixée par la commune (entre 237 € et 7 349 € selon CA).
+**Cotisation minimum:** due quand la base de l'établissement principal est inférieure à une base minimum, fixée par la commune ou l'EPCI dans un barème par tranche de chiffre d'affaires ou de recettes HT (art. 1647 D, I, 1 CGI, barème en vigueur depuis le 01/07/2026, décret n° 2026-562 du 29/06/2026). Les montants sont des **bases**, pas des cotisations : la cotisation est cette base multipliée par le taux local.
+
+| CA ou recettes HT de la période de référence | Base minimum |
+|---|---|
+| ≤ 10 000 € | 250 à 597 € |
+| > 10 000 et ≤ 32 600 € | 250 à 1 194 € |
+| > 32 600 et ≤ 100 000 € | 250 à 2 509 € |
+| > 100 000 et ≤ 250 000 € | 250 à 4 183 € |
+| > 250 000 et ≤ 500 000 € | 250 à 5 974 € |
+| > 500 000 € | 250 à 7 769 € |
+
+Si la période de référence ne fait pas douze mois, le CA ou les recettes sont ramenés ou portés à douze mois (art. 1647 D, I, 1 ; BOI-IF-CFE-20-20-40-10 § 170). Exemple : 3 000 € HT sur une période de six mois = 6 000 € annualisés, donc pas d'exonération au titre du seuil de 5 000 €.
 
 **Exonérations:**
+- Chiffre d'affaires ou recettes hors taxes de la période de référence ≤ 5 000 € : exonération de cotisation minimum (art. 1647 D, I, 1, 3e alinéa CGI ; BOI-IF-CFE-20-20-40-10 § 133 et 170), depuis les impositions de 2019, sous réserve du règlement de minimis (UE) 2023/2831. Cas courant du loueur en meublé ou du micro-entrepreneur à faibles recettes
 - Première année de création
 - Artisans (sous conditions)
 - Certaines zones (ZRR, ZFU, QPV)

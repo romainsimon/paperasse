@@ -534,6 +534,7 @@ function testCompteResultatRubriques() {
     "606000": { debit: 1000, credit: 0 },
     "661000": { debit: 50, credit: 0 },
     "671000": { debit: 30, credit: 0 },
+    "691000": { debit: 300, credit: 0 },
     "695000": { debit: 1500, credit: 0 },
   }, FIXTURE_COMPANY, {});
   assert.strictEqual(plSection(r.md, "706000"), "I. PRODUITS D'EXPLOITATION");
@@ -542,13 +543,15 @@ function testCompteResultatRubriques() {
   assert.strictEqual(plSection(r.md, "661000"), "IV. CHARGES FINANCIERES");
   assert.strictEqual(plSection(r.md, "778000"), "V. PRODUITS EXCEPTIONNELS");
   assert.strictEqual(plSection(r.md, "671000"), "VI. CHARGES EXCEPTIONNELLES");
-  assert.strictEqual(plSection(r.md, "695000"), "VII. IMPOTS SUR LES BENEFICES");
+  assert.strictEqual(plSection(r.md, "691000"), "VII. PARTICIPATION DES SALARIES AUX RESULTATS");
+  assert.strictEqual(plSection(r.md, "695000"), "VIII. IMPOTS SUR LES BENEFICES");
   assert.strictEqual(r.resultatExploitation, 9000);
   assert.strictEqual(r.resultatFinancier, 950);
   assert.strictEqual(r.resultatCourant, 9950);
   assert.strictEqual(r.resultatExceptionnel, 170);
+  assert.strictEqual(r.participation, 300);
   assert.strictEqual(r.isAmount, 1500);
-  assert.strictEqual(r.resultatNet, 8620);
+  assert.strictEqual(r.resultatNet, 8320);
 }
 
 function testCompteResultatDotationsReprises() {

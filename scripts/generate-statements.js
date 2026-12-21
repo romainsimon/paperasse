@@ -118,6 +118,7 @@ function sumAccountsStartingWith(accounts, prefix) {
 function rubriqueResultat(acct) {
   if (/^(66|686|76|786|796)/.test(acct)) return 'financier';
   if (/^(67|687|77|787|797)/.test(acct)) return 'exceptionnel';
+  if (acct.startsWith('691')) return 'participation';
   if (acct.startsWith('69')) return 'impot';
   return 'exploitation';
 }
@@ -251,11 +252,12 @@ function generatePL(accounts, company, pcgNames) {
   const chargesFinancieres = section('IV. CHARGES FINANCIERES', class6, 'financier', false);
   const produitsExceptionnels = section('V. PRODUITS EXCEPTIONNELS', class7, 'exceptionnel', true);
   const chargesExceptionnelles = section('VI. CHARGES EXCEPTIONNELLES', class6, 'exceptionnel', false);
-  const isAmount = section('VII. IMPOTS SUR LES BENEFICES', class6, 'impot', false);
+  const participation = section('VII. PARTICIPATION DES SALARIES AUX RESULTATS', class6, 'participation', false);
+  const isAmount = section('VIII. IMPOTS SUR LES BENEFICES', class6, 'impot', false);
 
   // --- RESULTAT ---
   const totalProduits = round2(produitsExploitation + produitsFinanciers + produitsExceptionnels);
-  const totalCharges = round2(chargesExploitation + chargesFinancieres + chargesExceptionnelles + isAmount);
+  const totalCharges = round2(chargesExploitation + chargesFinancieres + chargesExceptionnelles + participation + isAmount);
   const resultatExploitation = round2(produitsExploitation - chargesExploitation);
   const resultatFinancier = round2(produitsFinanciers - chargesFinancieres);
   const resultatCourant = round2(resultatExploitation + resultatFinancier);
@@ -269,10 +271,11 @@ function generatePL(accounts, company, pcgNames) {
   md += '| Resultat financier (III - IV) | ' + fmt(resultatFinancier) + ' |\n';
   md += '| **Resultat courant avant impot** | **' + fmt(resultatCourant) + '** |\n';
   md += '| Resultat exceptionnel (V - VI) | ' + fmt(resultatExceptionnel) + ' |\n';
-  md += '| Impots sur les benefices (VII) | ' + fmt(isAmount) + ' |\n';
+  if (participation !== 0) md += '| Participation des salaries (VII) | ' + fmt(participation) + ' |\n';
+  md += '| Impots sur les benefices (VIII) | ' + fmt(isAmount) + ' |\n';
   md += '| **Resultat net** | **' + fmt(resultatNet) + '** |\n';
 
-  return { md, totalProduits, totalCharges, resultatExploitation, resultatFinancier, resultatCourant, resultatExceptionnel, isAmount, resultatNet };
+  return { md, totalProduits, totalCharges, resultatExploitation, resultatFinancier, resultatCourant, resultatExceptionnel, participation, isAmount, resultatNet };
 }
 
 // ---------------------------------------------------------------------------

@@ -257,7 +257,7 @@ Donner des parts de SCI plutôt que l'immeuble directement permet :
 
 **Conditions :**
 1. Engagement collectif de conservation des titres (2 ans minimum)
-2. Engagement individuel de conservation par le donataire (4 ans après la fin de l'engagement collectif)
+2. Engagement individuel de conservation par le donataire (6 ans après la fin de l'engagement collectif pour les transmissions depuis le 21/02/2026, 4 ans avant)
 3. Exercice d'une fonction de direction par un des signataires pendant l'engagement collectif et les 3 ans suivants
 
 **Calcul :** droits calculés sur 25% de la valeur seulement, avec réduction de 50% si le donateur a moins de 70 ans.

@@ -115,11 +115,11 @@ Référence complète : SCI, apport immobilier, cession de parts, fiscalité.
 
 | Type de société | Taux | Abattement |
 |-----------------|:----:|:----------:|
-| Parts de SCI (à prépondérance immobilière) | 5% | Abattement de 23 000 EUR proratisé au nombre de parts cédées / total de parts |
-| Parts de SARL, sociétés de personnes | 3% | Abattement de 23 000 EUR proratisé |
+| Parts de SCI (à prépondérance immobilière) | 5% | Aucun : l'abattement de 23 000 EUR est réservé aux sociétés sans prépondérance immobilière ([BOFiP](https://bofip.impots.gouv.fr/bofip/3262-PGP.html)) |
+| Parts de SARL, sociétés de personnes (sans prépondérance immobilière) | 3% | Abattement de 23 000 EUR proratisé |
 | Actions de SA, SAS | 0,1% | Pas d'abattement (plafond 5 000 EUR/cession depuis 2025) |
 
-**Formule d'abattement** :
+**Formule d'abattement** (taux de 3% uniquement) :
 ```
 Abattement = 23 000 × (Nombre de parts cédées / Nombre total de parts)
 Droits = (Prix de cession - Abattement) × Taux
@@ -164,7 +164,7 @@ Droits = (Prix de cession - Abattement) × Taux
 | Attribution d'immeuble à un associé | Droit de partage 2,5% de la valeur nette attribuée |
 | Plus-value (SCI à l'IR) | Régime des PV immobilières des particuliers |
 | Plus-value (SCI à l'IS) | Régime des PV professionnelles |
-| Boni de liquidation | Imposé comme un dividende (PFU 30% ou barème IR) |
+| Boni de liquidation | Imposé comme un dividende (PFU 31,4% depuis le 01/01/2026, 30% avant, ou barème IR) |
 
 ## SCI et Transmission
 

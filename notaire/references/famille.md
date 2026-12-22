@@ -168,7 +168,7 @@ Référence complète : mariage, PACS, régimes matrimoniaux, testament, divorce
 | Séparation | Inventaire des biens indivis, partage de l'indivision |
 | Participation aux acquêts | Calcul des patrimoines originaires et finaux, créance de participation |
 
-**Droit de partage** : 2,5% sur l'actif net à partager (art. 746 CGI).
+**Droit de partage** : **1,1%** de l'actif net partagé après un divorce, une séparation de corps ou une rupture de PACS (art. 746 CGI, [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F10567)). Le taux de 2,5% reste celui des autres partages, dont les successions.
 
 ### Prestation compensatoire
 

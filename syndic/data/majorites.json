@@ -1,6 +1,6 @@
 {
   "source": "Loi n°65-557 du 10 juillet 1965, articles 24 à 26-1",
-  "last_updated": "2026-03-26",
+  "last_updated": "2026-12-22",
   "description": "Matrice décision / majorité requise en copropriété",
   "majorites": {
     "art_24": {
@@ -17,7 +17,7 @@
         "Autorisation de travaux d'accessibilité aux personnes handicapées",
         "Travaux d'économies d'énergie rendus obligatoires (ex. isolation imposée lors d'un ravalement)",
         "Décision d'engager un DTG (diagnostic technique global)",
-        "Suppression du poste de gardien (sans changement d'affectation du local)",
+        "Modalités de réalisation et d'exécution des travaux rendus obligatoires (art. 24, II)",
         "Autorisation permanente de la police d'accéder aux parties communes",
         "Autorisation donnée au syndic d'agir en justice (non requise notamment pour le recouvrement de créance, art. 55 décret 1967)"
       ]
@@ -31,13 +31,11 @@
         "Élection ou révocation du syndic",
         "Élection ou révocation des membres du conseil syndical",
         "Autorisation donnée au syndic de contracter un emprunt",
-        "Travaux d'amélioration",
+        "Travaux de transformation, d'addition ou d'amélioration, y compris l'ajout d'un équipement comme un ascenseur",
         "Installation réseau communications électroniques",
         "Modification répartition des charges résultant de travaux",
         "Individualisation des contrats de fourniture d'eau",
         "Installation de compteurs individuels (eau, chauffage)",
-        "Suppression gardiennage avec changement d'affectation du local",
-        "Modalités de réalisation des travaux obligatoires",
         "Travaux d'économies d'énergie ou de réduction des émissions de gaz à effet de serre non obligatoires (art. 25 f)",
         "Délégation de pouvoir au conseil syndical (art. 21-1)",
         "Cotisation au fonds de travaux d'un montant supérieur au minimum légal (art. 14-2-1 I : majorité des voix de tous les copropriétaires ; passerelle art. 25-1)"
@@ -47,12 +45,11 @@
       "label": "Double majorité",
       "definition": "Majorité des copropriétaires (en nombre) détenant au moins 2/3 des tantièmes",
       "calcul": "Majorité en nombre de copropriétaires ET ≥ 2/3 des tantièmes totaux",
+      "passerelle": "Si non atteint mais approuvé par la moitié des copropriétaires présents, représentés ou votant par correspondance, avec ≥ 1/3 des voix de tous les copropriétaires → second vote immédiat de la même assemblée à la majorité art. 25 (art. 26-1)",
       "decisions": [
         "Actes d'acquisition immobilière ou de disposition (vente parties communes)",
         "Modification du règlement de copropriété (jouissance, usage, administration des parties communes)",
-        "Travaux comportant transformation, addition ou amélioration importante",
-        "Suppression du poste de gardien avec vente du local",
-        "Installation d'un ascenseur"
+        "Suppression du poste de gardien ou de concierge, et vente de la loge si elle appartient au syndicat (unanimité si le règlement prévoit que cette suppression porte atteinte à la destination de l'immeuble ou à la jouissance des parties privatives)"
       ]
     },
     "unanimite": {

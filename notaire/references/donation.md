@@ -193,7 +193,7 @@ Au décès du parent, l'enfant récupère la pleine propriété (400 000 EUR ou 
 | Condition | Détail |
 |-----------|--------|
 | Engagement collectif de conservation | 2 ans minimum avant la transmission, portant sur 34% (sociétés non cotées) ou 20% (cotées) des droits de vote |
-| Engagement individuel de conservation | 4 ans par le donataire après la transmission |
+| Engagement individuel de conservation | 6 ans par le donataire à compter de la fin de l'engagement collectif, pour les transmissions depuis le 21/02/2026 (4 ans avant cette date ; loi n° 2026-103 du 19/02/2026, [BOFiP](https://bofip.impots.gouv.fr/bofip/6509-PGP.html)) |
 | Exercice d'une fonction de direction | Par un signataire de l'engagement collectif pendant 2 ans, puis par le donataire pendant 3 ans |
 
 ### Avantage

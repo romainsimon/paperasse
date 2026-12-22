@@ -98,7 +98,7 @@ Assiette = actif brut de la succession.
 
 Assiette = actif net partagé.
 
-**Droit de partage** (en plus des émoluments) : **2,5%** de l'actif net partagé (art. 746 CGI).
+**Droit de partage** (en plus des émoluments) : **2,5%** de l'actif net partagé (art. 746 CGI), ramené à **1,1%** après un divorce, une séparation de corps ou une rupture de PACS.
 
 ### Délivrance de legs
 

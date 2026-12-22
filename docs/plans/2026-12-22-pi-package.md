@@ -10,9 +10,9 @@ La contribution part en PR sur `romainsimon/paperasse`.
 ## Steps
 
 - [x] Déclarer le manifeste `pi.skills` dans `package.json` et déplacer `marked`, `pdf-lib`, `puppeteer`, `stripe` en `devDependencies`, puis régénérer `package-lock.json` → `pi install` découvre les six skills et `npm install --omit=dev` n'installe aucun paquet (`ab40cc5`)
-- [ ] Documenter Pi dans `README.md` et `docs/manual-install.md` → liste des agents, commande `pi install`, chemin manuel `~/.pi/agent/skills/`
-- [ ] Vérifier `npm run test:skills` et une installation isolée dans `.scratch/pi-agent` → les six skills sont chargés par Pi, checks verts
-- [ ] Forker `romainsimon/paperasse` sous `krkn-s`, pousser `feat/pi-package` et ouvrir la PR → PR ouverte
+- [x] Documenter Pi dans `README.md` et `docs/manual-install.md` → liste des agents, commande `pi install`, chemin manuel `~/.pi/agent/skills/` (`368f0db`)
+- [x] Vérifier `npm run test:skills` et une installation isolée dans `.scratch/pi-agent` → les six skills sont chargés par Pi, checks verts
+- [x] Forker `romainsimon/paperasse` sous `krkn-s`, pousser `feat/pi-package` et ouvrir la PR → PR ouverte (#154)
 
 ## Risks
 
@@ -22,4 +22,6 @@ La contribution part en PR sur `romainsimon/paperasse`.
 
 ## Outcome
 
-pending
+Contribution publiée en PR #154 : https://github.com/romainsimon/paperasse/pull/154.
+`npm run test:skills` passe ; une installation Pi isolée depuis la branche du fork
+charge les six skills et `npm install --omit=dev` n'installe pas puppeteer.

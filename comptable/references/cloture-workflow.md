@@ -283,6 +283,7 @@ Génère dans `output/` :
 - `bilan.md` — Bilan (Actif / Passif)
 - `compte-de-resultat.md` — Compte de résultat (Produits / Charges / Résultat)
 - `balance.md` — Balance générale (tous les comptes avec soldes)
+- `balance-mouvements.csv` — Balance importable (séparateur `;`, virgule décimale), 8 colonnes : compte, libellé, solde de début débit / crédit (journal `AN`), mouvements débit / crédit (tous les autres journaux), solde de fin débit / crédit
 
 **Contrôles automatiques** :
 - Balance équilibrée (total débits = total crédits)
@@ -402,7 +403,7 @@ Pour les revenus en devise étrangère (USD, GBP, etc.) :
 
 | Script | Input | Output |
 |--------|-------|--------|
-| `generate-statements.js` | `data/journal-entries.json` + `company.json` | `output/bilan.md`, `compte-de-resultat.md`, `balance.md` |
+| `generate-statements.js` | `data/journal-entries.json` + `company.json` | `output/bilan.md`, `compte-de-resultat.md`, `balance.md`, `balance-mouvements.csv` |
 | `generate-fec.js` | `data/journal-entries.json` + `company.json` | `output/[SIREN]FEC[YYYYMMDD].txt` |
 | `generate-pdfs.js` | `output/*.md` + `company.json` + `templates/` | `output/pdf/*.pdf` |
 

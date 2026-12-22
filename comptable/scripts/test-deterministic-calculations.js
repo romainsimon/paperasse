@@ -594,6 +594,55 @@ function testCompteResultatDotationsReprises() {
   assert.strictEqual(r.resultatNet, -137);
 }
 
+// Balance des mouvements : ouverture (journal AN) + mouvements = cloture, compte par compte
+function testBalanceMouvements() {
+  const { generateBalanceMouvements } = require(path.join(ROOT, "scripts", "generate-statements.js"));
+  const entries = [
+    { journal: "AN", lines: [
+      { account: "218300", debit: 1000, credit: 0 },
+      { account: "512000", debit: 600, credit: 0 },
+      { account: "281830", debit: 0, credit: 100 },
+      { account: "101000", debit: 0, credit: 1500 },
+    ] },
+    { journal: "BQ", lines: [
+      { account: "218300", debit: 500, credit: 0 },
+      { account: "512000", debit: 0, credit: 500 },
+    ] },
+    // Le solde du 512000 change de sens
+    { journal: "BQ", lines: [
+      { account: "606400", debit: 200.1, credit: 0 },
+      { account: "512000", debit: 0, credit: 200.1 },
+    ] },
+    // Ecriture de cloture : dotation aux amortissements
+    { journal: "OD", lines: [
+      { account: "681120", debit: 300, credit: 0 },
+      { account: "281830", debit: 0, credit: 300 },
+    ] },
+  ];
+  const csv = generateBalanceMouvements(entries, { 218300: "Materiel ; bureau" });
+  const [header, ...rows] = csv.trimEnd().split("\n");
+  assert.strictEqual(header, "Compte;Libelle;Solde debut debit;Solde debut credit;Mouvements debit;Mouvements credit;Solde fin debit;Solde fin credit");
+  assert.deepStrictEqual(rows, [
+    "101000;101000;0,00;1500,00;0,00;0,00;0,00;1500,00",
+    "218300;Materiel , bureau;1000,00;0,00;500,00;0,00;1500,00;0,00",
+    "281830;281830;0,00;100,00;0,00;300,00;0,00;400,00",
+    "512000;512000;600,00;0,00;0,00;700,10;0,00;100,10",
+    "606400;606400;0,00;0,00;200,10;0,00;200,10;0,00",
+    "681120;681120;0,00;0,00;300,00;0,00;300,00;0,00",
+  ]);
+
+  const centimes = (v) => Math.round(Number(v.replace(",", ".")) * 100);
+  const totaux = [0, 0, 0, 0, 0, 0];
+  for (const row of rows) {
+    const m = row.split(";").slice(2).map(centimes);
+    assert.strictEqual(m[0] - m[1] + m[2] - m[3], m[4] - m[5], row);
+    m.forEach((v, i) => { totaux[i] += v; });
+  }
+  assert.strictEqual(totaux[0], totaux[1]);
+  assert.strictEqual(totaux[2], totaux[3]);
+  assert.strictEqual(totaux[4], totaux[5]);
+}
+
 function main() {
   testCCA();
   testAmortissementLineaire();
@@ -631,6 +680,7 @@ function main() {
   testBilanComptesNonRepris();
   testCompteResultatRubriques();
   testCompteResultatDotationsReprises();
+  testBalanceMouvements();
   console.log("Deterministic calculation tests passed.");
 }
 

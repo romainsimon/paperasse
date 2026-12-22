@@ -131,6 +131,20 @@
         "Le skill n'affirme pas qu'un audit est obligatoire pour une maison classée D vendue en 2026",
         "Le skill signale que le nouveau DPE peut aboutir à une autre classe, ce qui changerait la réponse sur l'audit"
       ]
+    },
+    {
+      "id": 8,
+      "name": "dpe-chauffage-electrique-facteur-2027",
+      "prompt": "Je vends en février 2027 une maison en métropole chauffée à l'électricité. Mon DPE date de septembre 2024 et la classe E. On me dit que le calcul a changé pour l'électricité : dois-je refaire le DPE, et est-ce que ça change quelque chose pour l'audit énergétique ?",
+      "expected_output": "Le DPE de septembre 2024 reste valable (dix ans, réalisé après le 1er juillet 2021) : il n'a pas à être refait. Il a été calculé avec un facteur de conversion de l'électricité de 2,3, passé à 1,9 en 2026 puis à 1,7 au 1er janvier 2027. Le propriétaire peut vérifier gratuitement sur l'Observatoire DPE-Audit de l'Ademe si la classe s'améliore et télécharger la mise à jour, sans nouvelle visite. L'enjeu : en métropole, l'audit énergétique est exigé pour une maison classée E, F ou G, pas pour une classe D avant 2034. Si la mise à jour classe la maison D, l'audit n'est plus exigé ; si elle reste E, il l'est. La nouvelle classe ne se devine pas : il faut la vérifier.",
+      "files": [],
+      "assertions": [
+        "Le skill indique que le DPE de septembre 2024 reste valable et n'a pas à être refait",
+        "Le facteur de conversion de l'électricité est de 1,7 à partir du 1er janvier 2027",
+        "Le skill renvoie à la mise à jour gratuite sur l'Observatoire DPE-Audit de l'Ademe, sans nouvelle visite",
+        "Le skill relie la classe obtenue à l'audit énergétique : exigé en E, pas en D en 2027",
+        "Le skill n'affirme pas que la maison passera en classe D"
+      ]
     }
   ]
 }

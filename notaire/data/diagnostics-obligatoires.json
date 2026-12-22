@@ -19,6 +19,15 @@
         "realise_depuis_2021-07-01": "10 ans"
       },
       "note_validite": "validite_dpe_anciens vaut pour la France métropolitaine : les DPE réalisés avant le 1er juillet 2021 (ancienne méthode) n'y sont plus valables depuis le 1er janvier 2025 au plus tard, à refaire avant une vente ou une mise en location, même s'ils ont moins de 10 ans. Outre-mer, vérifier le texte local avant de conclure à la péremption : en Guadeloupe, le DPEG d'un bâtiment existant vaut 10 ans à compter de son émission, 3 ans pour le neuf (délibération du conseil régional du 31 octobre 2019, art. 27).",
+      "facteur_conversion_electricite": {
+        "realise_jusqu_au_2025-12-31": 2.3,
+        "realise_2026-01-01_a_2026-12-31": 1.9,
+        "realise_depuis_2027-01-01": 1.7
+      },
+      "note_facteur_conversion_electricite": "Un DPE antérieur reste valable. Si le nouveau facteur améliore la classe, mise à jour gratuite sans nouvelle visite sur l'Observatoire DPE-Audit de l'Ademe ; aucune étiquette ne se dégrade du fait de ce facteur.",
+      "source_facteur_conversion_electricite": "Arrêté du 19 août 2026 (1,7 au 01/01/2027) ; service-public.gouv.fr A18446 et F16096",
+      "note_methode_calcul_2027": "La méthode de calcul du DPE des logements est aussi mise à jour au 1er janvier 2027 (aération, régulation du chauffage, eaux grises, pompes à chaleur). Un DPE refait en 2027 peut différer de l'ancien pour une autre raison que le facteur de l'électricité.",
+      "source_methode_calcul_2027": "Arrêté du 7 décembre 2026 (NOR VLOL2616581A), JO du 16 décembre 2026, art. 1 et 3",
       "base_legale": "Art. L126-26 CCH",
       "sanctions": "Annulation de la vente ou diminution du prix possible si absent",
       "classe_interdiction_location": {

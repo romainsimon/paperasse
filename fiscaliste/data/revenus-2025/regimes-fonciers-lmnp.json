@@ -43,6 +43,17 @@
       "note_report_annees": "Le déficit non imputé sur le revenu global (fraction d'intérêts d'emprunt et excédent du plafond) se reporte sur les revenus fonciers des 10 années suivantes.",
       "source_report_annees": "Art. 156 I 3° CGI",
       "note_travaux_renovation_energetique": "Sur option (2044), la limite de 10 700 € est rehaussée du montant des dépenses de rénovation énergétique qui font passer un logement d'une classe E, F ou G à une classe A, B, C ou D, sans pouvoir excéder 21 400 € (BOI-RFPI-BASE-30-20 du 16/09/2025 § 35 ; détail § 210 à 310) : devis accepté à compter du 05/11/2022 et dépenses payées à compter du 01/01/2023 (§ 260, qui borne les paiements au 31/12/2025), prorogé pour les dépenses payées jusqu'au 31/12/2027 (LF 2026, loi 2026-103 art. 47) ; travaux réalisés par des professionnels, avec le signe de qualité exigé pour l'éco-PTZ ou, à défaut, pour MaPrimeRénov' (§ 250) ; deux DPE à fournir (LFR 2022-1499 art. 12). Sur la 2044, ces dépenses vont ligne 224 bis et non ligne 224. Ce n'est pas un plafond forfaitaire ni un « doublement » : la limite ne monte que du montant des dépenses éligibles.",
+      "rehaussement_renovation_energetique": {
+        "plafond": 21400,
+        "devis_accepte_a_partir_du": "2022-11-05",
+        "depenses_payees_a_partir_du": "2023-01-01",
+        "depenses_payees_jusqu_au": "2027-12-31",
+        "classes_avant": ["E", "F", "G"],
+        "classes_apres": ["A", "B", "C", "D"],
+        "ligne_2044": "224 bis",
+        "note": "Sur option : plafond d'imputation sur le revenu global = min(plafond, imputation_revenu_global + dépenses éligibles payées dans l'année) ; voir note_travaux_renovation_energetique",
+        "source": "Art. 156, I, 3° CGI ; loi n° 2022-1499 art. 12, prorogé par la LF 2026 (loi 2026-103 art. 47) ; BOI-RFPI-BASE-30-20 § 210 à 310 ; notice 2044 (2026) ligne 224 bis"
+      },
       "condition_location": "Le bien doit rester loué nu jusqu'au 31 décembre de la troisième année qui suit l'imputation ; à défaut (vente, reprise pour soi, passage en meublé), le déficit imputé sur le revenu global est réintégré (BOI-RFPI-BASE-30-20 § 20 et § 340 à 370)",
       "ordre_imputation": "Les loyers bruts compensent d'abord les intérêts d'emprunt ; seul l'excédent d'intérêts est cantonné aux revenus fonciers (BOI-RFPI-BASE-30-20 § 110)",
       "imputation_revenus_fonciers": "La fraction au-delà de 10 700 € (ou de la limite rehaussée) et la part du déficit due à l'excédent des intérêts d'emprunt sur les loyers se reportent sur les revenus fonciers des 10 années suivantes",

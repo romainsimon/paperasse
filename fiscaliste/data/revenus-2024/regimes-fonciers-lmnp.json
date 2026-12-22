@@ -42,6 +42,17 @@
       "note_report_annees": "Le déficit non imputé sur le revenu global (fraction d'intérêts d'emprunt et excédent du plafond) se reporte sur les revenus fonciers des 10 années suivantes.",
       "source_report_annees": "Art. 156 I 3° CGI",
       "note_travaux_renovation_energetique": "Sur option, la limite de 10 700 € est rehaussée du montant des dépenses de rénovation énergétique faisant passer un logement d'une classe E, F ou G à une classe A à D, payées du 01/01/2023 au 31/12/2025 et dont le devis a été accepté à compter du 05/11/2022 (2e LFR 2022, loi n° 2022-1499 du 01/12/2022, art. 12 ; art. 156, I, 3° CGI ; BOI-RFPI-BASE-30-20 § 210 à 310), dans la limite de 21 400 € (ce n'est pas un doublement du plafond).",
+      "rehaussement_renovation_energetique": {
+        "plafond": 21400,
+        "devis_accepte_a_partir_du": "2022-11-05",
+        "depenses_payees_a_partir_du": "2023-01-01",
+        "depenses_payees_jusqu_au": "2025-12-31",
+        "classes_avant": ["E", "F", "G"],
+        "classes_apres": ["A", "B", "C", "D"],
+        "ligne_2044": "224 bis",
+        "note": "Sur option : plafond d'imputation sur le revenu global = min(plafond, imputation_revenu_global + dépenses éligibles payées dans l'année) ; voir note_travaux_renovation_energetique",
+        "source": "Art. 156, I, 3° CGI ; loi n° 2022-1499 du 01/12/2022, art. 12 ; BOI-RFPI-BASE-30-20 § 210 à 310"
+      },
       "imputation_revenus_fonciers": "Reportable 10 ans au-delà du plafond annuel",
       "exception_interets": "La part du déficit qui provient de l'excédent des intérêts d'emprunt sur les loyers n'est pas imputable sur le revenu global, uniquement sur les revenus fonciers (sauf monuments historiques, BOI-RFPI-SPEC-30-20-10 § 80). Les loyers compensant d'abord les intérêts (BOI-RFPI-BASE-30-20 § 110), un déficit dû aux travaux ou aux autres charges reste imputable sur le revenu global dans la limite de 10 700 € (15 300 € pour les déductions f et o de l'art. 31, I, 1° ; rehaussée, jusqu'à 21 400 €, pour les travaux de rénovation énergétique : voir note_travaux_renovation_energetique)"
     }

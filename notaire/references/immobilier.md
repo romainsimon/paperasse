@@ -127,7 +127,9 @@ Outre-mer, vérifier le texte local avant de conclure à la péremption. En Guad
 | Du 1er janvier au 31 décembre 2026 | 1,9 |
 | À partir du 1er janvier 2027 | 1,7 (arrêté du 19 août 2026) |
 
-La baisse peut améliorer la classe d'un logement qui utilise l'électricité pour le chauffage ou l'eau chaude ; aucune étiquette ne se dégrade. Un DPE ou un audit antérieur reste valable. Si le nouveau calcul améliore la classe, une mise à jour gratuite, sans nouvelle visite, se télécharge sur l'Observatoire DPE-Audit de l'Ademe. À vérifier avant une vente ou une location, surtout près d'un seuil : la classe commande l'audit énergétique et l'interdiction de louer. Ne pas estimer soi-même la nouvelle classe.
+La baisse peut améliorer la classe d'un logement qui utilise l'électricité pour le chauffage ou l'eau chaude ; aucune étiquette ne se dégrade du fait de ce facteur. Un DPE ou un audit antérieur reste valable. Si le nouveau calcul améliore la classe, une mise à jour gratuite, sans nouvelle visite, se télécharge sur l'Observatoire DPE-Audit de l'Ademe. À vérifier avant une vente ou une location, surtout près d'un seuil : la classe commande l'audit énergétique et l'interdiction de louer. Ne pas estimer soi-même la nouvelle classe.
+
+**Méthode de calcul** : celle du DPE des logements est aussi mise à jour au 1er janvier 2027 (arrêté du 7 décembre 2026, JO du 16 décembre) : aération par ouverture des fenêtres, régulation du chauffage, récupération de chaleur sur eaux grises, pompes à chaleur. Un DPE refait en 2027 peut donc différer de l'ancien pour une autre raison que le facteur de l'électricité : ne pas promettre que la classe sera au moins égale.
 
 **Audit énergétique outre-mer** : le contenu de l'audit n'est défini que pour la France métropolitaine (arrêté du 4 mai 2022, art. 1). Vérifier qu'un arrêté outre-mer est paru avant de présenter l'audit comme exigible ; l'ANIL indique l'obligation reportée dans l'attente de ce texte.
 

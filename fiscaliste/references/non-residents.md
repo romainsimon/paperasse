@@ -84,7 +84,7 @@ Conséquences directes du principe :
 - **Versements PER** (art. 163 quatervicies) : déduction du revenu global, donc non admise pour les versements effectués pendant la période de non-résidence. La rubrique 6 de la 2042-NR ne comporte que la CSG déductible (6DE), pas de case de versements d'épargne retraite.
 - **Emploi à domicile, frais de garde, dons** : non admis pendant la période de non-résidence.
 
-Réserve : pour les charges payées et dépenses engagées **avant** le départ, l'année du départ, la doctrine consultée (BOI-IR-DOMIC-20) ne contient pas de règle explicite ; la 2042 de la période de résidence comporte les rubriques habituelles. Vérifier au cas par cas.
+**Année du départ** : du 1er janvier à la date du départ, le contribuable bénéficie de la déduction de ses charges en tant que résident fiscal (fiche impots.gouv.fr sur les charges, réductions et crédits d'impôt des non-résidents, modifiée le 10/03/2026). Un versement PER effectué avant le départ est donc déductible des revenus de la période de résidence, dans la limite du plafond d'épargne retraite. Réserve : la fiche ne cite pas le PER et le BOI-IR-DOMIC-20 ne dit rien des charges.
 
 ### Non-résidents « Schumacker »
 
@@ -133,7 +133,7 @@ Deux exonérations possibles, **non cumulables** (BOI-RFPI-PVINR-10-20, version 
 - le cédant n'a jamais bénéficié de l'exonération du 2° du II de l'article 150 U (§ 470).
 
 **b) Exonération de 150 000 € (art. 150 U, II, 2° CGI)** — à défaut :
-- cédant ressortissant d'un État de l'UE ou de l'EEE (ayant conclu une convention d'assistance administrative), domicilié fiscalement en France de manière continue pendant au moins deux ans à un moment quelconque avant la cession (§ 260, § 290) ;
+- cédant ressortissant d'un État de l'UE ou de l'EEE (ayant conclu une convention d'assistance administrative), ou ressortissant d'un État tiers qui peut se prévaloir d'une clause conventionnelle de non-discrimination et se trouve dans une situation identique à celle d'un Français ayant droit à l'exonération (conditions cumulatives, § 270), domicilié fiscalement en France de manière continue pendant au moins deux ans à un moment quelconque avant la cession (§ 260, § 290) ;
 - cession au plus tard le 31 décembre de la dixième année suivant le transfert (pas de condition de libre disposition) ; au-delà, libre disposition du bien depuis le 1er janvier de l'année précédant la cession (§ 350 à 370) ;
 - exonération limitée à **150 000 €** de plus-value nette imposable par cédant, une seule résidence (§ 380 à 430).
 

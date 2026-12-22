@@ -28,7 +28,7 @@
 
     "avant_5_ans": {
       "retrait": "Tout retrait entraîne clôture du plan, sauf les deux exceptions ci-dessous",
-      "imposition_gains": "12.8% IR (ou barème sur option) + prélèvements sociaux produits de placement (CSS L. 136-7) : 17.2% pour un retrait en 2025, 18.6% à compter du 01/01/2026 (LFSS 2026), soit PFU 31.4%",
+      "imposition_gains": "12.8% IR (ou barème sur option) + prélèvements sociaux : 17.2% pour un retrait en 2025, 18.6% à compter du 01/01/2026 (LFSS 2026), soit 31.4% ; à la clôture, recouvrement par voie de rôle après déclaration en 3VT (BOI-RPPM-RCM-40-50-40 § 250 et 290)",
       "exceptions_sans_cloture": {
         "source": "BOI-ANNX-000072 (30/07/2024), BOI-RPPM-RCM-40-50-40",
         "creation_reprise_entreprise": "Sommes affectées dans les 3 mois à la création ou reprise d'une entreprise (titulaire, conjoint ou partenaire, ascendant, descendant) : pas de clôture, gain exonéré d'IR, PS dus, plus aucun versement possible ensuite",

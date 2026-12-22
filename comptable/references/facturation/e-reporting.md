@@ -2,9 +2,9 @@
 
 ## Définition
 
-L'e-reporting est la transmission de données de transaction et de paiement à l'administration fiscale (DGFiP), via la PA choisie, pour les opérations **non couvertes** par la facturation électronique B2B domestique.
+L'e-reporting est la transmission de données de transaction et de paiement à l'administration fiscale (DGFiP), via la PA choisie, pour les opérations **non couvertes** par la facturation électronique B2B domestique, ainsi que pour les encaissements.
 
-L'e-reporting ne concerne pas les factures B2B entre assujettis en France (celles-ci sont déjà transmises via la facturation électronique). Il couvre les "angles morts" : B2C, international, encaissements.
+L'e-reporting de transactions ne concerne pas les factures B2B entre assujettis en France (celles-ci sont déjà transmises via la facturation électronique). Il couvre les "angles morts" : B2C et international. Les données de paiement sont dues aussi sur les factures B2B domestiques quand la TVA est exigible à l'encaissement.
 
 ## Calendrier
 
@@ -24,9 +24,13 @@ Concerne les opérations avec :
 **Données à transmettre :**
 
 Pour les transactions avec des non-assujettis (B2C) :
-- Période (date ou plage de dates)
-- Bases HT par taux de TVA
-- Montants de TVA cumulés par taux
+- SIREN du vendeur et période de transmission
+- Date des transactions, données globalisées **par jour**, et devise
+- Catégorie de transaction (livraisons de biens, prestations de services, etc.)
+- Base HT et TVA par taux, et total de la TVA due en France
+- Mention de l'option pour les débits, le cas échéant
+
+Sources : art. 242 nonies M de l'annexe II et 41 septies L de l'annexe IV au CGI ; BOI-TVA-DECLA-20-30-50-20.
 
 Pour les transactions avec des entreprises étrangères :
 - Mêmes données qu'une facture B2B (identité des parties, montants, TVA)
@@ -34,36 +38,38 @@ Pour les transactions avec des entreprises étrangères :
 
 ### 2. E-reporting de paiement
 
-Concerne les **encaissements** liés aux prestations de services, pour lesquelles la TVA est exigible à l'encaissement (régime par défaut pour les services).
+Concerne les **encaissements** liés aux prestations de services, pour lesquelles la TVA est exigible à l'encaissement (régime par défaut pour les services, et acomptes), que l'opération relève de la facturation électronique B2B domestique ou de l'e-reporting de transactions (art. 290 A CGI). En B2B domestique, pas de fichier séparé : les données passent par le statut « Encaissée » de la facture (numéro, date, montant par taux de TVA).
 
 **Données à transmettre :**
 - Date de l'encaissement
 - Montant encaissé
 - Ventilation par taux de TVA
 
-**Qui est concerné :** les entreprises dont la TVA est exigible à l'encaissement (prestations de services, sauf option pour les débits).
+**Qui est concerné :** les entreprises qui encaissent des prestations de services (sauf option pour les débits) ou des acomptes, **y compris en franchise en base** (art. 242 nonies P, III, 2° de l'annexe II au CGI ; BOI-TVA-DECLA-20-30-60 §180).
 
-**Qui n'est pas concerné :** les entreprises en franchise en base de TVA (pas de TVA à déclarer) et les entreprises dont la TVA est exigible à la facturation (livraisons de biens, option pour les débits).
+**Qui n'est pas concerné :** les opérations dont la TVA n'est pas exigible à l'encaissement (livraisons de biens hors acomptes, option pour les débits) et les opérations autoliquidées.
 
 ## Fréquence de transmission
 
 La fréquence dépend du régime TVA de l'entreprise :
 
-| Régime TVA | Fréquence e-reporting |
-|-----------|----------------------|
-| Réel normal (CA3 mensuelle) | Mensuelle |
-| Réel normal (CA3 trimestrielle) | Trimestrielle |
-| Réel simplifié (CA12 annuelle) | Semestrielle |
-| Franchise en base | Semestrielle |
+| Régime TVA | Données de transaction | Données de paiement |
+|-----------|------------------------|---------------------|
+| Réel normal mensuel | 3 par mois (1-10, 11-20, 21 à la fin), sous 10 jours après chaque période | 1 par mois, sous 10 jours après la fin du mois |
+| Réel normal trimestriel | 1 par mois, sous 10 jours après la fin du mois | 1 par mois, sous 10 jours après la fin du mois |
+| Réel simplifié (supprimé à compter du 1er janvier 2027) | 1 par mois, entre le 25 et la fin du mois suivant | 1 par mois, entre le 25 et la fin du mois suivant |
+| Franchise en base | 1 par bimestre civil (janvier-février, mars-avril, etc.), entre le 25 et la fin du mois suivant | 1 par bimestre civil, entre le 25 et la fin du mois suivant |
 
-**Délai** : les données doivent être transmises au plus tard le **10ème jour** suivant la fin de la période (mois, trimestre ou semestre).
+Sans opération sur la période, aucune transmission n'est attendue. Le réel simplifié bascule au réel normal (trimestriel ou mensuel) ; un exercice décalé ne bascule qu'après la clôture de l'exercice 2026/2027.
+
+Sources : art. 242 nonies O et P de l'annexe II au CGI (décret n° 2026-677 du 27 juillet 2026) ; art. 41 septies M et P de l'annexe IV ; BOI-TVA-DECLA-20-30-50-30 et BOI-TVA-DECLA-20-30-60 ; impots.gouv.fr, actualité du 22/09/2026 sur la suppression du régime simplifié.
 
 ## Cas pratiques
 
 ### SaaS B2C (Stripe)
 
 Entreprise SaaS qui vend à des particuliers via Stripe :
-- **E-reporting de transactions** : transmettre les totaux B2C (bases HT + TVA par taux)
+- **E-reporting de transactions** : transmettre les totaux B2C globalisés par jour (bases HT + TVA par taux)
 - **E-reporting de paiement** : transmettre les encaissements (dates + montants par taux TVA)
 - La PA gère la transmission si les données sont saisies/importées
 
@@ -76,8 +82,8 @@ Entreprise qui facture des clients B2B dans l'UE :
 ### Franchise en base avec ventes B2C
 
 Auto-entrepreneur en franchise qui vend à des particuliers :
-- **E-reporting de transactions** : transmettre les totaux semestriels (pas de TVA car franchise)
-- **Pas d'e-reporting de paiement** : pas de TVA exigible
+- **E-reporting de transactions** : totaux globalisés par jour (pas de TVA car franchise), transmis par bimestre civil
+- **E-reporting de paiement** : dû pour les prestations de services, encaissements globalisés par jour, transmis par bimestre civil
 
 ### Ventes export (hors UE)
 

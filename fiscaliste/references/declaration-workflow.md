@@ -63,7 +63,7 @@ Voir [foyer.example.json](../foyer.example.json) pour la structure. Champs criti
 - **nb_enfants_charge** : enfants à charge exclusive
 - **nb_enfants_alternee** : enfants en garde alternée (comptent pour 0,25 part chacun)
 - **nb_enfants_invalides** : demi-part supplémentaire
-- **annee_naissance_declarants** : pour le calcul de la demi-part personnes âgées (> 65 ans au 1er janvier)
+- **annee_naissance_declarants** : pour l'abattement de l'art. 157 bis CGI (plus de 65 ans au 31/12)
 
 **Points d'attention** :
 
@@ -114,7 +114,7 @@ Voir [foyer.example.json](../foyer.example.json) pour la structure. Champs criti
 
 ### Étape 4 : PFU vs barème sur revenus du capital
 
-**Objectif** : décider du régime d'imposition des revenus du capital (option **globale** pour l'année ; irrévocable jusqu'aux revenus 2025, caractère irrévocable supprimé par la LFI 2026, art. 126).
+**Objectif** : décider du régime d'imposition des revenus du capital (option **globale** pour l'année ; irrévocable pour les revenus 2025 et antérieurs, renonciation possible à partir des revenus 2026 depuis la LFI 2026, art. 126).
 
 **Méthode** :
 

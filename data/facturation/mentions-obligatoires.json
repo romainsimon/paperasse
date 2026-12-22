@@ -1,6 +1,7 @@
 {
   "version": "2026-04-15",
   "source": "Art. 242 nonies A CGI, Art. L441-9 C.com, Réforme facturation électronique 2026",
+  "note_calendrier": "depuis 2026-09-01 vise les grandes entreprises et ETI ; pour les PME et microentreprises, ces mentions s'appliquent à compter du 2027-09-01 (service-public F31808)",
   "mentions": {
     "emetteur": [
       {
@@ -53,14 +54,14 @@
       {
         "id": "nom_client",
         "label": "Nom ou dénomination sociale du client",
-        "base_legale": "Art. 242 nonies A, I-3° CGI",
+        "base_legale": "Art. 242 nonies A, I-1° CGI",
         "obligatoire": true,
         "depuis": "existant"
       },
       {
         "id": "adresse_client",
         "label": "Adresse du client",
-        "base_legale": "Art. 242 nonies A, I-3° CGI",
+        "base_legale": "Art. 242 nonies A, I-1° CGI",
         "obligatoire": true,
         "depuis": "existant"
       },
@@ -75,7 +76,7 @@
       {
         "id": "tva_intracom_client",
         "label": "Numéro TVA intracommunautaire du client",
-        "base_legale": "Art. 242 nonies A, I-4° CGI",
+        "base_legale": "Art. 242 nonies A, I-3° et 4° CGI",
         "obligatoire": true,
         "depuis": "existant",
         "condition": "opération intra-UE"
@@ -85,7 +86,7 @@
       {
         "id": "numero",
         "label": "Numéro de facture (séquence chronologique unique)",
-        "base_legale": "Art. 242 nonies A, I-5° CGI",
+        "base_legale": "Art. 242 nonies A, I-7° CGI",
         "obligatoire": true,
         "depuis": "existant"
       },
@@ -99,7 +100,7 @@
       {
         "id": "date_livraison",
         "label": "Date de livraison ou d'exécution",
-        "base_legale": "Art. 242 nonies A, I-7° CGI",
+        "base_legale": "Art. 242 nonies A, I-10° CGI",
         "obligatoire": true,
         "depuis": "existant",
         "condition": "si différente de la date d'émission"
@@ -139,14 +140,14 @@
       {
         "id": "quantite",
         "label": "Quantité",
-        "base_legale": "Art. 242 nonies A, I-9° CGI",
+        "base_legale": "Art. 242 nonies A, I-8° CGI",
         "obligatoire": true,
         "depuis": "existant"
       },
       {
         "id": "prix_unitaire_ht",
         "label": "Prix unitaire hors taxes",
-        "base_legale": "Art. 242 nonies A, I-10° CGI",
+        "base_legale": "Art. 242 nonies A, I-8° CGI",
         "obligatoire": true,
         "depuis": "existant"
       }
@@ -162,7 +163,7 @@
       {
         "id": "taux_tva",
         "label": "Taux de TVA applicable (par taux distinct)",
-        "base_legale": "Art. 242 nonies A, I-12° CGI",
+        "base_legale": "Art. 242 nonies A, I-8° et 11° CGI",
         "obligatoire": true,
         "depuis": "existant",
         "condition": "si redevable TVA"
@@ -170,7 +171,7 @@
       {
         "id": "montant_tva",
         "label": "Montant de TVA (par taux distinct)",
-        "base_legale": "Art. 242 nonies A, I-12° CGI",
+        "base_legale": "Art. 242 nonies A, I-11° CGI",
         "obligatoire": true,
         "depuis": "existant",
         "condition": "si redevable TVA"
@@ -178,7 +179,7 @@
       {
         "id": "total_ttc",
         "label": "Montant total TTC",
-        "base_legale": "Art. 242 nonies A, I-13° CGI",
+        "base_legale": "service-public F31808",
         "obligatoire": true,
         "depuis": "existant"
       }
@@ -196,6 +197,7 @@
         "label": "Conditions d'escompte pour paiement anticipé",
         "base_legale": "Art. L441-9 C.com",
         "obligatoire": true,
+        "condition": "facture à un client professionnel",
         "depuis": "existant"
       },
       {
@@ -203,6 +205,7 @@
         "label": "Taux de pénalités de retard",
         "base_legale": "Art. L441-10 C.com",
         "obligatoire": true,
+        "condition": "facture à un client professionnel",
         "depuis": "existant"
       },
       {
@@ -210,6 +213,7 @@
         "label": "Indemnité forfaitaire de recouvrement (40 EUR)",
         "base_legale": "Art. L441-10, D441-5 C.com",
         "obligatoire": true,
+        "condition": "facture à un client professionnel",
         "depuis": "existant",
         "valeur_fixe": 40
       }

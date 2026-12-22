@@ -43,7 +43,7 @@ Configurer dans company.json :
 Si non, guider le choix (voir [plateformes-agreees.md](plateformes-agreees.md)) :
 - Si Qonto → recommander Qonto
 - Si auto-entrepreneur → recommander Indy
-- Sinon → recommander Pennylane ou Indy
+- Sinon → recommander Indy (gratuit) ou Pennylane (payant)
 
 Configurer dans company.json :
 
@@ -87,7 +87,7 @@ Configurer dans company.json :
 ```
 
 Notes :
-- `late_penalty_rate` : si 0, appliquer le taux légal (3x le taux d'intérêt légal de la BCE, 12,21% en 2026). Ne pas laisser vide.
+- `late_penalty_rate` : taux convenu, au minimum 3 fois le taux d'intérêt légal (7,86 % au 1er semestre 2026, 8,25 % au 2e) ; si 0, la facture affiche ce minimum. À défaut de stipulation, le taux légal est celui de refinancement de la BCE majoré de 10 points (12,15 % au 1er semestre 2026, 12,40 % au 2e) (art. L441-10, II C. com.). Ne pas laisser vide.
 - `recovery_fee` : indemnité forfaitaire de recouvrement, fixée à 40 EUR par la loi (art. D441-5 C.com).
 
 ### Étape 5 : Coordonnées bancaires (pour mention sur facture)

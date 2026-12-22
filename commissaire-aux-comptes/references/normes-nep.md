@@ -47,7 +47,7 @@ Chiffre d'affaires : 200 000
 Recommandation : choisir le seuil le plus pertinent selon le profil de l'entité.
 Pour les TPE, un minimum de 500 est raisonnable.
 
-Seuil de remontée (performance materiality) = ~60% du seuil de signification
+Seuil de planification (performance materiality) < seuil de signification, par exemple ~60% : aucun taux fixé, à justifier selon le risque (NEP 320, § 07 et 20)
 Seuil de présentation (clairement insignifiant) = ~5% du seuil de signification
 ```
 
@@ -83,8 +83,8 @@ Seuil de présentation (clairement insignifiant) = ~5% du seuil de signification
 | 4 | EcritureDate | Date | Oui | AAAAMMJJ |
 | 5 | CompteNum | AN | Oui | N° de compte PCG |
 | 6 | CompteLib | AN | Oui | Libellé du compte |
-| 7 | CompteAuxNum | AN | Non | N° auxiliaire |
-| 8 | CompteAuxLib | AN | Non | Libellé auxiliaire |
+| 7 | CompAuxNum | AN | Non | N° auxiliaire |
+| 8 | CompAuxLib | AN | Non | Libellé auxiliaire |
 | 9 | PieceRef | AN | Oui | Référence pièce justificative |
 | 10 | PieceDate | Date | Oui | Date pièce justificative |
 | 11 | EcritureLib | AN | Oui | Libellé écriture |

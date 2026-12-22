@@ -50,7 +50,7 @@ Résultat comptable
 
 **Solde:** 15 du 4ème mois suivant la clôture (15 mai pour clôture 31/12)
 
-**Dispense d'acomptes:** IS N-1 < 3 000 €
+**Dispense d'acomptes:** IS de référence n'excédant pas 3 000 € (BOI-IS-DECLA-20-10) ; société nouvelle, au cours de son premier exercice, sans condition de montant (BOI-IS-DECLA-20-30 § 1)
 
 ### Comptabilisation IS
 

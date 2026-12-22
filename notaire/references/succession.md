@@ -119,7 +119,7 @@ Référence complète pour le droit des successions : dévolution, droits, abatt
 
 | Type de dette | Déductible ? | Condition |
 |---------------|:----------:|-----------|
-| Frais funéraires | Oui | Forfait 1 500 EUR sans justificatif, ou montant réel |
+| Frais funéraires | Oui | 1 500 EUR sans justificatif (art. 775), sans déduction du réel au-delà |
 | Dettes du défunt (emprunts, factures) | Oui | Justifiées et existantes au jour du décès |
 | Impôts dus par le défunt | Oui | IR, taxe foncière, ISF/IFI |
 | Loyers dus | Oui | Arriérés de loyer |
@@ -134,7 +134,7 @@ Référence complète pour le droit des successions : dévolution, droits, abatt
 | Formulaires | 2705 (déclaration principale), 2705-S (suite), 2706 (immeubles) |
 | Délai | 6 mois après le décès (12 mois si décès hors métropole) |
 | Pénalité de retard | Intérêts de 0,2% par mois (art. 1727 CGI) |
-| Majoration | 10% si dépôt tardif > 6 mois (art. 1728 CGI) |
+| Majoration | 10% seulement à compter du 1er jour du 13e mois suivant le décès (délai de 6 mois) ; 40% si pas de dépôt dans les 90 jours d'une mise en demeure (art. 1728 CGI, BOI-CF-INF-10-20-10 § 60) |
 | Paiement des droits | Comptant au dépôt, ou fractionné/différé sous conditions |
 
 ### Paiement fractionné
@@ -314,7 +314,7 @@ Obligatoire pour constater le transfert de propriété des immeubles suite au d�
 | Délai | 2 mois à compter de l'acceptation |
 | Contenu | Meubles meublants, objets d'art, véhicules, bijoux, comptes |
 
-**Forfait mobilier** (art. 764 CGI) : à défaut d'inventaire, le mobilier est évalué forfaitairement à 5% de l'actif brut successoral. L'inventaire est souvent préférable si le mobilier vaut moins de 5%.
+**Forfait mobilier** (art. 764 CGI) : à défaut de vente publique ou d'inventaire valable, les meubles meublants sont retenus pour au moins 5% de la valeur des autres biens de la succession, avant déduction du passif, sauf preuve contraire écrite (BOFiP 1389-PGP). L'inventaire est souvent préférable si le mobilier vaut moins de 5%.
 
 ## Délais et Calendrier
 

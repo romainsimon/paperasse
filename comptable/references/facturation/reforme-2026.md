@@ -109,7 +109,7 @@ Les PA sont des opérateurs privés immatriculés par la DGFiP. Elles assurent :
 
 Réseau européen d'interopérabilité entre PA. La DGFiP est l'Autorité PEPPOL France. 74 prestataires français connectés (déc. 2025). PEPPOL n'est pas obligatoire pour les PA (elles peuvent s'interconnecter par conventions bilatérales), mais il facilite l'interopérabilité, notamment pour les échanges intra-UE.
 
-## Nouvelles mentions obligatoires (à partir de sept. 2026)
+## Nouvelles mentions obligatoires (sept. 2026 pour les GE et ETI, sept. 2027 pour les PME et micro-entreprises)
 
 En plus des mentions existantes (voir [mentions-obligatoires.md](mentions-obligatoires.md)), les factures devront comporter :
 

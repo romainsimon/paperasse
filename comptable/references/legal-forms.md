@@ -137,7 +137,7 @@ Rémunération gérant:
 | | Rémunération | Dividendes |
 |---|-------------|------------|
 | Déductible IS | Oui | Non |
-| Cotisations sociales | Oui (~80%) | PFU ou prélèvements sociaux (17,2%) |
+| Cotisations sociales | Oui (~80%) | PFU 31,4 % (12,8 % IR + 18,6 % PS) ou barème sur option + 18,6 % de PS pour un dividende encaissé depuis le 01/01/2026 (30 % et 17,2 % en 2025) |
 | Protection sociale | Oui | Non |
 | Trésorerie nécessaire | Oui | Bénéfice distribuable |
 
@@ -337,7 +337,7 @@ Affectation bénéfice:
 
 ### SAS / SASU
 
-- Approbation des comptes (6 mois après clôture)
+- Approbation des comptes : SASU, 6 mois après clôture (art. L227-9 C. com.) ; SAS à plusieurs associés, délai fixé par les statuts (Cass. crim., 7 janvier 2026, n° 24-83.864)
 - Dépôt des comptes au greffe
 - PV de décision de l'associé unique ou AG
 - Rapport de gestion si seuils dépassés

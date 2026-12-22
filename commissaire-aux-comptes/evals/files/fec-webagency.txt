@@ -1,4 +1,4 @@
-JournalCode|JournalLib|EcritureNum|EcritureDate|CompteNum|CompteLib|CompteAuxNum|CompteAuxLib|PieceRef|PieceDate|EcritureLib|Debit|Credit|EcritureLet|DateLet|ValidDate|Montantdevise|Idevise
+JournalCode|JournalLib|EcritureNum|EcritureDate|CompteNum|CompteLib|CompAuxNum|CompAuxLib|PieceRef|PieceDate|EcritureLib|Debit|Credit|EcritureLet|DateLet|ValidDate|Montantdevise|Idevise
 BQ|Banque|001|20250115|5121|Banque Qonto|||QTO-001|20250115|Virement initial capital|1000.00|0.00|||20250115||
 BQ|Banque|001|20250115|1013|Capital souscrit appelé versé|||QTO-001|20250115|Virement initial capital|0.00|1000.00|||20250115||
 BQ|Banque|002|20250201|6135|Locations mobilières|||QTO-002|20250201|Abonnement Heroku - janvier|29.00|0.00|||20250201||

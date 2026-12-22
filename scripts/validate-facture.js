@@ -60,7 +60,7 @@ function validateInvoice(company, invoice, mentions, strict) {
   const ok = [];       // Mentions presentes
 
   const today = new Date().toISOString().slice(0, 10);
-  const is2026Active = today >= '2026-09-01';
+  const is2026Active = today >= '2027-09-01'; // PME et micro-entreprises ; GE et ETI : utiliser --strict
 
   // --- Emetteur ---
   const checkEmetteur = (field, jsonPath, getValue) => {

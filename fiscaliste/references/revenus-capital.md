@@ -7,7 +7,7 @@ Les revenus mobiliers (dividendes, intérêts, plus-values de titres) sont soumi
 | Régime | Taux 2025 | Caractéristiques |
 |--------|-----------|------------------|
 | **PFU (flat tax)** | **30 % pour dividendes / intérêts ; 31,4 % pour PV mobilières et crypto** (voir tableau ci-dessous) | Par défaut. Pas d'abattement. Pas de CSG déductible. |
-| **Barème progressif** | Selon TMI | Sur option **globale** (tous les revenus du capital de l'année). Abattement 40% sur dividendes. CSG déductible 6,8% en N+1. |
+| **Barème progressif** | Selon TMI | Sur option **globale** (tous les revenus du capital de l'année). Abattement 40% sur dividendes. CSG déductible 6,8% (l'année même si les PS sont prélevés à la source, en N+1 s'ils le sont par voie de rôle). |
 
 ### Taux PS différenciés (LFSS 2026)
 
@@ -29,7 +29,7 @@ Voir `data/pfu-prelevements-sociaux.json` pour les taux exacts.
 | 30% | À chiffrer | Selon composition : dividendes (abattement 40%) vs intérêts/PV (pas d'abattement) |
 | 41% ou 45% | PFU | Flat tax 12,8% < TMI 41%/45% |
 
-**Règle absolue** : l'option barème est **globale** : elle engage TOUS les revenus du capital du foyer pour l'année. Elle était **irrévocable** jusqu'aux revenus 2025 ; la LFI 2026 (loi n° 2026-103, art. 126 ; art. 200 A CGI) a supprimé ce caractère irrévocable (brochure IR 2026, nouveautés). Ne jamais recommander sans avoir vérifié la composition complète.
+**Règle absolue** : l'option barème est **globale** : elle engage TOUS les revenus du capital du foyer pour l'année, hors actifs numériques (option distincte, case 3CN, art. 200 C CGI). Elle reste **irrévocable** pour les revenus 2025 et antérieurs après la date limite de déclaration ; la LFI 2026 (loi n° 2026-103, art. 126 ; art. 200 A CGI) permet d'y renoncer à partir des revenus 2026, dans le délai de réclamation ou en cours de contrôle (service-public.gouv.fr F34913). Ne jamais recommander sans avoir vérifié la composition complète.
 
 ### Exemple de calcul comparatif
 
@@ -44,7 +44,7 @@ Foyer célibataire, TMI 30%, **dividendes 10 000 € encaissés en 2025** :
 - Assiette IR : 10 000 × (1 − 0,40) = 6 000 €
 - IR : 6 000 × 30% = 1 800 €
 - PS : 10 000 × 17,2% = 1 720 €
-- CSG déductible N+1 : 10 000 × 6,8% × 30% (économie) = 204 € (N+1)
+- CSG déductible du revenu 2025 (PS prélevés à la source) : 10 000 × 6,8% × 30% (économie) = 204 €
 - Total net : 3 520 − 204 = **3 316 €**
 
 → Ici, PFU avantageux (3 000 € < 3 316 €) malgré l'abattement 40%.
@@ -92,7 +92,7 @@ Régime distinct : méthode PAMC (prix acquisition moyen pondéré) sur l'ensemb
 - Composition : CSG + CRDS + prélèvement de solidarité
 - Taux différencié depuis la LFSS 2026 (voir table en haut du document) : 18,6 % pour les revenus du patrimoine dès 2025, 17,2 % puis 18,6 % au 01/01/2026 pour les produits de placement, 17,2 % inchangé pour AV/foncier nu/SCPI/épargne logement (voir la liste ci-dessous)
 - **Sous PFU** : PS inclus dans le taux global (30 % ou 31,4 % selon la nature du revenu)
-- **Sous barème** : PS séparés de l'IR (mais CSG 6,8 % déductible en N+1)
+- **Sous barème** : PS séparés de l'IR (CSG 6,8 % déductible : l'année même si prélevée à la source, en N+1 si voie de rôle)
 
 **Cas restant à 17,2 % de manière permanente** (exclus de la hausse LFSS 2026) :
 - Assurance-vie et contrats de capitalisation
@@ -107,7 +107,7 @@ Régime distinct : méthode PAMC (prix acquisition moyen pondéré) sur l'ensemb
 - Montant : 6,8% de la base
 - **Condition** : uniquement sous option barème progressif
 - **Zéro déductible sous PFU**
-- Imputée en N+1 sur le RNI → économie = CSG déductible × TMI N+1
+- Déduite du revenu global de l'année de son paiement (art. 154 quinquies, II CGI) : l'année même pour les PS prélevés à la source (ligne 2BH), en N+1 pour les PS par voie de rôle → économie = CSG déductible × TMI de l'année de déduction
 
 ## Enveloppes fiscales spécifiques
 

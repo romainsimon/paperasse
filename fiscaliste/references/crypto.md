@@ -52,9 +52,9 @@ plus_value_cession = prix_cession − (prix_total_acquisition_portefeuille × pr
 
 ### Option barème (depuis revenus 2023)
 
-Possible depuis la LFI 2022 (applicable revenus 2023). **Avantageuse si TMI ≤ 11%.**
+Possible depuis la LFI 2022 (applicable revenus 2023). **Avantageuse si TMI ≤ 11%.** Pour les revenus 2025, l'option est **irrévocable** après la date limite de déclaration (modifiable jusque-là, BOI-RPPM-PVBMC-30-30). La suppression de l'irrévocabilité par la LFI 2026 (art. 126) vise l'art. 200 A, pas l'art. 200 C.
 
-**Rappel** : l'option barème est **globale** — s'applique à tous les revenus du capital de l'année (y compris dividendes, intérêts, PV mobilières). Arbitrage à faire au niveau global.
+**Rappel** : l'option pour les actifs numériques (case **3CN**, art. 200 C CGI) est **indépendante** de l'option 2OP (art. 200 A, 2) : on peut mettre au barème les seules plus-values sur actifs numériques et laisser dividendes, intérêts et PV mobilières au PFU, ou l'inverse. Elle porte sur l'ensemble des cessions d'actifs numériques du foyer pour l'année (impots.gouv.fr ; BOI-RPPM-PVBMC-30-30).
 
 ## Exonération du petit portefeuille
 

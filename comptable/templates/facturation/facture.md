@@ -65,11 +65,11 @@
 |------------|--------|-------------|
 | `company.*` | company.json | Oui |
 | `client.*` | Fourni par l'utilisateur | Oui |
-| `client.siren` | Fourni par l'utilisateur | Oui (B2B, à partir de sept. 2026) |
+| `client.siren` | Fourni par l'utilisateur | Oui (B2B, GE/ETI dès sept. 2026, PME/micro dès sept. 2027) |
 | `invoice.number` | Séquence auto (company.json invoicing) | Oui |
 | `invoice.date` | Date du jour ou fournie | Oui |
 | `invoice.due_date` | Calculée depuis payment.default_terms | Oui |
-| `invoice.category` | "Prestation de services" / "Livraison de biens" / "Mixte" | Oui (à partir de sept. 2026) |
+| `invoice.category` | "Prestation de services" / "Livraison de biens" / "Mixte" | Oui (GE/ETI dès sept. 2026, PME/micro dès sept. 2027) |
 | `invoice.delivery_address` | Fourni si différent de client.address | Conditionnel (2026) |
 | `line.*` | Fourni par l'utilisateur | Oui |
 | `payment.*` | company.json payment | Oui |

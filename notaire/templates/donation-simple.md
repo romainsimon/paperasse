@@ -137,7 +137,7 @@ Le Donateur déclare :
 |------|--------|:-------:|:-------------------:|
 | {{donation_ant_1.date}} | {{donation_ant_1.nature}} | {{donation_ant_1.montant}} EUR | {{donation_ant_1.abattement}} EUR |
 
-*(Les donations de moins de 15 ans sont rappelées fiscalement — art. 784 CGI)*
+*(Les donations de moins de 15 ans sont rappelées fiscalement, art. 784 CGI, sauf les dons de sommes d'argent exonérés au titre de l'art. 790 G et régulièrement déclarés)*
 
 ---
 
@@ -199,7 +199,7 @@ Et après lecture, les parties ont signé avec le notaire.
 - La donation entre vifs est **irrévocable** (art. 894 C. civ.), sauf les trois cas d'exception (inexécution des charges, ingratitude, survenance d'enfants si stipulé)
 - La donation doit être faite par **acte notarié** (art. 931 C. civ.), sauf le don manuel
 - La donation ne peut pas excéder la **quotité disponible** si le donateur a des héritiers réservataires
-- Le don manuel (argent, meubles, valeurs mobilières remis de la main à la main) ne nécessite pas d'acte notarié mais doit être déclaré fiscalement (formulaire 2735)
+- Le don manuel (argent, meubles, valeurs mobilières remis de la main à la main) ne nécessite pas d'acte notarié mais doit être déclaré fiscalement (en ligne sur impots.gouv.fr ; formulaire papier 2735 par exception)
 
 ---
 

@@ -40,7 +40,7 @@ C'est la seule information fiscale qu'on ne peut pas déduire. Demander :
 
 Proposer les options :
 - Franchise en base (pas de TVA facturée)
-- Réel simplifié (déclaration annuelle CA12)
+- Réel simplifié (déclaration annuelle CA12 ; supprimé pour la TVA au 1er janvier 2027, puis réel normal)
 - Réel normal (déclaration mensuelle CA3)
 
 ## Étape 3 : Comptes bancaires

@@ -46,7 +46,7 @@ Procédure : espace impots.gouv.fr → "Gérer mon prélèvement à la source" �
 
 Cas fréquent (perte d'emploi → ARE) : un taux personnalisé calculé sur une année d'activité élevée reste appliqué jusqu'au septembre suivant. Pour récupérer la trésorerie immédiatement plutôt que d'attendre la mise à jour de septembre, faire une modulation à la baisse. L'**ARE bénéficie de l'abattement de 10 %** (revenu de remplacement, BOI-RSA-BASE-30-50-20) : saisir le **net imposable** sans retrancher soi-même le 10 % (le système l'applique).
 
-**Pénalité si modulation à la baisse excessive** (majoration 10 % si écart > 10 % et non justifié). Si reprise d'emploi en cours d'année, refaire une modulation à la hausse (sans seuil, sans pénalité).
+**Pénalité si modulation à la baisse excessive** (art. 1729 G, 2 CGI) : majoration de 10 % si le prélèvement est inférieur de plus de 10 % à celui qui aurait dû être effectué ; au-delà de 30 %, le taux est égal à la moitié de l'écart (écart de 40 % : 20 %). Pas de majoration si l'erreur d'estimation est de bonne foi ou tient à des éléments difficilement prévisibles. Si reprise d'emploi en cours d'année, refaire une modulation à la hausse (sans seuil, sans pénalité).
 
 ## Régularisation annuelle
 
@@ -80,7 +80,7 @@ Pour les indépendants, fonciers, pensions :
 
 ### Primo-déclarant / démarrage d'activité
 
-Première année : aucun taux historique → taux neutre appliqué. Possibilité d'anticiper l'acompte en déclarant une estimation de revenus.
+Première année d'un revenu soumis à acompte (indépendant, gérant art. 62, foncier) : aucun revenu de cette catégorie en N-2 ou N-1, donc aucun acompte calculé ni dû et aucun taux neutre appliqué d'office ; l'impôt est réglé en N+1, sauf acompte spontané sur estimation, de montant libre (BOI-IR-PAS-20-30-30 § 1 à 50). Salarié sans taux transmis à l'employeur : taux neutre.
 
 ### Mariage / PACS en cours d'année
 
@@ -102,7 +102,7 @@ Fraction imposable soumise au PAS au taux en vigueur. Peut faire exploser le pr�
 ## Pièges fréquents
 
 1. **Ne pas signaler un changement familial** : taux PAS inadapté pendant des mois → régul lourde.
-2. **Modulation à la baisse trop agressive** : pénalité 10 % si écart > 10 % non justifié.
+2. **Modulation à la baisse trop agressive** : majoration de 10 % si écart > 10 % non justifié, égale à la moitié de l'écart au-delà de 30 %.
 3. **Oublier de renoncer à l'acompte crédits d'impôt** : remboursement à faire en N+1 si la dépense n'a pas été reconduite.
 4. **Confondre "PAS" et "impôt payé"** : le PAS est un acompte ; le solde (ou le remboursement) vient en N+1 après déclaration.
 5. **Primo-déclarant au taux neutre** : souvent **supérieur** au taux personnalisé pour un célibataire à revenu modeste → vérifier et demander le taux personnalisé après la 1re déclaration.

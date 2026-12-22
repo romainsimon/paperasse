@@ -40,7 +40,7 @@
 |------|------------|------------|
 | 2ème jour ouvré | **CVAE** : déclaration 1330-CVAE et solde 1329-DEF | 1330-CVAE / 1329-DEF |
 | 2ème jour ouvré | **DAS2** (honoraires versés > 2 400 €/bénéficiaire/an ; exercice décalé : 3 mois après la clôture) | DAS2 |
-| 2ème jour ouvré | **Liasse fiscale** (clôture 31/12) | 2065 (IS) / 2031 (BIC) |
+| 2ème jour ouvré | **Liasse fiscale** (clôture 31/12), + 15 jours calendaires en téléprocédure (20 mai en 2026) | 2065 (IS) / 2031 (BIC) |
 | 2ème jour ouvré | **CA12** TVA régime simplifié | CA12 |
 | 15 | **Solde IS** (clôture 31/12) | 2572 |
 | 15 | DSN avril | DSN |
@@ -120,7 +120,7 @@
 | Acompte 3 | 15 septembre |
 | Acompte 4 | 15 décembre |
 | Solde (clôture 31/12) | 15 mai |
-| Liasse fiscale | 2ème jour ouvré après 1er mai |
+| Liasse fiscale | 2ème jour ouvré après 1er mai, + 15 jours calendaires en téléprocédure |
 
 **Pour clôtures autres que 31/12:**
 - Solde: 15 du 4ème mois suivant la clôture
@@ -133,7 +133,7 @@
 |---------|--------------|
 | Mois M | Entre le 15 et le 24 du mois M+1, à la date indiquée dans l'espace professionnel (service-public F23566) |
 
-**Régime réel simplifié:**
+**Régime réel simplifié** (supprimé pour la TVA au 1er janvier 2027, puis CA3 trimestrielle ou mensuelle ; voir tva.md) :
 | Événement | Échéance |
 |-----------|----------|
 | Acompte 1 | 15-24 juillet |
@@ -201,7 +201,8 @@ Prélèvement le 5 ou le 20 de chaque mois (au choix).
 | Forme | Délai après clôture |
 |-------|---------------------|
 | SARL/EURL | 6 mois |
-| SAS/SASU | 6 mois |
+| SASU (associé unique) | 6 mois (art. L227-9 C. com.) |
+| SAS à plusieurs associés | Pas de délai légal de 6 mois : délai fixé par les statuts (Cass. crim., 7 janvier 2026, n° 24-83.864) ; dividendes à verser dans les 9 mois |
 | SA | 6 mois |
 
 ### Dépôt des Comptes au Greffe
@@ -231,7 +232,7 @@ Prélèvement le 5 ou le 20 de chaque mois (au choix).
 | Obligation | Particularité |
 |------------|---------------|
 | CFE | Exonération totale |
-| IS acomptes | Basés sur estimation, dispense si < 3 000 € |
+| IS acomptes | Aucun au cours du premier exercice ou de la première période d'imposition, sans condition de montant (art. 1668, 1 CGI ; BOI-IS-DECLA-20-30 § 1) |
 | TVA | Régime choisi à la création |
 
 ### Cessation d'Activité

@@ -8,9 +8,9 @@
 
 | Étape | Délai | Date limite |
 |---|---|---|
-| Approbation des comptes | 6 mois après la clôture | {{deadline_approbation}} |
-| Dépôt au greffe | 30 jours après l'approbation | {{deadline_depot}} |
-| Déclaration IS (2065) | 2e jour ouvré suivant le 1er mai | {{deadline_is}} |
+| Approbation des comptes | 6 mois après la clôture (SAS à plusieurs associés : délai fixé par les statuts) | {{deadline_approbation}} |
+| Dépôt au greffe | 1 mois après l'approbation (2 mois par voie électronique) | {{deadline_depot}} |
+| Déclaration IS (2065) | 2e jour ouvré suivant le 1er mai, + 15 jours calendaires en téléprocédure | {{deadline_is}} |
 | Paiement IS | 15 mai | {{deadline_paiement_is}} |
 
 ---

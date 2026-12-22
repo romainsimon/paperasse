@@ -36,7 +36,7 @@ Conformité e-facturation — {{company.name}}
 Facture — {{company.name}} → {{client}}
 - [ ] Numéro de facture (séquence chronologique continue)
 - [ ] Date d'émission
-- [ ] Identité émetteur complète (nom, SIREN, SIRET, adresse, forme juridique)
+- [ ] Identité émetteur complète (nom, SIREN ou SIRET, adresse, forme juridique)
 - [ ] Identité client complète (nom, adresse, SIREN si professionnel)
 - [ ] Numéro TVA intracommunautaire (si régime réel)
 - [ ] Description détaillée des prestations / biens
@@ -46,9 +46,10 @@ Facture — {{company.name}} → {{client}}
 - [ ] Date d'échéance de paiement
 - [ ] Conditions de paiement
 - [ ] Pénalités de retard et indemnité forfaitaire
-- [ ] [2026+] **Catégorie d'opération** (biens / services / mixte) — obligation distincte de la description, toujours flagger si absente (biens / services / mixte)
-- [ ] [2026+] SIREN du client (si B2B domestique)
+- [ ] [GE/ETI 09/2026, PME/micro 09/2027] **Catégorie d'opération** (biens / services / mixte) : obligation distincte de la description, flagger si absente une fois l'échéance applicable
+- [ ] [GE/ETI 09/2026, PME/micro 09/2027] SIREN du client (si B2B domestique)
 - [ ] [2026+] Adresse de livraison (si différente de facturation)
+- Repère [2026+] : obligatoire au 1er septembre 2026 pour les GE et ETI, au 1er septembre 2027 pour les PME et micro-entreprises
 - [ ] Mention spéciale si applicable (franchise TVA, autoliquidation, etc.)
 ```
 
@@ -58,7 +59,7 @@ Facture — {{company.name}} → {{client}}
 Validation — Facture {{numéro}}
 - [ ] Numéro présent et conforme à la séquence
 - [ ] Date d'émission présente
-- [ ] Émetteur : nom, SIREN, SIRET, adresse, forme juridique
+- [ ] Émetteur : nom, SIREN ou SIRET, adresse, forme juridique
 - [ ] Client : nom, adresse
 - [ ] Client : SIREN (obligatoire 2026+ pour B2B)
 - [ ] Désignation précise des biens/services (distincte de quantité/prix)
@@ -69,8 +70,8 @@ Validation — Facture {{numéro}}
 - [ ] Montant TTC
 - [ ] Date d'échéance, conditions de paiement
 - [ ] Pénalités de retard (taux, indemnité forfaitaire 40 EUR)
-- [ ] [2026+] **Catégorie d'opération** (biens / services / mixte) — obligation distincte de la description, toujours flagger si absente
-- [ ] [2026+] Adresse de livraison si différente
+- [ ] [GE/ETI 09/2026, PME/micro 09/2027] **Catégorie d'opération** (biens / services / mixte) : obligation distincte de la description, flagger si absente une fois l'échéance applicable
+- [ ] [GE/ETI 09/2026, PME/micro 09/2027] Adresse de livraison si différente
 - [ ] Mention franchise TVA si applicable (art. 293 B du CGI)
 - [ ] Format Factur-X si émission électronique
 ```

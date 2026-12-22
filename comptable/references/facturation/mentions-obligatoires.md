@@ -10,7 +10,7 @@ Base légale : articles 289 et 242 nonies A du CGI, article L441-9 du Code de co
 |---------|-------------|---------|
 | Nom ou dénomination sociale | Art. 242 nonies A, I-1° | "DevStudio SASU" |
 | Adresse du siège social | Art. 242 nonies A, I-1° | "5 rue de la Paix, 75002 Paris" |
-| SIREN ou SIRET | Art. 242 nonies A, I-1° | "SIRET 12345678900014" |
+| SIREN (SIRET admis, non exigé) | Art. 242 nonies A, I-1° ; C. com. R123-237 | "SIREN 123456789" |
 | Numéro RCS et ville | Code de commerce | "RCS Paris" |
 | Forme juridique | Code de commerce | "SASU au capital de 1 000 EUR" |
 | Capital social | Code de commerce (sociétés) | inclus ci-dessus |
@@ -20,45 +20,47 @@ Base légale : articles 289 et 242 nonies A du CGI, article L441-9 du Code de co
 
 | Mention | Base légale | Exemple |
 |---------|-------------|---------|
-| Nom ou dénomination sociale | Art. 242 nonies A, I-3° | "Client SAS" |
-| Adresse | Art. 242 nonies A, I-3° | "10 avenue des Champs-Élysées, 75008 Paris" |
-| **SIREN** (nouveau 2026) | Réforme 2026 | "SIREN 987654321" |
-| Numéro TVA intracommunautaire | Art. 242 nonies A, I-4° | Si opération intra-UE |
+| Nom ou dénomination sociale | Art. 242 nonies A, I-1° | "Client SAS" |
+| Adresse | Art. 242 nonies A, I-1° | "10 avenue des Champs-Élysées, 75008 Paris" |
+| **SIREN** (réforme, 09/2027 pour PME et micro) | Réforme 2026 | "SIREN 987654321" |
+| Numéro TVA intracommunautaire | Art. 242 nonies A, I-3° et 4° | Si opération intra-UE |
 
 ### Informations sur la facture
 
 | Mention | Base légale | Détail |
 |---------|-------------|--------|
-| Numéro de facture | Art. 242 nonies A, I-5° | Séquence chronologique continue, unique |
+| Numéro de facture | Art. 242 nonies A, I-7° | Séquence chronologique continue, unique |
 | Date d'émission | Art. 242 nonies A, I-6° | Date du jour de facturation |
-| Date de livraison / exécution | Art. 242 nonies A, I-7° | Si différente de la date de facture |
+| Date de livraison / exécution | Art. 242 nonies A, I-10° | Si différente de la date de facture |
 
 ### Description des biens/services
 
 | Mention | Base légale | Détail |
 |---------|-------------|--------|
 | Désignation précise | Art. 242 nonies A, I-8° | Nature, marque, référence |
-| Quantité | Art. 242 nonies A, I-9° | Nombre d'unités |
-| Prix unitaire HT | Art. 242 nonies A, I-10° | Par unité |
-| **Catégorie d'opération** (nouveau 2026) | Réforme 2026 | "Prestation de services" / "Livraison de biens" / "Mixte" |
+| Quantité | Art. 242 nonies A, I-8° | Nombre d'unités |
+| Prix unitaire HT | Art. 242 nonies A, I-8° | Par unité |
+| **Catégorie d'opération** (réforme, 09/2027 pour PME et micro) | Art. 242 nonies A, I-8° bis | "Prestation de services" / "Livraison de biens" / "Mixte" |
 
 ### Montants
 
 | Mention | Base légale | Détail |
 |---------|-------------|--------|
 | Montant total HT | Art. 242 nonies A, I-11° | Somme des lignes |
-| Taux de TVA applicable | Art. 242 nonies A, I-12° | Par taux distinct |
-| Montant de TVA | Art. 242 nonies A, I-12° | Par taux distinct |
-| Montant total TTC | Art. 242 nonies A, I-13° | HT + TVA |
-| Remises, rabais, ristournes | Art. 242 nonies A, I-14° | Si applicable |
+| Taux de TVA applicable | Art. 242 nonies A, I-8° et 11° | Par taux distinct |
+| Montant de TVA | Art. 242 nonies A, I-11° | Par taux distinct |
+| Montant total TTC | service-public F31808 | HT + TVA |
+| Remises, rabais, ristournes | Art. 242 nonies A, I-9° | Si applicable |
 
 ### Conditions de paiement
+
+L'art. L441-9 C. com. vise les achats et prestations pour une activité professionnelle. Sur une facture à un particulier non professionnel, ces mentions ne sont pas exigées à ce titre, et l'indemnité de 40 EUR ne peut être réclamée qu'à un professionnel (service-public F31808).
 
 | Mention | Base légale | Détail |
 |---------|-------------|--------|
 | Date d'échéance | Art. L441-9 C.com | Date limite de paiement |
 | Conditions d'escompte | Art. L441-9 C.com | Si escompte pour paiement anticipé |
-| Taux de pénalités de retard | Art. L441-10 C.com | Minimum : 3x le taux d'intérêt légal |
+| Taux de pénalités de retard | Art. L441-10 C.com | Minimum : 3x le taux d'intérêt légal ; à défaut de stipulation : taux BCE + 10 points |
 | Indemnité forfaitaire de recouvrement | Art. L441-10 C.com | **40 EUR** (obligatoire) |
 | Conditions de règlement | Art. L441-9 C.com | Virement, chèque, etc. |
 
@@ -66,10 +68,10 @@ Base légale : articles 289 et 242 nonies A du CGI, article L441-9 du Code de co
 
 | Mention | Obligatoire à partir de | Détail |
 |---------|------------------------|--------|
-| SIREN du client | Sept. 2026 | Pour les transactions B2B domestiques |
-| Catégorie d'opération | Sept. 2026 | Biens / services / mixte |
-| Adresse de livraison | Sept. 2026 | Si différente de l'adresse de facturation |
-| Option TVA sur les débits | Sept. 2026 | Si l'entreprise a opté |
+| SIREN du client | Sept. 2026 (GE, ETI) ; sept. 2027 (PME, micro) | Pour les transactions B2B domestiques |
+| Catégorie d'opération | Sept. 2026 (GE, ETI) ; sept. 2027 (PME, micro) | Biens / services / mixte |
+| Adresse de livraison | Sept. 2026 (GE, ETI) ; sept. 2027 (PME, micro) | Si différente de l'adresse de facturation |
+| Option TVA sur les débits | Sept. 2026 (GE, ETI) ; sept. 2027 (PME, micro) | Si l'entreprise a opté |
 
 ## Mentions spéciales selon le régime
 

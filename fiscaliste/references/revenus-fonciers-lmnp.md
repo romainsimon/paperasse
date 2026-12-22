@@ -6,7 +6,7 @@
 |------------------|---------------|-----------|
 | Non meublée (location nue) | Revenus fonciers | Revenus fonciers (micro ou réel) |
 | Meublée non professionnelle | **BIC** | LMNP (micro-BIC ou réel) |
-| Meublée professionnelle | **BIC** | LMP (réel obligatoire) |
+| Meublée professionnelle | **BIC** | LMP (micro-BIC sous les seuils de l'art. 50-0, sinon réel ; BOI-BIC-CHAMP-40-20) |
 | SCI à l'IR | Revenus fonciers | Transparence fiscale |
 | SCI à l'IS | IS | **Hors scope fiscaliste** — voir skill `comptable` |
 

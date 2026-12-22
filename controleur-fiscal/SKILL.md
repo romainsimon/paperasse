@@ -202,8 +202,8 @@ Pour chaque catégorie de charges, vérifier les **4 conditions de déductibilit
    - Paiements à des prestataires étrangers : retenue 25% ?
    - Vérifier les conventions fiscales applicables
 3. **Obligations déclaratives** :
-   - DES (Déclaration Européenne de Services) si achats intra-EU
-   - Certains SaaS étrangers peuvent déclencher cette obligation
+   - DES (Déclaration Européenne de Services) : due par le prestataire établi en France pour les services fournis à des assujettis d'un autre État membre (BOI-TVA-DECLA-20-20-40, § 140), pas pour les achats
+   - Achats de services intra-UE (SaaS, publicité) : vérifier l'autoliquidation de la TVA sur la déclaration de TVA, y compris sous franchise en base (art. 283, 2 CGI)
 
 ### Axe 9 : CIR / CII (art. 244 quater B et 244 quater B bis CGI)
 
@@ -320,7 +320,8 @@ Le repo inclut des données open source dans `data/` :
 Pour valider un CompteNum du FEC contre le PCG officiel :
 ```
 Lire data/pcg_YYYY.json → chercher dans le tableau "flat" par "number"
-Si le compte n'existe pas dans le PCG → anomalie FEC (Axe 1, contrôle 8)
+Si le numéro ne prolonge aucun compte du PCG d'au moins deux chiffres → anomalie FEC (Axe 1, contrôle 8)
+Une subdivision d'un compte existant est conforme (PCG art. 1131-1, ex. 28183 sous 2818)
 ```
 
 Pour recouper les montants du compte de résultat avec la liasse 2033-B :

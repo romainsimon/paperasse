@@ -117,7 +117,7 @@ Méthodes d'évaluation :
 
 **Rappel fiscal de 15 ans** (art. 784 CGI) :
 
-Toutes les donations consenties par le même donateur au même donataire au cours des **15 années précédentes** sont rappelées pour le calcul des droits.
+Toutes les donations consenties par le même donateur au même donataire au cours des **15 années précédentes** sont rappelées pour le calcul des droits, sauf les dons de sommes d'argent exonérés au titre de l'art. 790 G et régulièrement déclarés (BOI-ENR-DMTG-20-20-20 § 230).
 
 **Ce que cela signifie concrètement :**
 - Les abattements se reconstituent tous les 15 ans
@@ -224,8 +224,9 @@ Le notaire publie l'acte au **Service de Publicité Foncière (SPF)** dans les 2
 - Droits payables au moment du dépôt
 
 **Don manuel ou don familial** :
-- Le donataire doit déclarer dans le mois suivant la révélation du don
-- Formulaire **2735** (cerfa n°11278) à déposer au SIE du domicile du donataire
+- Don manuel : le donataire déclare dans le mois suivant la révélation du don
+- Don familial de l'art. 790 G : dans le mois suivant la **date du don**, sous peine de perdre l'exonération de 31 865 EUR
+- Déclaration **en ligne** sur impots.gouv.fr (depuis le 1er janvier 2026, décret n° 2025-1082). Le formulaire papier **2735** (cerfa n°11278), déposé au service de l'enregistrement du domicile du donataire, reste réservé aux exceptions : notamment donataire mineur ou majeur protégé dont le donateur n'est pas le représentant, impôt étranger imputable, Dutreil, art. 790 A bis, droit de retour, œuvre d'art, don antérieur de moins de 15 ans déclaré sur papier et taxé, représentation, résidence principale sans internet ou impossibilité de déclarer en ligne
 - Ou formulaire **2734** pour les dons > 15 000 EUR avec option pour le paiement différé
 
 **Paiement fractionné** (art. 1717 CGI) :
@@ -265,13 +266,13 @@ Donner des parts de SCI plutôt que l'immeuble directement permet :
 
 **Don manuel** (art. 757 CGI) :
 - Remise matérielle d'un bien meuble (argent, chèque, virement, bijoux, meubles, titres)
-- Déclaration sur formulaire 2735 dans le mois suivant la révélation
+- Déclaration en ligne (formulaire papier 2735 par exception) dans le mois suivant la révélation
 - Mêmes abattements et barème que la donation notariée
 
 **Don familial de sommes d'argent** (art. 790 G CGI) :
 - Abattement spécifique de **31 865 EUR** (cumulable avec l'abattement classique)
 - Conditions : donateur < 80 ans, donataire majeur, en ligne directe (ou neveu/nièce)
-- Déclaration sur formulaire 2735
+- Déclaration en ligne (formulaire papier 2735 par exception) dans le mois suivant la **date du don** ; au-delà, l'exonération est perdue
 - Exemple : un parent de 65 ans peut donner 131 865 EUR à un enfant majeur en franchise de droits (100 000 + 31 865)
 
 ### Donation et divorce
@@ -288,9 +289,10 @@ Si le donataire divorce après la donation :
 
 | Action | Délai | Conséquence du retard |
 |--------|-------|-----------------------|
-| Déclaration don manuel (formulaire 2735) | 1 mois après révélation | Pénalités de retard |
+| Déclaration don manuel (en ligne, 2735 papier par exception) | 1 mois après révélation | Pénalités de retard |
 | Publication au SPF (si immeuble) | 2 mois après signature | Inopposabilité aux tiers |
 | Paiement des droits | Au moment du dépôt | Intérêts 0,2%/mois |
+| Déclaration don familial (art. 790 G) | 1 mois après la date du don | Perte de l'exonération de 31 865 EUR |
 | Rappel fiscal | 15 ans | L'abattement se reconstitue |
 
 ---

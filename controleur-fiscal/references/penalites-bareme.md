@@ -7,7 +7,7 @@
 | Taux mensuel | 0,20% |
 | Taux annuel | 2,40% |
 | Point de départ | 1er jour du mois suivant l'exigibilité |
-| Point d'arrêt | Dernier jour du mois du paiement |
+| Point d'arrêt | Dernier jour du mois du paiement ; en cas de rectification, dernier jour du mois de la proposition de rectification, ou de l'émission du rôle si échelonnement (CGI art. 1727, IV, 4 ; BOI-CF-INF-10-10-20, § 130) |
 
 ### Exemple de calcul
 
@@ -22,7 +22,7 @@ Total : 153,60
 
 | Situation | Taux | Condition |
 |-----------|------|-----------|
-| Insuffisance de bonne foi (déclaration déposée) | 0% | Intérêt de retard seul : le 10% de l'art. 1758 A ne vise que l'impôt sur le revenu, pas l'IS |
+| Insuffisance de bonne foi (déclaration déposée) | 0% | Intérêt de retard seul, et aucun si l'insuffisance n'excède pas 1/20 de la base retenue (art. 1727, II) : le 10% de l'art. 1758 A ne vise que l'impôt sur le revenu, pas l'IS |
 | Dépôt tardif ou défaut de déclaration | 10% | Art. 1728, 1-a : 40% à défaut de dépôt dans les 30 jours d'une mise en demeure, 80% en cas d'activité occulte |
 | Manquement délibéré | 40% | Intention prouvée de frauder |
 | Manoeuvres frauduleuses | 80% | Stratagèmes, faux documents |

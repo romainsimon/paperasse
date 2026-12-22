@@ -17,7 +17,7 @@ const path = require("path");
 
 const COLONNES = [
   "JournalCode", "JournalLib", "EcritureNum", "EcritureDate", "CompteNum", "CompteLib",
-  "CompteAuxNum", "CompteAuxLib", "PieceRef", "PieceDate", "EcritureLib", "Debit", "Credit",
+  "CompAuxNum", "CompAuxLib", "PieceRef", "PieceDate", "EcritureLib", "Debit", "Credit",
   "EcritureLet", "DateLet", "ValidDate", "Montantdevise", "Idevise",
 ];
 
@@ -84,7 +84,7 @@ function analyser(texte, opts) {
   const format = {
     separateur: lignes[0].includes("|") ? "|" : (lignes[0].includes("\t") ? "tabulation" : "inconnu"),
     colonnes: entete.length,
-    entete_conforme: COLONNES.every((c, i) => (entete[i] || "").toLowerCase() === c.toLowerCase()),
+    entete_conforme: COLONNES.every((c, i) => (entete[i] || "").toLowerCase().replace(/^compteaux/, "compaux") === c.toLowerCase()),
   };
   if (format.colonnes !== 18) anomalies.push({ controle: "format", detail: `${format.colonnes} colonnes au lieu de 18` });
   if (!format.entete_conforme) anomalies.push({ controle: "format", detail: "en-tête différent de l'ordre de l'art. A. 47 A-1 LPF" });

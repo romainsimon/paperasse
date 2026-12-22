@@ -76,6 +76,7 @@
       "taux_reduit_sur_option": {
         "taux": 0.04,
         "condition_assiette_max": 32076,
+        "millesime_assiette_max": "revenus 2025 (appel 2026), 3 × 10 692 ; revenus 2026 : 32 454 attendus (3 × 10 818, non publié par l'IRCEC)",
         "option_avant": "30 novembre",
         "source": "IRCEC, « mon mémo » 2026 : « opter avant le 30 novembre pour un taux réduit à 4 % si votre assiette sociale ne dépasse pas 32 076 euros » — https://www.ircec.fr/wp-content/uploads/2026/02/mon-memo-ircec.pdf"
       },
@@ -112,7 +113,7 @@
     "revenus_accessoires": {
       "texte": "CSS R. 382-1-2 (version 27/09/2026)",
       "categories": [
-        "cours dans l'atelier ou le studio de l'auteur, ateliers artistiques ou d'écriture",
+        "cours dans l'atelier ou le studio de l'auteur, ateliers artistiques ou d'écriture, transmission du savoir de l'auteur à ses pairs (hors salariat, L. 311-2)",
         "rencontres publiques et débats hors présentation de l'œuvre (celle-ci = revenu principal) — un canal réservé à des abonnés n'est PAS une « rencontre publique » (R. 382-1-2, I 2°) : prestation de service, donc micro-entreprise",
         "participation à l'œuvre d'un autre artiste-auteur sans création originale",
         "représentation dans les instances de gouvernance (non plafonnée)"

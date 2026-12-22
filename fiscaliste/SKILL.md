@@ -288,7 +288,7 @@ Des **scénarios illustratifs** sont fournis dans [`examples/`](examples/README.
 4. RNI ÷ nombre de parts → quotient
 5. Barème progressif sur le quotient → impôt par part
 6. × nombre de parts → impôt brut
-7. Plafonnement du gain QF (si enfants à charge) : **toujours comparer gain réel vs gain max (N × 1 807 €)**
+7. Plafonnement du gain QF (si enfants à charge) : **toujours comparer gain réel vs gain max (N × plafond de l'année de revenus ; 1 807 € pour 2025)**
 8. Décote (si impôt brut < seuil)
 9. Réductions d'impôt (Pinel, dons, FCPI…) → impôt après réductions
 10. Crédits d'impôt (garde d'enfant, emploi à domicile) → impôt net final
@@ -312,9 +312,9 @@ Ces points sont systématiquement vérifiés par les utilisateurs exigeants — 
 ### Pour toute simulation IR
 
 - Vérifier le plafonnement QF : calculer l'impôt avec et sans les enfants, puis comparer
-  le gain réel au plafond théorique (nb_demi_parts × 1 807 €).
-- Utiliser les tranches 2025 inlinées ci-dessus (11 600 / 29 579 / 84 577 / 181 917).
-- Tester la décote (seuil 1 982 € célib / 3 277 € couple) même si non applicable.
+  le gain réel au plafond théorique (nb_demi_parts × plafond de l'année ; 1 807 € pour les revenus 2025).
+- Utiliser les tranches de l'année de revenus : pour 2025, celles inlinées ci-dessus ; pour une autre année, `data/revenus-AAAA/`.
+- Tester la décote avec les seuils de la même année (revenus 2025 : 1 982 € célib / 3 277 € couple), même si non applicable.
 
 ### Pour un PER
 

@@ -97,14 +97,14 @@ Afficher les prochaines échéances (7-30 jours), adaptées au régime de l'entr
 - 🟡 15-30 jours
 
 **Échéances facturation électronique** (vérifier `einvoicing` dans company.json) :
-- 1er sept. 2026 : réception obligatoire (toutes entreprises assujetties TVA, même en franchise)
-- 1er sept. 2026 : émission obligatoire (GE et ETI)
+- Depuis le 1er sept. 2026 : réception obligatoire (toutes entreprises assujetties TVA, même en franchise)
+- Depuis le 1er sept. 2026 : émission obligatoire (GE et ETI)
 - 1er sept. 2027 : émission obligatoire (PME et micro-entreprises)
 
-Si l'échéance approche et `einvoicing.reception_ready` est `false`, afficher :
+Si `einvoicing.reception_ready` est `false`, afficher :
 
 ```
-🔴 FACTURATION ÉLECTRONIQUE — Réception obligatoire le 01/09/2026
+🔴 FACTURATION ÉLECTRONIQUE — Réception obligatoire depuis le 01/09/2026
    Plateforme agréée non configurée.
    → Voir references/facturation/setup-facturation.md
 ```
@@ -279,7 +279,7 @@ OBLIGATIONS FACTURATION ÉLECTRONIQUE
 🔴/🟡/🟢 Plateforme agréée : [choisie / à choisir]
 ```
 
-Couleurs : 🔴 Échéance < 3 mois, non conforme — 🟠 Échéance < 6 mois, non conforme — 🟡 Conforme mais à vérifier — 🟢 Conforme.
+Couleurs : 🔴 Échéance dépassée ou < 3 mois, non conforme — 🟠 Échéance < 6 mois, non conforme — 🟡 Conforme mais à vérifier — 🟢 Conforme.
 
 Pour déterminer la taille de l'entreprise et l'échéance d'émission : [references/facturation/reforme-2026.md](references/facturation/reforme-2026.md).
 
@@ -309,11 +309,6 @@ Faits à remonter systématiquement dès qu'ils sont pertinents — pièges fré
 ### Détails opérationnels
 
 Pour les workflows complets — checklists (mise en conformité, génération, validation), format JSON, pipeline Stripe → Facture → Qonto, numérotation par année, refunds/avoirs, réception e-factures — voir [references/facturation/workflow.md](references/facturation/workflow.md).
-
-Cas particuliers :
-- Pipeline Stripe/Qonto détaillé : [references/facturation/stripe-sync.md](references/facturation/stripe-sync.md)
-- Réforme 2026 (calendrier, obligations par taille) : [references/facturation/reforme-2026.md](references/facturation/reforme-2026.md)
-- E-reporting (B2C, international) : [references/facturation/e-reporting.md](references/facturation/e-reporting.md)
 
 ## Artistes-auteurs (écrivains, illustrateurs, photographes, compositeurs…)
 

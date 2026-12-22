@@ -32,7 +32,7 @@ Vous avez voté contre {{la/les}} résolution(s) mentionnée(s) ci-dessous.
 {{/si}}
 
 {{#si abstentionniste}}
-Vous vous êtes abstenu(e) lors du vote {{de la/des}} résolution(s) mentionnée(s) ci-dessous.
+Vous vous êtes abstenu(e) lors du vote {{de la/des}} résolution(s) mentionnée(s) ci-dessous. Cet envoi est fait à titre d'information : l'article 42 ne prévoit la notification qu'aux opposants et défaillants.
 {{/si}}
 
 ## Résolutions adoptées
@@ -52,7 +52,7 @@ Vous vous êtes abstenu(e) lors du vote {{de la/des}} résolution(s) mentionnée
 
 Conformément à l'article 42, alinéa 2, de la loi n65-557 du 10 juillet 1965, les actions en contestation des décisions d'Assemblée Générale doivent être introduites devant le tribunal judiciaire dans un **délai de deux mois** à compter de la notification du présent procès-verbal.
 
-Ce délai court à compter de la réception de la présente lettre recommandée.
+Ce délai court à compter du lendemain de la première présentation de la présente lettre recommandée à votre domicile.
 
 ## Document joint
 

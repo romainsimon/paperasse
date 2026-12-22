@@ -1,6 +1,6 @@
 # Contrat de Syndic
 
-*Conforme au contrat type prévu par le décret n2015-342 du 26 mars 2015*
+*Établi d'après le contrat type du décret n2015-342 du 26 mars 2015 (obligatoire si le syndic est rémunéré, facultatif sinon, art. 18-1 A loi 1965)*
 
 ---
 
@@ -23,7 +23,7 @@ ci-après désigné « le syndic bénévole »,
 - {{membre_2}}, Membre
 - {{membre_3}}, Membre
 
-Le président du conseil syndical assurant les fonctions de syndic conformément à l'article 17-1-1 de la loi du 10 juillet 1965,
+Le président du conseil syndical assurant les fonctions de syndic conformément à l'article 17-1 de la loi du 10 juillet 1965,
 ci-après désigné « le syndic coopératif »,
 {{/si}}
 
@@ -53,7 +53,7 @@ Le syndic assure, dans le cadre de sa mission de gestion courante :
 - Conservation des archives
 - Tenue et mise à jour du carnet d'entretien
 - Établissement et mise à jour de la fiche synthétique
-- Mise à disposition d'un espace en ligne sécurisé (extranet)
+- Mise à disposition d'un espace en ligne sécurisé (extranet) : obligatoire pour un syndic professionnel seulement, facultative sinon
 - Immatriculation et mise à jour au registre national des copropriétés
 
 ### 3.2 Comptabilité et finances
@@ -73,7 +73,7 @@ Le syndic assure, dans le cadre de sa mission de gestion courante :
 - Préparation de l'ordre du jour et des documents joints
 - Organisation matérielle de l'AG
 - Rédaction du procès-verbal
-- Notification du PV aux absents, opposants et abstentionnistes
+- Notification du PV aux absents non représentés et aux opposants
 
 ### 3.4 Entretien et travaux
 
@@ -126,7 +126,7 @@ Le présent contrat prend fin :
 - Par décision de l'AG (révocation à la majorité de l'art. 25)
 - Par démission du syndic (avec préavis de {{preavis}} mois)
 
-En cas de cessation des fonctions, le syndic est tenu de remettre au nouveau syndic l'ensemble des documents et archives dans un délai de 3 mois (art. 18-2 loi 1965).
+En cas de cessation des fonctions, le syndic est tenu de remettre au nouveau syndic la situation de trésorerie et les références bancaires sous 15 jours, l'ensemble des documents et archives sous 1 mois, puis l'état des comptes dans les 2 mois suivant ce dernier délai (art. 18-2 loi 1965).
 
 ---
 

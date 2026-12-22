@@ -96,7 +96,7 @@ Un syndic pro avec 200 copropriétés consacre en moyenne 15 minutes par mois à
 1. **Aujourd'hui** : recueillir vos questions et remarques
 2. **Avant l'AG** : finaliser le contrat de syndic bénévole
 3. **AG du {{date_ag}}** : vote à la majorité absolue (art. 25)
-4. **Après le vote** : transmission des archives (3 mois), ouverture du nouveau compte
+4. **Après le vote** : transmission des archives (15 jours à 3 mois selon les pièces), ouverture du nouveau compte
 
 ---
 

@@ -15,10 +15,11 @@
         "Travaux nécessaires à la sécurité et santé des occupants",
         "Adaptation ou remplacement de boîtes aux lettres",
         "Autorisation de travaux d'accessibilité aux personnes handicapées",
-        "Travaux d'économies d'énergie (hors changement équipement collectif)",
+        "Travaux d'économies d'énergie rendus obligatoires (ex. isolation imposée lors d'un ravalement)",
         "Décision d'engager un DTG (diagnostic technique global)",
         "Suppression du poste de gardien (sans changement d'affectation du local)",
-        "Autorisation permanente de la police d'accéder aux parties communes"
+        "Autorisation permanente de la police d'accéder aux parties communes",
+        "Autorisation donnée au syndic d'agir en justice (non requise notamment pour le recouvrement de créance, art. 55 décret 1967)"
       ]
     },
     "art_25": {
@@ -30,7 +31,6 @@
         "Élection ou révocation du syndic",
         "Élection ou révocation des membres du conseil syndical",
         "Autorisation donnée au syndic de contracter un emprunt",
-        "Autorisation donnée au syndic d'agir en justice",
         "Travaux d'amélioration",
         "Installation réseau communications électroniques",
         "Modification répartition des charges résultant de travaux",
@@ -38,7 +38,7 @@
         "Installation de compteurs individuels (eau, chauffage)",
         "Suppression gardiennage avec changement d'affectation du local",
         "Modalités de réalisation des travaux obligatoires",
-        "Travaux d'économies d'énergie impliquant changement d'équipement collectif",
+        "Travaux d'économies d'énergie ou de réduction des émissions de gaz à effet de serre non obligatoires (art. 25 f)",
         "Délégation de pouvoir au conseil syndical (art. 21-1)",
         "Cotisation au fonds de travaux d'un montant supérieur au minimum légal (art. 14-2-1 I : majorité des voix de tous les copropriétaires ; passerelle art. 25-1)"
       ]

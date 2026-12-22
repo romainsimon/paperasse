@@ -13,7 +13,7 @@ Travaux nécessaires à la conservation et au bon état de l'immeuble :
 
 **Majorité** : art. 24 (majorité simple).
 
-**Budget** : imputé sur le budget prévisionnel ou fonds de travaux.
+**Budget** : l'entretien courant relève du budget prévisionnel, pas du fonds de travaux. Le fonds finance les dépenses listées à l'art. 14-2-1 (plan pluriannuel et ses travaux, travaux urgents de sauvegarde décidés par le syndic, sauvegarde, santé, sécurité, économies d'énergie), l'assemblée générale pouvant lui affecter tout ou partie des sommes.
 
 ### Travaux d'amélioration (art. 25)
 

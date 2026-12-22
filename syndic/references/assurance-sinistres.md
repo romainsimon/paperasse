@@ -1,10 +1,14 @@
 # Assurance et Sinistres
 
-## Assurances Obligatoires
+## Assurances du syndicat
+
+### Responsabilité civile (obligatoire)
+
+Le syndicat doit s'assurer contre les risques de responsabilité civile dont il doit répondre (art. 9-1 loi 1965).
 
 ### Multirisques immeuble
 
-Obligatoire (art. 9-1 loi 1965). Couvre :
+Facultative, sauf si le règlement de copropriété l'impose (à vérifier). Recommandée. Couvre :
 - Incendie, explosion
 - Dégâts des eaux (parties communes)
 - Catastrophes naturelles et technologiques
@@ -31,11 +35,12 @@ La Convention IRSI (Indemnisation et Recours des Sinistres Immeuble) s'applique 
 
 ### Règles clés
 
-**Seuil** : la convention IRSI s'applique aux sinistres dont le montant total des dommages immobiliers est inférieur à **5 000 EUR HT**.
+**Seuil** : la convention IRSI s'applique lorsque les dommages matériels n'excèdent pas **5 000 EUR HT par local** sinistré. Le plafond s'apprécie local par local, et non sur le total du sinistre.
 
 **Recherche de fuite** :
 - Toujours à la charge de l'assureur de l'occupant du local où se situe la fuite (lorsqu'elle est localisée)
 - Si origine dans les parties communes : à la charge de l'assureur du syndicat
+- Une canalisation encastrée dans un plancher n'est pas commune du seul fait de son emplacement : vérifier le règlement et, à défaut, les lots qu'elle dessert (art. 3 loi 1965 ; Cass. 3e civ., 1er juill. 2003, n° 01-03.430)
 
 **Prise en charge des dommages** :
 
@@ -45,7 +50,7 @@ La Convention IRSI (Indemnisation et Recours des Sinistres Immeuble) s'applique 
 | Parties privatives du local où se situe la cause | Assureur de l'occupant du local cause |
 | Parties communes | Assureur du syndicat |
 
-**Au-dessus de 5 000 EUR HT** : sortie de la convention IRSI, application du droit commun (recours entre assureurs).
+**Au-dessus de 5 000 EUR HT par local** : sortie de la convention IRSI ; le sinistre relève d'autres conventions entre assureurs (dont la CIDE-COP pour les dégâts des eaux en copropriété) et/ou du droit commun.
 
 ### Rôle du syndic
 

@@ -117,7 +117,7 @@ Le Dossier de Diagnostic Technique (DDT) doit être annexé à la promesse de ve
 
 Un DPE de 2019 ou de 2020 a moins de dix ans mais n'est plus valable : il faut le refaire avant la promesse de vente.
 
-Cette péremption anticipée ne vaut pas outre-mer. En Guadeloupe, le DPEG d'un bâtiment existant vaut 10 ans à compter de son émission (3 ans pour le neuf) : délibération du conseil régional du 31 octobre 2019, art. 27.
+Outre-mer, vérifier le texte local avant de conclure à la péremption. En Guadeloupe, le DPEG d'un bâtiment existant vaut 10 ans à compter de son émission (3 ans pour le neuf) : délibération du conseil régional du 31 octobre 2019, art. 27.
 
 **Audit énergétique outre-mer** : le contenu de l'audit n'est défini que pour la France métropolitaine (arrêté du 4 mai 2022, art. 1). Vérifier qu'un arrêté outre-mer est paru avant de présenter l'audit comme exigible ; l'ANIL indique l'obligation reportée dans l'attente de ce texte.
 

@@ -91,7 +91,7 @@ curl "https://www.georisques.gouv.fr/api/v1/resultats_rapport_risque?latlon=LON,
 curl "https://www.georisques.gouv.fr/api/v1/resultats_rapport_risque?adresse=ADRESSE"
 ```
 
-**Le DPE est TOUJOURS obligatoire.** Validité : 10 ans pour un DPE réalisé depuis le 1er juillet 2021. En France métropolitaine, les DPE réalisés avant cette date ne sont plus valables (ceux de 2013 à 2017 depuis le 1er janvier 2023, ceux du 1er janvier 2018 au 30 juin 2021 depuis le 1er janvier 2025) : les refaire. Cette péremption anticipée ne s'applique pas outre-mer (en Guadeloupe, DPEG d'un bâtiment existant : 10 ans).
+**Le DPE est TOUJOURS obligatoire.** Validité : 10 ans pour un DPE réalisé depuis le 1er juillet 2021. En France métropolitaine, les DPE réalisés avant cette date ne sont plus valables (ceux de 2013 à 2017 depuis le 1er janvier 2023, ceux du 1er janvier 2018 au 30 juin 2021 depuis le 1er janvier 2025) : les refaire. Outre-mer, vérifier le texte local (en Guadeloupe, DPEG d'un bâtiment existant : 10 ans).
 
 **Délai** : Commander les diagnostics 2 à 4 semaines avant la mise en vente. Certains diagnostics ont une validité courte (termites : 6 mois, ERP : 6 mois).
 

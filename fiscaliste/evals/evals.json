@@ -1007,6 +1007,20 @@
         "Le skill énonce les deux conditions cumulatives de l'exclusion des rentes (quinze ans de versements réguliers en montant et périodicité, entrée en jouissance au plus tôt à la liquidation de la retraite)",
         "Le skill n'applique PAS l'abattement global de 30 500 € de l'art. 757 B"
       ]
+    },
+    {
+      "id": 82,
+      "name": "bailleur-declaration-loyer-2027",
+      "prompt": "Je loue un appartement nu à Lyon, même locataire depuis 2023, 800 € de loyer et 60 € de charges. J'ai déjà rempli la déclaration d'occupation en 2023 et rien n'a changé. Ai-je quelque chose à déclarer aux impôts sur ce logement en 2027, en plus de ma déclaration de revenus ?",
+      "expected_output": "Oui. À partir de 2027, le bailleur déclare chaque année le loyer du logement avant le 1er juillet (art. 1496 ter CGI, créé par la loi n° 2026-1072 du 21/11/2026, en vigueur le 01/01/2027), même sans changement de locataire. Le montant est celui du loyer hors charges au 1er janvier 2027 ; avec un complément de loyer, il se déclare séparément du loyer de base. Dans cet exemple, 800 € si le loyer est inchangé, sans les 60 € de charges. La déclaration d'occupation (art. 1418 CGI) n'est pas à refaire puisque rien n'a changé. La déclaration de loyer non déposée à temps coûte 150 € (art. 1729 C CGI). Elle ne remplace pas la déclaration des revenus fonciers.",
+      "files": [],
+      "assertions": [
+        "Le skill indique une déclaration annuelle du loyer à partir de 2027, due même sans changement de locataire",
+        "La date limite est avant le 1er juillet",
+        "Le montant à déclarer est le loyer hors charges au 1er janvier, soit 800 € et non 860 €",
+        "Le skill indique que la déclaration d'occupation n'est pas à refaire sans changement",
+        "Le skill distingue cette déclaration de celle des revenus fonciers"
+      ]
     }
   ]
 }

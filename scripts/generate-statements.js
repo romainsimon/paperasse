@@ -41,6 +41,16 @@ function loadPCG() {
   return map;
 }
 
+// Comptes subdivises absents du PCG (768000, 622700) : libelle de la racine
+// la plus longue connue (768, 6227)
+function completerLibelles(pcgNames, accounts) {
+  for (const acct of Object.keys(accounts)) {
+    for (let racine = acct; !pcgNames[acct] && racine.length > 1; racine = racine.slice(0, -1)) {
+      if (pcgNames[racine]) pcgNames[acct] = pcgNames[racine];
+    }
+  }
+}
+
 // ---------------------------------------------------------------------------
 // Helpers
 // ---------------------------------------------------------------------------
@@ -647,6 +657,7 @@ function main() {
 
   const entries = JSON.parse(fs.readFileSync(entriesPath, 'utf8'));
   const accounts = computeBalances(entries);
+  completerLibelles(pcgNames, accounts);
 
   console.log('Generation des etats financiers...\n');
 
@@ -688,4 +699,4 @@ if (require.main === module) {
   main();
 }
 
-module.exports = { computeBalances, generatePL, generateBilan, checkBilanEquilibre, generateBalance };
+module.exports = { computeBalances, completerLibelles, generatePL, generateBilan, checkBilanEquilibre, generateBalance };

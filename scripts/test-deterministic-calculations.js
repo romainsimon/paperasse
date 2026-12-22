@@ -110,6 +110,24 @@ function testIKElectriqueArrondiUnique() {
 }
 
 // ---------------------------------------------------------------------------
+// Libelles PCG des comptes subdivises
+// ---------------------------------------------------------------------------
+
+function testLibellesComptesSubdivises() {
+  // 768000 et 622700 ne sont pas dans le PCG : libelle de la racine la plus longue (768, 6227)
+  const { completerLibelles } = require(path.join(ROOT, "scripts", "generate-statements.js"));
+  const pcgNames = { "622": "Honoraires", "6227": "Frais d'actes et de contentieux", "768": "Autres produits financiers" };
+  completerLibelles(pcgNames, {
+    "768000": { debit: 0, credit: 1000 },
+    "622700": { debit: 200, credit: 0 },
+    "999999": { debit: 0, credit: 0 },
+  });
+  assert.strictEqual(pcgNames["768000"], "Autres produits financiers");
+  assert.strictEqual(pcgNames["622700"], "Frais d'actes et de contentieux");
+  assert.strictEqual(pcgNames["999999"], undefined);
+}
+
+// ---------------------------------------------------------------------------
 // Bilan : appariement immobilisations / amortissements-depreciations
 // ---------------------------------------------------------------------------
 
@@ -529,6 +547,7 @@ function main() {
   testCalcIrDecoteArrondie();
   testCalcIrRevenusCapitalEtPs();
   testAnalyseFec();
+  testLibellesComptesSubdivises();
   testBilanAmortComptesCompletes();
   testBilanAmortSubdivision();
   testBilanDepreciation29x();

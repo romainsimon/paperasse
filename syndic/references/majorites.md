@@ -8,6 +8,7 @@
 | **Art. 25** (majorité absolue) | Majorité des voix de **tous** les copropriétaires (présents ou non) | > 50% des tantièmes totaux |
 | **Art. 25-1** (passerelle) | Si art. 25 non atteint mais 1/3 des voix obtenu, second vote à l'art. 24 | Immédiat ou dans 3 mois |
 | **Art. 26** (double majorité) | Majorité des copropriétaires (en nombre) détenant au moins 2/3 des tantièmes | Majorité en nombre ET 2/3 des voix |
+| **Art. 26-1** (passerelle) | Si art. 26 non atteint mais approuvé par la moitié des copropriétaires présents, représentés ou votant par correspondance, avec au moins 1/3 de toutes les voix : second vote à l'art. 25 | Immédiat, même assemblée |
 | **Unanimité** | Accord de tous les copropriétaires | 100% des tantièmes |
 
 ## Article 24 : Majorité Simple
@@ -79,6 +80,13 @@ Si la résolution n'a pas recueilli la majorité de l'art. 25 mais a obtenu au m
 - Installation d'un ascenseur
 
 **L'art. 26 ne peut jamais imposer à un copropriétaire une modification de la destination de ses parties privatives ou des modalités de leur jouissance.**
+
+## Article 26-1 : Passerelle de l'article 26 vers l'article 25
+
+Si la résolution relevant de l'art. 26 n'a pas atteint la double majorité, la **même assemblée** peut procéder immédiatement à un **second vote à la majorité de l'art. 25**, à deux conditions cumulatives ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F2137)) :
+
+1. Le projet a été approuvé par au moins la **moitié des copropriétaires** présents, représentés ou votant par correspondance
+2. Ces copropriétaires représentent au moins **1/3 des voix de tous les copropriétaires**
 
 ## Unanimité
 

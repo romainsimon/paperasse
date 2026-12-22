@@ -122,6 +122,17 @@ function sumAccountsStartingWith(accounts, prefix) {
 // Compte de Resultat
 // ---------------------------------------------------------------------------
 
+// Rubrique d'un compte de charges ou de produits : dotations et reprises
+// 686/786 financieres, 687/787 exceptionnelles, 681/781 d'exploitation
+// (796/797 : anciens transferts de charges)
+function rubriqueResultat(acct) {
+  if (/^(66|686|76|786|796)/.test(acct)) return 'financier';
+  if (/^(67|687|77|787|797)/.test(acct)) return 'exceptionnel';
+  if (acct.startsWith('691')) return 'participation';
+  if (acct.startsWith('69')) return 'impot';
+  return 'exploitation';
+}
+
 function generatePL(accounts, company, pcgNames) {
   const period = formatPeriod(company);
   const firstYear = company.fiscal_year.is_first_year ? ' (premier exercice)' : '';
@@ -161,10 +172,10 @@ function generatePL(accounts, company, pcgNames) {
     md += '| | |\n';
   }
 
-  // Autres produits (71x-78x)
+  // Autres produits d'exploitation (71-75, 781)
   let totalAutresProduits = 0;
   const autresProduitsAccounts = Object.entries(class7)
-    .filter(([a]) => !a.startsWith('70'))
+    .filter(([a]) => !a.startsWith('70') && rubriqueResultat(a) === 'exploitation')
     .sort(([a], [b]) => a.localeCompare(b));
 
   if (autresProduitsAccounts.length > 0) {
@@ -177,8 +188,8 @@ function generatePL(accounts, company, pcgNames) {
     }
   }
 
-  const totalProduits = round2(totalCA + totalAutresProduits);
-  md += '| **Total produits d\'exploitation** | **' + fmt(totalProduits) + '** |\n';
+  const produitsExploitation = round2(totalCA + totalAutresProduits);
+  md += '| **Total produits d\'exploitation** | **' + fmt(produitsExploitation) + '** |\n';
   md += '\n';
 
   // --- CHARGES ---
@@ -194,21 +205,17 @@ function generatePL(accounts, company, pcgNames) {
     '63': { label: 'Impots et taxes', accounts: [] },
     '64': { label: 'Charges de personnel', accounts: [] },
     '65': { label: 'Autres charges de gestion courante', accounts: [] },
-    '66': { label: 'Charges financieres', accounts: [] },
-    '67': { label: 'Charges exceptionnelles', accounts: [] },
     '68': { label: 'Dotations aux amortissements et provisions', accounts: [] },
-    '69': { label: 'Impots sur les benefices', accounts: [] },
   };
 
   for (const [acct, bal] of Object.entries(class6).sort(([a], [b]) => a.localeCompare(b))) {
     const prefix = acct.substring(0, 2);
-    if (chargeGroups[prefix]) {
+    if (chargeGroups[prefix] && rubriqueResultat(acct) === 'exploitation') {
       chargeGroups[prefix].accounts.push([acct, bal]);
     }
   }
 
-  let totalCharges = 0;
-  let isAmount = 0;
+  let chargesExploitation = 0;
 
   for (const [prefix, group] of Object.entries(chargeGroups)) {
     if (group.accounts.length === 0) continue;
@@ -221,34 +228,64 @@ function generatePL(accounts, company, pcgNames) {
       groupTotal += amount;
       const name = pcgNames[acct] || acct;
       md += '| &nbsp;&nbsp;' + acct + ' — ' + name + ' | ' + fmt(amount) + ' |\n';
-
-      // Track IS separately
-      if (acct.startsWith('695')) isAmount = amount;
     }
 
     md += '| &nbsp;&nbsp;*Sous-total* | *' + fmt(groupTotal) + '* |\n';
     md += '| | |\n';
-    totalCharges += groupTotal;
+    chargesExploitation += groupTotal;
   }
 
-  totalCharges = round2(totalCharges);
-  md += '| **Total charges** | **' + fmt(totalCharges) + '** |\n';
+  chargesExploitation = round2(chargesExploitation);
+  md += '| **Total charges d\'exploitation** | **' + fmt(chargesExploitation) + '** |\n';
   md += '\n';
 
+  // --- FINANCIER, EXCEPTIONNEL, IMPOTS : une ligne par compte ---
+  const section = (titre, classe, rubrique, produit) => {
+    const comptes = Object.entries(classe)
+      .filter(([a]) => rubriqueResultat(a) === rubrique)
+      .sort(([a], [b]) => a.localeCompare(b));
+    if (comptes.length === 0) return 0;
+    md += '## ' + titre + '\n\n';
+    md += '| Poste | Montant |\n';
+    md += '|-------|--------:|\n';
+    let total = 0;
+    for (const [acct, bal] of comptes) {
+      const amount = round2(produit ? bal.credit - bal.debit : bal.debit - bal.credit);
+      total += amount;
+      md += '| &nbsp;&nbsp;' + acct + ' — ' + (pcgNames[acct] || acct) + ' | ' + fmt(amount) + ' |\n';
+    }
+    total = round2(total);
+    md += '| **Total** | **' + fmt(total) + '** |\n\n';
+    return total;
+  };
+  const produitsFinanciers = section('III. PRODUITS FINANCIERS', class7, 'financier', true);
+  const chargesFinancieres = section('IV. CHARGES FINANCIERES', class6, 'financier', false);
+  const produitsExceptionnels = section('V. PRODUITS EXCEPTIONNELS', class7, 'exceptionnel', true);
+  const chargesExceptionnelles = section('VI. CHARGES EXCEPTIONNELLES', class6, 'exceptionnel', false);
+  const participation = section('VII. PARTICIPATION DES SALARIES AUX RESULTATS', class6, 'participation', false);
+  const isAmount = section('VIII. IMPOTS SUR LES BENEFICES', class6, 'impot', false);
+
   // --- RESULTAT ---
-  const resultatExploitation = round2(totalProduits - totalCharges + isAmount); // Hors IS
+  const totalProduits = round2(produitsExploitation + produitsFinanciers + produitsExceptionnels);
+  const totalCharges = round2(chargesExploitation + chargesFinancieres + chargesExceptionnelles + participation + isAmount);
+  const resultatExploitation = round2(produitsExploitation - chargesExploitation);
+  const resultatFinancier = round2(produitsFinanciers - chargesFinancieres);
+  const resultatCourant = round2(resultatExploitation + resultatFinancier);
+  const resultatExceptionnel = round2(produitsExceptionnels - chargesExceptionnelles);
   const resultatNet = round2(totalProduits - totalCharges);
 
-  md += '## III. RESULTAT\n\n';
+  md += '## RESULTAT\n\n';
   md += '| | Montant |\n';
   md += '|--|--------:|\n';
-  md += '| Total produits | ' + fmt(totalProduits) + ' |\n';
-  md += '| Total charges (hors IS) | ' + fmt(round2(totalCharges - isAmount)) + ' |\n';
-  md += '| **Resultat avant impot** | **' + fmt(resultatExploitation) + '** |\n';
-  md += '| Impot sur les societes (695) | ' + fmt(isAmount) + ' |\n';
+  md += '| Resultat d\'exploitation (I - II) | ' + fmt(resultatExploitation) + ' |\n';
+  md += '| Resultat financier (III - IV) | ' + fmt(resultatFinancier) + ' |\n';
+  md += '| **Resultat courant avant impot** | **' + fmt(resultatCourant) + '** |\n';
+  md += '| Resultat exceptionnel (V - VI) | ' + fmt(resultatExceptionnel) + ' |\n';
+  if (participation !== 0) md += '| Participation des salaries (VII) | ' + fmt(participation) + ' |\n';
+  md += '| Impots sur les benefices (VIII) | ' + fmt(isAmount) + ' |\n';
   md += '| **Resultat net** | **' + fmt(resultatNet) + '** |\n';
 
-  return { md, totalProduits, totalCharges, resultatExploitation, isAmount, resultatNet };
+  return { md, totalProduits, totalCharges, resultatExploitation, resultatFinancier, resultatCourant, resultatExceptionnel, participation, isAmount, resultatNet };
 }
 
 // ---------------------------------------------------------------------------

@@ -131,7 +131,7 @@ function testLibellesComptesSubdivises() {
 // Bilan : appariement immobilisations / amortissements-depreciations
 // ---------------------------------------------------------------------------
 
-const { generateBilan, checkBilanEquilibre } = require(path.join(ROOT, "scripts", "generate-statements.js"));
+const { generateBilan, checkBilanEquilibre, generatePL } = require(path.join(ROOT, "scripts", "generate-statements.js"));
 
 const FIXTURE_COMPANY = {
   fiscal_year: { start: "2025-01-01", end: "2025-12-31", is_first_year: false },
@@ -529,6 +529,71 @@ function testBilanControleEquilibre() {
   );
 }
 
+// ---------------------------------------------------------------------------
+// Compte de resultat : exploitation, financier, exceptionnel
+// ---------------------------------------------------------------------------
+
+// Titre de la section (## ...) ou figure le compte
+function plSection(md, acct) {
+  let section = null;
+  for (const l of md.split("\n")) {
+    if (l.startsWith("## ")) section = l.slice(3);
+    if (l.includes(acct + " —")) return section;
+  }
+  assert.fail("ligne " + acct + " absente du compte de resultat:\n" + md);
+}
+
+function testCompteResultatRubriques() {
+  // 768 et 778 ne sont pas des produits d'exploitation, ni 661 et 671 des charges d'exploitation
+  const r = generatePL({
+    "706000": { debit: 0, credit: 10000 },
+    "768000": { debit: 0, credit: 1000 },
+    "778000": { debit: 0, credit: 200 },
+    "606000": { debit: 1000, credit: 0 },
+    "661000": { debit: 50, credit: 0 },
+    "671000": { debit: 30, credit: 0 },
+    "691000": { debit: 300, credit: 0 },
+    "695000": { debit: 1500, credit: 0 },
+  }, FIXTURE_COMPANY, {});
+  assert.strictEqual(plSection(r.md, "706000"), "I. PRODUITS D'EXPLOITATION");
+  assert.strictEqual(plSection(r.md, "606000"), "II. CHARGES D'EXPLOITATION");
+  assert.strictEqual(plSection(r.md, "768000"), "III. PRODUITS FINANCIERS");
+  assert.strictEqual(plSection(r.md, "661000"), "IV. CHARGES FINANCIERES");
+  assert.strictEqual(plSection(r.md, "778000"), "V. PRODUITS EXCEPTIONNELS");
+  assert.strictEqual(plSection(r.md, "671000"), "VI. CHARGES EXCEPTIONNELLES");
+  assert.strictEqual(plSection(r.md, "691000"), "VII. PARTICIPATION DES SALARIES AUX RESULTATS");
+  assert.strictEqual(plSection(r.md, "695000"), "VIII. IMPOTS SUR LES BENEFICES");
+  assert.strictEqual(r.resultatExploitation, 9000);
+  assert.strictEqual(r.resultatFinancier, 950);
+  assert.strictEqual(r.resultatCourant, 9950);
+  assert.strictEqual(r.resultatExceptionnel, 170);
+  assert.strictEqual(r.participation, 300);
+  assert.strictEqual(r.isAmount, 1500);
+  assert.strictEqual(r.resultatNet, 8320);
+}
+
+function testCompteResultatDotationsReprises() {
+  // 686/786 financiers, 687/787 exceptionnels, 681/781 restent en exploitation
+  const r = generatePL({
+    "681100": { debit: 100, credit: 0 },
+    "781500": { debit: 0, credit: 10 },
+    "686600": { debit: 20, credit: 0 },
+    "786600": { debit: 0, credit: 5 },
+    "687250": { debit: 40, credit: 0 },
+    "787250": { debit: 0, credit: 8 },
+  }, FIXTURE_COMPANY, {});
+  assert.strictEqual(plSection(r.md, "681100"), "II. CHARGES D'EXPLOITATION");
+  assert.strictEqual(plSection(r.md, "781500"), "I. PRODUITS D'EXPLOITATION");
+  assert.strictEqual(plSection(r.md, "686600"), "IV. CHARGES FINANCIERES");
+  assert.strictEqual(plSection(r.md, "786600"), "III. PRODUITS FINANCIERS");
+  assert.strictEqual(plSection(r.md, "687250"), "VI. CHARGES EXCEPTIONNELLES");
+  assert.strictEqual(plSection(r.md, "787250"), "V. PRODUITS EXCEPTIONNELS");
+  assert.strictEqual(r.resultatExploitation, -90);
+  assert.strictEqual(r.resultatFinancier, -15);
+  assert.strictEqual(r.resultatExceptionnel, -32);
+  assert.strictEqual(r.resultatNet, -137);
+}
+
 function main() {
   testCCA();
   testAmortissementLineaire();
@@ -564,6 +629,8 @@ function main() {
   testBilanPrimesRemboursement169();
   testBilanEcartsConversion();
   testBilanComptesNonRepris();
+  testCompteResultatRubriques();
+  testCompteResultatDotationsReprises();
   console.log("Deterministic calculation tests passed.");
 }
 

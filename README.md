@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/romainsimon/paperasse/stargazers"><img src="https://img.shields.io/github/stars/romainsimon/paperasse" alt="GitHub stars"></a>
-  <img src="https://img.shields.io/badge/evals-84%25_with_skill_%7C_65%25_without_%7C_%2B19%25_delta-brightgreen" alt="Evals: 84% with skill | 65% without | +19% delta">
+  <img src="https://img.shields.io/badge/evals_(Sonnet_5.6)-90%25_avec_skill_%7C_80%25_sans-brightgreen" alt="Evals avec Sonnet 5.6 : 90 % avec skill, 80 % sans">
   <a href="https://github.com/romainsimon/paperasse/blob/master/LICENSE"><img src="https://img.shields.io/github/license/romainsimon/paperasse?style=flat&color=blue" alt="License"></a>
 </p>
 
@@ -292,19 +292,32 @@ python evals/generate_review.py evals-workspace/iteration-xxx/
 
 Pour les PRs, un workflow GitHub Actions `Evals Smoke` résout les skills impactés par rapport à la branche de base, restaure le cache `evals-workspace/cache`, et exécute uniquement la sélection nécessaire.
 
-**Derniers résultats** (4 novembre 2026, 70 scénarios, un passage par scénario, claude-sonnet-4-6, grading haiku) :
+**Derniers résultats** (22 décembre 2026, 108 scénarios, une réponse par scénario, sans accès au web, notation à l'aveugle par Sonnet 5.6) :
 
-| Skill | With Skill | Without Skill | Delta |
-|-------|-----------|--------------|-------|
-| commissaire-aux-comptes | 100% | 69% | **+31%** |
-| fiscaliste | 87% | 59% | **+29%** |
-| comptable | 88% | 66% | **+22%** |
-| syndic | 76% | 64% | **+12%** |
-| notaire | 82% | 79% | +3% |
-| controleur-fiscal | 66% | 73% | -7% |
-| **Aggregate** | **84%** | **65%** | **+19%** |
+| Modèle | Avec skill | Sans skill | Écart (points) |
+|--------|-----------|------------|----------------|
+| Opus 5.6 | 94 % | 84 % | **+10** |
+| Fable 5.2 | 93 % | 81 % | **+12** |
+| Sonnet 5.6 | 90 % | 80 % | **+10** |
+| Sonnet 4.6 | 89 % | 55 % | **+34** |
+| Haiku 5.5 | 88 % | 48 % | **+40** |
+| Opus 4.5 | 79 % | 52 % | **+28** |
+| Haiku 4.5 | 73 % | 27 % | **+46** |
 
-Le jeu d'evals a beaucoup grossi depuis avril (scénarios plus difficiles, sans skill comme avec) : les chiffres ne se comparent pas directement aux résultats précédents. `controleur-fiscal` passe sous la baseline sur ce passage (un scénario en timeout, un autre à 3/7) et fait l'objet d'un travail de suivi.
+Par skill, sans puis avec :
+
+| Skill | Scénarios | Haiku 5.5 | Sonnet 5.6 | Opus 5.6 |
+|-------|-----------|-----------|------------|----------|
+| fiscaliste | 69 | 41 → 90 % | 80 → 92 % | 84 → 95 % |
+| comptable | 16 | 50 → 85 % | 76 → 88 % | 83 → 92 % |
+| syndic | 8 | 51 → 81 % | 72 → 86 % | 77 → 88 % |
+| notaire | 7 | 62 → 85 % | 90 → 84 % | 87 → 90 % |
+| controleur-fiscal | 6 | 76 → 97 % | 87 → 100 % | 92 → 100 % |
+| commissaire-aux-comptes | 2 | 75 → 90 % | 75 → 90 % | 90 → 100 % |
+
+Les skills testés sur moins de dix scénarios donnent une indication, pas une mesure fiable. `notaire` passe sous le score sans skill avec Sonnet 5.6 : c'est un point à reprendre.
+
+Ces chiffres ne se comparent pas à ceux de novembre : les scénarios sont plus nombreux, le modèle qui note a changé, et 96 points du barème ou des skills ont été revus sur sources officielles (#152 et #153). Les skills ont été corrigés avant d'être testés sur les mêmes scénarios, et leurs scores sont donc sans doute un peu optimistes. Aucun professionnel du chiffre ou du droit n'a relu les réponses.
 
 Le format `evals.json` est compatible avec le [framework officiel anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/skill-creator).
 

@@ -351,6 +351,10 @@ Ces points sont systématiquement vérifiés par les utilisateurs exigeants — 
 - **Revente** : les amortissements admis en déduction au réel sont retranchés du prix d'acquisition pour la plus-value (art. 150 VB, III, cessions depuis le 15/02/2025), sauf ceux des dépenses de construction, reconstruction, agrandissement ou amélioration (art. 150 VB, III, 1er alinéa) ; les travaux faits soi-même et les matériaux achetés ne majorent jamais le prix d'acquisition (seules les factures d'entreprise, ou le forfait de 15 % après plus de cinq ans).
 - PS sur le résultat LMNP : 18,6 % dès les revenus 2025 (revenus du patrimoine) ; revenus fonciers nus : 17,2 %.
 
+### Pour un bailleur, nu ou meublé
+
+- **Déclaration annuelle du loyer à partir de 2027** (art. 1496 ter CGI) : loyer hors charges au 1er janvier, avant le 1er juillet de chaque année, même sans changement. Elle s'ajoute à la déclaration d'occupation (art. 1418) et à la déclaration de revenus. Voir [references/revenus-fonciers-lmnp.md](references/revenus-fonciers-lmnp.md).
+
 ### Pour un déficit foncier (régime réel)
 
 - **Les loyers bruts compensent d'abord les intérêts d'emprunt** (BOI-RFPI-BASE-30-20 § 110). Ne jamais isoler les intérêts du déficit avant d'avoir vérifié s'ils sont couverts par les loyers : seul l'**excédent des intérêts sur les loyers** est cantonné aux revenus fonciers.

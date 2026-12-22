@@ -165,6 +165,19 @@ Voir `data/regimes-fonciers-lmnp.json` → `sci_ir`.
 
 → Pour SCI à l'IS, voir skill `comptable`.
 
+## Déclarations du propriétaire bailleur (hors revenus)
+
+Deux obligations distinctes de la déclaration de revenus, en location nue comme en meublé, dans le service « Gérer mes biens immobiliers » d'impots.gouv.fr.
+
+| | Occupation du logement | Loyer |
+|---|---|---|
+| Texte | Art. 1418 CGI | Art. 1496 ter CGI (loi n° 2026-1072 du 21/11/2026, art. 2), **en vigueur le 01/01/2027** |
+| Quand | Avant le 1er juillet, seulement si la situation a changé depuis la dernière déclaration (ou si aucune n'a été faite) | Avant le 1er juillet de **chaque année**, même sans changement ; première déclaration en 2027 |
+| Contenu | Usage du logement, occupants, dates | Loyer **hors charges** au 1er janvier de l'année de déclaration ; avec un complément de loyer, loyer de base et complément séparément |
+| Amende | 150 € par local, y compris pour une omission ou une inexactitude (art. 1770 terdecies CGI) | 150 € si la déclaration n'est pas déposée à temps ; 15 € par omission ou inexactitude, total entre 60 € et 150 € (art. 1729 C CGI) |
+
+La déclaration de loyer se fait en ligne, sauf pour une personne physique dont la résidence principale n'a pas d'accès à internet ou qui indique ne pas pouvoir déclarer en ligne. Un arrêté du ministre chargé du budget en fixe les modalités : le vérifier avant de détailler la procédure. Cette déclaration ne remplace pas celle des loyers perçus (2044, 2042 ou 2042 C PRO).
+
 ## Formulaires
 
 | Régime | Formulaire |

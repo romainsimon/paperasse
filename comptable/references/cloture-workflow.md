@@ -315,11 +315,13 @@ Utiliser le template `templates/liasse-fiscale-2033.md` pour préparer :
 - **2033-B** : Compte de résultat simplifié
 - **2033-C** : Immobilisations et amortissements
 - **2033-D** : Provisions et déficits
+- **2033-E** : Valeur ajoutée, seulement si le chiffre d'affaires dépasse 152 500 € HT
 
 **Vérification croisée** :
 - 2033-A actif = 2033-A passif
-- 2033-B résultat = 2033-A résultat (case DI)
-- 2033-C valeurs fin = 2033-A immobilisations brutes
+- 2033-B bénéfice ou perte (ligne 310) = 2033-A résultat de l'exercice (ligne 136)
+- 2033-C valeurs fin (case 496, immobilisations financières comprises) = 2033-A immobilisations brutes (010 + 014 + 028 + 040)
+- Option pour le report en arrière d'un déficit (IS) : ligne 356 de la 2033-B
 - 2065 résultat fiscal cohérent avec 2033-B + réintégrations
 
 ### Étape 12 : Documents de dépôt
@@ -373,9 +375,10 @@ Pour un exercice clos le 31/12 :
 ### Franchise TVA
 
 - Pas de TVA collectée ni déductible
-- Seuil : 36 800 EUR pour les services (2025), 37 500 EUR (2026)
+- Seuil : 37 500 EUR pour les services (tolérance 41 250 EUR)
 - Surveiller le CA cumulé mois par mois
-- Si dépassement : obligation de collecte à partir de la date de dépassement
+- Dépassement du seuil (37 500 EUR) sans dépasser la tolérance (41 250 EUR) : franchise maintenue jusqu'au 31/12, TVA due à compter du 1er janvier suivant
+- Dépassement de la tolérance (41 250 EUR) : TVA due dès le jour du dépassement
 
 ### Compte courant d'associé (455)
 

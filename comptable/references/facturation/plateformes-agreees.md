@@ -37,12 +37,13 @@ Plusieurs PA proposent des offres gratuites (modèle freemium : facturation grat
 
 - **PA agréée** : oui
 - **PEPPOL** : non
-- **Gratuit** : oui (plan gratuit, sans CB, sans limite de temps)
-- **Émission/réception** : illimitées
+- **Gratuit** : non (l'offre gratuite micro-entreprise n'est plus proposée ; essai de 15 jours)
+- **Tarifs** : Starter 7 EUR HT/mois (compte pro Pennylane à activer), Basique 14 EUR, Essentiel 24 EUR (pennylane.com/fr/tarifs, décembre 2026)
+- **Émission/réception** : jusqu'à 1 200 factures par an
 - **Formats** : Factur-X, UBL, CII
 - **E-reporting** : inclus
 - **Intérêt** : supporte les 3 formats, interface moderne, API publique
-- **Limite** : pas PEPPOL, upsell compta (14 EUR/mois)
+- **Limite** : pas PEPPOL, offre payante, 1 utilisateur par plan affiché
 
 ### Dext
 
@@ -65,10 +66,10 @@ Déjà client Qonto ?
        │    ├── OUI → Indy ou Dext
        │    └── NON
        │         ├── Besoin compta intégrée ?
-       │         │    ├── OUI → Pennylane ou Indy
+       │         │    ├── OUI → Indy (gratuit) ou Pennylane (payant)
        │         │    └── NON → Indy (le plus simple, gratuit)
        │         └── Besoin API ?
-       │              └── OUI → Pennylane (API publique documentée)
+       │              └── OUI → Pennylane (payant, API publique documentée)
        └── Auto-entrepreneur ?
             └── Indy (spécialisé indépendants, gratuit)
 ```
@@ -81,7 +82,7 @@ Pour recommander une PA, demander :
 2. **Avez-vous des clients dans l'UE ?** (si oui → recommander PA avec PEPPOL)
 3. **Utilisez-vous déjà un logiciel de comptabilité ?** (si oui → vérifier s'il est PA)
 4. **Quel volume de factures par mois ?** (les offres gratuites couvrent les volumes TPE/PME)
-5. **Avez-vous besoin d'une API ?** (si oui → Pennylane)
+5. **Avez-vous besoin d'une API ?** (si oui → Pennylane, offre payante)
 
 ## Ce que fait une PA
 

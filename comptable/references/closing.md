@@ -12,7 +12,7 @@ J-7     Écritures d'inventaire
 J-3     Révision des comptes
 J       Clôture définitive
 J+90    Liasse fiscale (3 mois après clôture)
-J+180   Approbation des comptes (6 mois après clôture)
+J+180   Approbation des comptes (6 mois après clôture ; SAS à plusieurs associés : délai des statuts)
 ```
 
 ---

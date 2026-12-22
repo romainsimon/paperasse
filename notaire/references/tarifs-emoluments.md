@@ -126,23 +126,27 @@ Assiette = actif net partagé.
 
 ## Émoluments Proportionnels (Donation)
 
-| Tranche d'assiette | Taux |
-|--------------------|:----:|
-| 0 à 6 500 EUR | 1,935% |
-| 6 501 à 17 000 EUR | 1,064% |
-| 17 001 à 30 000 EUR | 0,726% |
-| Au-delà de 30 000 EUR | 0,532% |
+**Base légale** : art. A444-67 et A444-68 Code de commerce
+
+| Tranche d'assiette | Donation acceptée et donation-partage | Donation portant uniquement sur des créances, espèces ou valeurs mobilières cotées |
+|--------------------|:----:|:----:|
+| 0 à 6 500 EUR | 4,837% | 2,322% |
+| 6 501 à 17 000 EUR | 1,995% | 0,958% |
+| 17 001 à 60 000 EUR | 1,330% | 0,639% |
+| Au-delà de 60 000 EUR | 0,998% | 0,479% |
 
 Assiette = valeur du bien donné en pleine propriété (même si donation en démembrement).
 
 ## Émoluments Proportionnels (Prêt Hypothécaire)
 
+**Base légale** : art. A444-143 Code de commerce
+
 | Tranche d'assiette | Taux |
 |--------------------|:----:|
-| 0 à 6 500 EUR | 1,315% |
-| 6 501 à 17 000 EUR | 0,542% |
-| 17 001 à 60 000 EUR | 0,362% |
-| Au-delà de 60 000 EUR | 0,271% |
+| 0 à 6 500 EUR | 1,290% |
+| 6 501 à 17 000 EUR | 0,532% |
+| 17 001 à 60 000 EUR | 0,355% |
+| Au-delà de 60 000 EUR | 0,266% |
 
 Assiette = montant du prêt.
 

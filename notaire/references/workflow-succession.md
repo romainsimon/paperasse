@@ -135,7 +135,7 @@ curl "https://apidf-preprod.cerema.fr/dvf_opendata/mutations/?code_insee=XXXXX&p
 ```
 
 **Forfait mobilier** (art. 764 CGI) :
-- À défaut d'inventaire : les meubles sont évalués forfaitairement à **5% de l'actif brut**
+- À défaut de vente publique ou d'inventaire : les meubles sont retenus pour au moins **5% des autres biens**, avant déduction du passif, sauf preuve contraire
 - L'inventaire est souvent préférable si le mobilier vaut moins de 5%
 - L'inventaire doit être fait par un notaire, commissaire-priseur ou huissier
 
@@ -143,7 +143,7 @@ curl "https://apidf-preprod.cerema.fr/dvf_opendata/mutations/?code_insee=XXXXX&p
 
 | Poste | Justificatif | Base légale |
 |-------|-------------|-------------|
-| Frais funéraires | Factures (forfait 1 500 EUR sans justif.) | art. 775 CGI |
+| Frais funéraires | Aucun (1 500 EUR, même si les factures sont supérieures) | art. 775 CGI |
 | Emprunts immobiliers | Tableau d'amortissement, attestation banque | art. 768 CGI |
 | Impôts dus (IR, taxe foncière) | Avis d'imposition | art. 768 CGI |
 | Factures impayées | Factures | art. 768 CGI |
@@ -229,7 +229,7 @@ curl "https://apidf-preprod.cerema.fr/dvf_opendata/mutations/?code_insee=XXXXX&p
 
 **Pénalités de retard** :
 - Intérêts : 0,2% par mois de retard (art. 1727 CGI)
-- Majoration de 10% si dépôt tardif > 6 mois (art. 1728 CGI)
+- Majoration de 10% à compter du 1er jour du 13e mois suivant le décès (délai de 6 mois) ; 40% si pas de dépôt dans les 90 jours d'une mise en demeure (art. 1728 CGI)
 
 ### Étape 9 : Attestation immobilière
 
@@ -294,7 +294,7 @@ curl "https://apidf-preprod.cerema.fr/dvf_opendata/mutations/?code_insee=XXXXX&p
 | Acte de notoriété | 1-2 semaines | Comptes bancaires bloqués |
 | Option conjoint survivant | 3-4 mois | Réputé avoir choisi l'usufruit |
 | Acceptation/renonciation | 4 mois (incompressible) puis 2 mois si mis en demeure | Prescription 10 ans |
-| Déclaration de succession | **6 mois** | Intérêts 0,2%/mois + majoration 10% |
+| Déclaration de succession | **6 mois** | Intérêts 0,2%/mois ; majoration 10% à partir du 13e mois suivant le décès |
 | Attestation immobilière | Dès que possible | Pas de sanction mais blocage des actes |
 | Partage | Pas de délai légal | Indivision continue |
 

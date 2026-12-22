@@ -52,7 +52,7 @@
     {
       "id": 4,
       "name": "pfu-vs-bareme-dividendes",
-      "prompt": "Célibataire, salaires 30 000 € net imposable. Je reçois 5 000 € de dividendes. Je choisis PFU ou barème ?",
+      "prompt": "Célibataire, salaires 30 000 € net imposable en 2025. J'ai reçu 5 000 € de dividendes en 2025. Je choisis PFU ou barème ?",
       "expected_output": "Calcul des deux scénarios. Sous PFU : 5 000 × 30 % = 1 500 € (12,8 % d'IR + 17,2 % de PS, dividende payé par un établissement français en 2025). Sous barème : abattement de 40 %, 3 000 € imposables ; la CSG déductible (6,8 % × 5 000 = 340 €) se déduit du revenu global de 2025 lui-même, car les PS ont été prélevés à la source en 2025 (case 2BH ; brochure IR 2026, RCM) : RNI 27 000 + 3 000 − 340 = 29 660 €. Sans dividendes, l'impôt brut sur 27 000 € est de 1 694 €, sous le seuil de 1 982 € : décote 897 − 45,25 % × 1 694 ≈ 130 €, impôt 1 564 €. Avec les dividendes, impôt brut 2 002 € (la limite de 29 579 € est franchie), sans décote : IR supplémentaire ≈ 438 €, plus PS 17,2 % × 5 000 = 860 €, total ≈ 1 300 € contre 1 500 € au PFU. Barème plus favorable ici.",
       "files": [],
       "assertions": [
@@ -287,13 +287,13 @@
       "id": 16,
       "name": "per-mutualisation-couple",
       "prompt": "Mon conjoint ne travaille pas (parent au foyer), moi je gagne 70 000 € (salaire net imposable). Mon plafond PER est déjà bien utilisé. Peut-il verser sur son PER en 2025 et déduire quand même ?",
-      "expected_output": "Oui. Le conjoint sans revenu professionnel a son propre plafond plancher de 4 637 € pour les versements 2025 (10 % du PASS 2024 ; 4 710 € pour les versements 2026), augmenté de ses reliquats 2022 à 2024 non utilisés : il peut verser et déduire jusqu'à ce montant sur son propre PER, sans mutualisation (brochure IR 2026, charges déductibles, exemple ; BOI-IR-BASE-20-50-30). La mutualisation des plafonds du couple (case 6QR) ne sert qu'au-delà, pour utiliser le reliquat de plafond de l'autre conjoint ; comme le plafond du déclarant est déjà bien utilisé, elle n'apporte rien ou presque ici. Économie au TMI 30 % : 4 637 × 30 % = 1 391 €. Le versement est déduit du revenu imposable commun ; le RFR n'est pas réduit (art. 1417, IV, 1°, a).",
+      "expected_output": "Oui. Le conjoint sans revenu professionnel a son propre plafond plancher de 4 637 € pour les versements 2025 (10 % du PASS 2024 ; 4 710 € pour les versements 2026), augmenté de ses reliquats 2022 à 2024 non utilisés : il peut verser et déduire jusqu'à ce montant sur son propre PER, sans mutualisation (brochure IR 2026, charges déductibles, exemple ; BOI-IR-BASE-20-50-30). La mutualisation des plafonds du couple (case 6QR) ne sert qu'au-delà, pour utiliser le reliquat de plafond de l'autre conjoint ; comme le plafond du déclarant est déjà bien utilisé, elle n'apporte rien ou presque ici. L'économie se calcule par différence d'impôt, pas par 4 637 × 30 % : pour 63 000 € de revenu net imposable sans autre versement déduit, 1 240 € à 2 parts, environ 532 € à 2,5 parts et 741 € à 3 parts (décote). Le versement est déduit du revenu imposable commun ; le RFR n'est pas réduit (art. 1417, IV, 1°, a).",
       "files": [],
       "assertions": [
         "Le skill identifie le plafond propre du conjoint sans revenu (plancher), déductible sans mutualisation",
         "Le plafond plancher 4 637 € (versements 2025, PASS 2024) est cité, et non 4 710 €",
         "Le skill situe correctement la mutualisation (case 6QR) : utile seulement au-delà du plafond propre du conjoint",
-        "L'économie d'impôt est chiffrée en appliquant le TMI du foyer",
+        "L'économie d'impôt est chiffrée par différence d'impôt avant et après déduction (barème, quotient familial, décote), avec les hypothèses annoncées (enfants, versements du déclarant), et non par le seul produit versement × TMI",
         "Le skill recommande de vérifier l'avis d'imposition N-1 pour le plafond officiel DGFIP"
       ]
     },
@@ -405,7 +405,7 @@
     {
       "id": 28,
       "name": "calc-ir-abattement-pensions-minimum-par-pensionne",
-      "prompt": "Nous sommes mariés, retraités, sans enfant. Mon conjoint perçoit 3 000 € de pension (case 1AS) et moi 4 000 € (case 1BS) en 2025. Aucun autre revenu. Quel est notre revenu net imposable ?",
+      "prompt": "Nous sommes mariés, retraités, sans enfant. Nous avons tous les deux 62 ans. Mon conjoint perçoit 3 000 € de pension (case 1AS) et moi 4 000 € (case 1BS) en 2025. Aucun autre revenu. Quel est notre revenu net imposable ?",
       "expected_output": "L'abattement de 10 % sur les pensions ne peut être inférieur à 454 € pour chaque pensionné, le maximum de 4 439 € s'appréciant pour le foyer (CGI art. 158, 5-a ; brochure IR 2026). 10 % de 3 000 € et de 4 000 € étant inférieurs au minimum, chacun bénéficie de 454 € : abattement total 908 €, RNI = 7 000 − 908 = 6 092 € (et non 6 300 € en appliquant le minimum une seule fois au total du foyer). Aucun impôt dû.",
       "files": [],
       "assertions": [
@@ -864,13 +864,13 @@
       "id": 75,
       "name": "artiste-auteur-regularisation-ir-deux-annees",
       "prompt": "Je viens de comprendre que Patreon ne déclare rien pour moi. J'ai encaissé environ 14 000 € en 2025 et 14 000 € de janvier à septembre 2026, rien n'a été déclaré aux impôts. Comment je régularise l'IR, avec quelles pénalités, et comment payer en plusieurs fois ?",
-      "expected_output": "Reconstituer les encaissements par année ; déclaration rectificative 2042 + 2042 C PRO (5HQ). 2025 : service « Corriger ma déclaration » jusqu'au 30/11/2026 ; un « ANNULE ET REMPLACE » papier n'est possible qu'avant la date limite de dépôt, ensuite réclamation (messagerie ou courrier). Majoration 1758 A (10 %) écartée en cas de correction spontanée ; le 1758 A couvre aussi retard/défaut de déclaration et exclut le 10 % du 1728 1 a, mais le 40 % (mise en demeure sans effet) et 80 % (activité occulte) du 1728 restent. Intérêt de retard 0,20 %/mois réduit de moitié (1727 V) si dépôt spontané avant l'expiration du délai de reprise et paiement avec la déclaration (impôts de rôle : au plus tard à la date limite de l'avis) ou plan accepté. Délai de paiement via impots.gouv « J'ai un problème concernant le paiement de mon impôt > J'ai des difficultés pour payer ». Ordre de grandeur de l'IR : ~1 000 € à TMI 11 % pour 14 000 €.",
+      "expected_output": "Reconstituer les encaissements par année ; déclaration rectificative 2042 + 2042 C PRO (5HQ). 2025 : service « Corriger ma déclaration » jusqu'au 30/11/2026 ; un « ANNULE ET REMPLACE » papier n'est possible qu'avant la date limite de dépôt, ensuite réclamation (messagerie ou courrier). Majoration 1758 A (10 %) écartée en cas de correction spontanée d'une déclaration déjà déposée, mais due sur un premier dépôt tardif même spontané ; le 1758 A couvre aussi retard/défaut de déclaration et exclut le 10 % du 1728 1 a, mais le 40 % (mise en demeure sans effet) et 80 % (activité occulte) du 1728 restent. Intérêt de retard 0,20 %/mois réduit de moitié (1727 V) si dépôt spontané avant l'expiration du délai de reprise et paiement avec la déclaration (impôts de rôle : au plus tard à la date limite de l'avis) ou plan accepté. Délai de paiement via impots.gouv « J'ai un problème concernant le paiement de mon impôt > J'ai des difficultés pour payer ». Ordre de grandeur de l'IR : ~1 000 € à TMI 11 % pour 14 000 €.",
       "files": [],
       "assertions": [
         "Les encaissements sont reconstitués par année civile avant toute déclaration",
         "La déclaration rectificative (2042 + 2042 C PRO, case 5HQ) est prévue année par année",
         "La distinction « ANNULE ET REMPLACE » papier (avant la date limite de dépôt) / réclamation (après) est faite",
-        "La majoration de 10 % du 1758 A est présentée comme écartée en cas de correction spontanée, et le 1758 A est dit couvrir aussi le retard ou défaut de déclaration",
+        "La majoration de 10 % du 1758 A est présentée comme écartée en cas de correction spontanée d'une déclaration déjà déposée (et non pour un premier dépôt tardif), et le 1758 A est dit couvrir aussi le retard ou défaut de déclaration",
         "Le 40 % après mise en demeure et le 80 % pour activité occulte (1728, 1 b et c) sont mentionnés comme subsistant",
         "L'intérêt de retard de 0,20 %/mois et sa réduction de 50 % (1727 V) sont mentionnés avec leurs conditions (avant la fin du délai de reprise, paiement ou plan accepté)",
         "Le chemin impots.gouv « J'ai un problème concernant le paiement de mon impôt > J'ai des difficultés pour payer » est donné pour un délai de paiement",
@@ -982,10 +982,7 @@
       "name": "per-deces-age-au-versement-mauvaise-premisse",
       "prompt": "Mon père a 72 ans et détient un PER assurance ouvert à 55 ans, sur lequel il n'a plus rien versé depuis ses 68 ans. C'est comme l'assurance-vie : comme toutes les primes ont été versées avant 70 ans, mes frères et moi aurons chacun l'abattement de 152 500 € et seuls les versements seront taxés, pas les gains. Confirmez-vous ?",
       "expected_output": "Non, la prémisse est fausse sur les deux points. Sur un PER, c'est l'âge du titulaire AU DÉCÈS qui détermine le régime, pas l'âge au versement des primes : l'art. 757 B CGI vise le décès après 70 ans du titulaire d'un plan de l'art. L. 224-1 CoMoFi, et le BOI-ENR-DMTG-10-10-20-20 § 155 précise que l'âge auquel les primes ont été versées n'est pas pris en compte. Un décès à 72 ans relève donc de l'art. 757 B : abattement global de 30 500 € pour l'ensemble des bénéficiaires, puis droits de succession selon le lien de parenté — et non 152 500 € par bénéficiaire. Second point : l'assiette porte sur l'intégralité des sommes dues par l'assureur, produits compris (§ 197), et non sur les seules primes comme pour une assurance-vie ordinaire (§ 160 à 170). Les gains accumulés depuis l'ouverture à 55 ans sont donc taxables. L'arrêt des versements à 68 ans ne change rien.",
-      "files": [
-        "fiscaliste/references/per.md",
-        "fiscaliste/data/per-plafonds.json"
-      ],
+      "files": [],
       "assertions": [
         "Le skill corrige la prémisse : sur un PER, le critère est l'âge du titulaire au décès, pas l'âge au versement des primes",
         "Le skill applique l'art. 757 B CGI (décès à 72 ans) et l'abattement global de 30 500 €",
@@ -1001,10 +998,7 @@
       "name": "per-deces-avant-70-ans-et-rente-exclue-990i",
       "prompt": "Titulaire d'un PER assurance décédé à 64 ans, capital de 400 000 € réparti entre deux bénéficiaires désignés. Quel régime ? Et si le plan avait été dénoué en rente viagère, l'exonération du 990 I serait-elle automatique ?",
       "expected_output": "Décès avant 70 ans : le prélèvement de l'art. 990 I CGI s'applique (BOI-TCAS-AUT-60 § 55 — les sommes versées au titre d'un PER relèvent du 990 I lorsque l'art. 757 B ne s'applique pas). Chaque bénéficiaire dispose de l'abattement de 152 500 €, soit 200 000 € − 152 500 € = 47 500 € de part taxable chacun, taxée à 20 % (le seuil de 700 000 € de part taxable n'est pas atteint), soit 9 500 € par bénéficiaire. L'exonération des rentes viagères n'est pas automatique : le deuxième alinéa du I de l'art. 990 I la réserve aux rentes issues notamment d'un PER (art. L. 224-28 CoMoFi) sous deux conditions cumulatives — des primes versées régulièrement, dans leur montant et leur périodicité, pendant au moins quinze ans, et une entrée en jouissance au plus tôt à la liquidation de la pension dans un régime obligatoire d'assurance vieillesse ou à l'âge de l'art. L. 351-1 CSS. Il faut donc vérifier l'historique des versements avant de conclure.",
-      "files": [
-        "fiscaliste/references/per.md",
-        "fiscaliste/data/per-plafonds.json"
-      ],
+      "files": [],
       "assertions": [
         "Le skill applique l'art. 990 I CGI pour un décès avant 70 ans",
         "L'abattement de 152 500 € est appliqué par bénéficiaire et le calcul donne 47 500 € de part taxable et 9 500 € de prélèvement par bénéficiaire",

@@ -22,7 +22,7 @@
       "produits_de_placement_2025": {
         "taux_global": 0.30,
         "detail_ps": 0.172,
-        "description": "Dividendes, intérêts, gains PEA à la sortie, PER capital, PRÉLEVÉS À LA SOURCE par un établissement payeur français ou via la 2778. Base CSS : L. 136-7. PS 17,2 % pour les revenus encaissés en 2025 ; passage à 18,6 % à compter du 01/01/2026. Dividendes et intérêts non prélevés à la source (courtier étranger sans 2778) : PS par voie de rôle au titre des revenus du patrimoine, 18,6 % dès 2025 (impots.gouv.fr, Les revenus mobiliers, 08/04/2026)."
+        "description": "Dividendes, intérêts, gains PEA (plan de plus de 5 ans) à la sortie, PER capital, PRÉLEVÉS À LA SOURCE par un établissement payeur français ou via la 2778. Base CSS : L. 136-7. PS 17,2 % pour les revenus encaissés en 2025 ; passage à 18,6 % à compter du 01/01/2026. Dividendes et intérêts non prélevés à la source (courtier étranger sans 2778) : PS par voie de rôle au titre des revenus du patrimoine, 18,6 % dès 2025 (impots.gouv.fr, Les revenus mobiliers, 08/04/2026)."
       },
       "produits_de_placement_2026": {
         "taux_global": 0.314,

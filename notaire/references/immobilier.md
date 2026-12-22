@@ -23,7 +23,7 @@ Référence complète pour les transactions immobilières : frais de notaire, di
 **Hausse de 0,5 point (2025) :**
 - Appliquée au 01/06/2026 par 88 des 100 collectivités du tableau DGFiP ; restent à 4,50 % : Hautes-Alpes, Alpes-Maritimes, Ardèche, Charente, Drôme, Lozère, Oise, Hautes-Pyrénées, Saône-et-Loire, Guadeloupe, Mayotte ; Indre à 3,80 %. Vérifier le tableau mensuel DGFiP à la date de l'acte : https://www.impots.gouv.fr/droits-denregistrement
 - Applicable du 1er avril 2025 au 31 mars 2028
-- **Exclusion primo-accédants** : les acquéreurs d'un premier logement en résidence principale ne sont pas soumis à la hausse de 0,5 point
+- **Exclusion primo-accédants** : pas de hausse de 0,5 point si le bien est, pour l'acquéreur, une première propriété au sens du I de l'art. L. 31-10-3 CCH et destiné à sa résidence principale. Est concerné celui qui n'a pas été propriétaire de sa résidence principale (ni titulaire de droits réels sur elle en bail réel solidaire) au cours des deux années précédant l'acquisition, même s'il l'a été auparavant. Ce délai n'est pas exigé si l'acquéreur ou un occupant à titre principal a une CMI « invalidité », une pension d'invalidité de 2e ou 3e catégorie, l'AAH ou l'AEEH, ou a perdu définitivement l'usage de sa résidence principale par catastrophe (BOI-ENR-DMTOI-10-20 § 107)
 
 **Exonérations et réductions :**
 - Vente de logements neufs soumis à TVA : taxe de publicité foncière à 0,715% seulement

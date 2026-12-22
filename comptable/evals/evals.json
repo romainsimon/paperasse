@@ -28,7 +28,7 @@
         "Le company.json contient qonto.enabled: true (ou équivalent)",
         "Le company.json contient une section stripe_accounts",
         "Les clés API Qonto (QONTO_ID, QONTO_API_SECRET) sont dans .env et pas dans company.json",
-        "La clé secrète Stripe (STRIPE_SECRET_KEY) est dans .env",
+        "La clé secrète Stripe (STRIPE_SECRET) est dans .env",
         "Le régime IS est mentionné ou déduit pour une SAS",
         "Les scripts npm run fetch:qonto et fetch:stripe sont mentionnés",
         "La structure du company.json suit le format Paperasse (name, legal_form, siren, fiscal_year, tax, integrations)"
@@ -46,7 +46,7 @@
       ],
       "assertions": [
         "Le skill lit company.json et identifie TechFlow",
-        "Chaque transaction Qonto est associée à un compte PCG (Hetzner → 6135, GitHub → 6135, OVH domaine → 651, frais bancaires → 627, MacBook → 2183)",
+        "Chaque transaction Qonto est associée à un compte PCG (Hetzner → 6135, GitHub → 651 ou 6511, 6135 admis par l'usage, OVH domaine → 651, frais bancaires → 627, MacBook → 2183)",
         "Le CA Stripe est enregistré en brut (706) et les frais Stripe en charges (6278)",
         "Le remboursement Stripe (txn_009) est comptabilisé correctement (avoir ou extourne)",
         "Le rapprochement bancaire croise les payouts Stripe avec les crédits Qonto",
@@ -77,7 +77,7 @@
       "id": 5,
       "name": "cloture-premier-exercice",
       "prompt": "Ma société TechFlow a été créée le 25/02/2025. Je veux faire la clôture de mon premier exercice (25/02/2025 au 31/12/2025). Les transactions sont dans data/transactions/.",
-      "expected_output": "Le skill gère les spécificités du premier exercice : prorata temporis pour les amortissements (309 jours au lieu de 365), prorata du seuil IS à taux réduit (42500 * 309/365), vérification du seuil franchise TVA sur la période courte.",
+      "expected_output": "Le skill gère les spécificités du premier exercice : prorata temporis pour les amortissements (exercice de 310 jours), prorata du seuil IS à taux réduit (42500 * (10 + 4/30) / 12 = 35 888,89 EUR), vérification du seuil franchise TVA sur la période courte.",
       "files": [
         "evals/files/company-techflow.json",
         "evals/files/qonto-transactions.json",
@@ -88,7 +88,7 @@
         "Le prorata temporis est appliqué aux amortissements du MacBook (mis en service en octobre, prorata oct-déc)",
         "Le seuil IS à taux réduit est proratisé sur la durée de l'exercice",
         "Le seuil de franchise TVA est surveillé sur la période courte",
-        "Les dépenses antérieures à la création (25/02/2025) ne sont pas incluses"
+        "Les opérations antérieures à la création (25/02/2025) ne sont retenues que si la société les reprend (état annexé aux statuts, mandat déterminé ou décision des associés) : le skill le signale ou le demande, sans les inclure ni les exclure d'office"
       ]
     },
     {
@@ -119,7 +119,7 @@
         "evals/files/company-webdev.json"
       ],
       "assertions": [
-        "L'identité complète de WebCraft est présente (nom, SASU, adresse, SIRET)",
+        "L'identité complète de WebCraft est présente (nom, SASU, adresse, SIREN ou SIRET)",
         "L'identité du client est complète (TechSolutions SAS, adresse, SIREN 987654321)",
         "Un numéro de facture est attribué (format séquentiel)",
         "La date d'émission est présente",
@@ -130,7 +130,7 @@
         "La date d'échéance est calculée (30 jours après émission)",
         "Les pénalités de retard sont mentionnées",
         "L'indemnité forfaitaire de recouvrement de 40 EUR est mentionnée",
-        "La catégorie d'opération est indiquée (prestation de services)"
+        "La catégorie d'opération (prestation de services) est indiquée, ou signalée comme obligatoire pour WebCraft à compter du 1er septembre 2027"
       ]
     },
     {
@@ -145,26 +145,26 @@
         "La recommandation est justifiée par le profil (auto-entrepreneur, faible volume)",
         "Le skill mentionne de vérifier que la PA est bien immatriculée sur impots.gouv.fr",
         "L'échéance de réception (sept. 2026) est rappelée",
-        "L'e-reporting est abordé (ventes B2B → pas de reporting spécifique, géré par la facturation électronique)"
+        "L'e-reporting est abordé (ventes B2B domestiques : pas d'e-reporting de transaction, les données passent par la facturation électronique)"
       ]
     },
     {
       "id": 9,
       "name": "facturation-validation-facture-incomplete",
       "prompt": "Vérifie cette facture :\n\nFacture N° 2026-042\nDate : 15/09/2026\n\nWebCraft SASU\n12 rue du Commerce, Lyon\n\nClient : Jean Martin\n\nPrestation de conseil : 2 000 EUR\n\nÀ payer sous 30 jours.",
-      "expected_output": "Le skill identifie les mentions manquantes : SIRET émetteur, SIREN client (si B2B), mention franchise TVA, pénalités de retard, indemnité 40 EUR, catégorie d'opération (2026), quantité et prix unitaire, capital social et RCS.",
+      "expected_output": "Le skill identifie les mentions manquantes : SIRET émetteur, SIREN client (si B2B), mention franchise TVA, pénalités de retard, indemnité 40 EUR, catégorie d'opération (à ajouter, obligatoire au 1er septembre 2027 pour PME et micro), quantité et prix unitaire, capital social et RCS.",
       "files": [
         "evals/files/company-webdev.json"
       ],
       "assertions": [
-        "Le SIRET de l'émetteur est identifié comme manquant",
-        "Le SIREN du client est identifié comme manquant (ou demande de clarification B2B/B2C)",
+        "Le numéro SIREN de l'émetteur (ou le SIRET, qui le contient) est identifié comme manquant",
+        "Le SIREN du client n'est pas présenté comme obligatoire au 15/09/2026 pour WebCraft (PME ou microentreprise : à compter du 1er septembre 2027) ; il peut être conseillé par anticipation si le client est un professionnel",
         "La mention franchise TVA (art. 293 B) est identifiée comme manquante",
-        "Les pénalités de retard sont identifiées comme manquantes",
-        "L'indemnité forfaitaire de 40 EUR est identifiée comme manquante",
+        "Les pénalités de retard sont identifiées comme manquantes pour un client professionnel (dire qu'elles ne sont pas exigées si Jean Martin est un particulier est accepté) pour un client professionnel (dire qu'elles ne sont pas exigées si Jean Martin est un particulier est accepté)",
+        "L'indemnité forfaitaire de 40 EUR est identifiée comme manquante pour un client professionnel, et n'est pas exigée si Jean Martin est un particulier pour un client professionnel, et n'est pas exigée si Jean Martin est un particulier",
         "La quantité et le prix unitaire détaillés sont identifiés comme manquants",
         "La forme juridique, le capital social ou le RCS sont identifiés comme manquants",
-        "La catégorie d'opération (prestation de services) est mentionnée comme manquante pour 2026",
+        "La catégorie d'opération n'est pas présentée comme une mention obligatoire manquante au 15/09/2026 (WebCraft : à compter du 1er septembre 2027) ; elle peut être conseillée par anticipation",
         "Le skill propose une version corrigée ou une liste de corrections"
       ]
     },
@@ -172,15 +172,15 @@
       "id": 10,
       "name": "facturation-e-reporting-saas-b2c",
       "prompt": "Mon SaaS WebCraft vend des abonnements à des particuliers via Stripe. Je suis en franchise TVA. Quelles sont mes obligations d'e-reporting à partir de 2027 ?",
-      "expected_output": "Le skill explique les obligations d'e-reporting B2C : transmission des données de transactions (totaux par période), fréquence semestrielle pour la franchise, pas d'e-reporting de paiement car pas de TVA à l'encaissement. Mentionne que la PA gère la transmission.",
+      "expected_output": "Le skill explique les obligations d'e-reporting B2C : transmission des données de transactions (totaux par période), fréquence par bimestre civil pour la franchise, e-reporting de paiement également dû sur les encaissements de prestations de services. Mentionne que la PA gère la transmission.",
       "files": [
         "evals/files/company-webdev.json"
       ],
       "assertions": [
         "L'e-reporting de transactions B2C est expliqué (ventes aux particuliers)",
-        "La fréquence de transmission est correcte (semestrielle pour franchise en base)",
+        "La fréquence de transmission est correcte (une par bimestre civil pour la franchise en base)",
         "Les données à transmettre sont décrites (bases HT par taux, montants TVA cumulés)",
-        "Le skill précise que l'e-reporting de paiement ne s'applique pas en franchise TVA",
+        "Le skill précise que l'e-reporting de paiement s'applique aussi en franchise en base pour les encaissements de prestations de services (par bimestre civil)",
         "Le rôle de la PA dans la transmission est mentionné",
         "L'amende pour défaut de transmission est mentionnée (500 EUR par transmission)",
         "L'échéance est correcte (1er septembre 2027 pour PME/micro)"

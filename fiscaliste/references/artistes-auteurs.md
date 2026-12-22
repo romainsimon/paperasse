@@ -67,14 +67,14 @@ Les auteurs relèvent d'**une seule franchise** (CGI 293 B, I bis) à **deux pla
 | Élément | Règle | Texte |
 |---|---|---|
 | Impôt | recalcul de l'IR de chaque année non prescrite | — |
-| Majoration — omission, **retard ou défaut** de déclaration d'IR | **10 %** (portée à 20 % en cas de dépôt tardif effectué dans les trente jours d'une mise en demeure) ; **écartée** si correction spontanée ou dans les 30 jours d'une demande de l'administration | 1758 A, I et II a |
+| Majoration — omission, **retard ou défaut** de déclaration d'IR | **10 %** (portée à 20 % en cas de dépôt tardif effectué dans les trente jours d'une mise en demeure) ; **écartée** si une déclaration déjà déposée est corrigée spontanément (rectificative) ou dans les 30 jours d'une demande de l'administration ; **due** (10 %) sur un premier dépôt tardif, même spontané | 1758 A, I et II a ; BOI-CF-INF-20-10-10 § 60 à 90 |
 | Articulation avec le 1728 | le 1758 A **exclut le 10 % du 1728, 1 a** (III). Restent ceux du **1728, 1 b et c** : **40 %** après mise en demeure restée sans effet, **80 %** en cas d'activité occulte (cités au 1758 A, II b) | 1758 A, III ; 1728 |
 | Manquement délibéré / manœuvres frauduleuses | 40 % / 80 % | 1729 |
 | Intérêt de retard | **0,20 %/mois** depuis le 1er juillet N+1 | 1727 |
-| Réduction de moitié de l'intérêt | dépôt **spontané avant l'expiration du délai de reprise** de l'administration, bonne foi, **paiement des droits simples avec la déclaration** (pour un impôt de rôle : au plus tard à la date limite de l'avis d'imposition) ; ou plan de règlement accepté par le comptable public | 1727, V |
+| Réduction de moitié de l'intérêt | déclaration initiale déposée et droits payés dans les délais (pas de réduction sur un premier dépôt tardif, BOI-DAE-20-10 § 10), puis **déclaration rectificative** déposée **spontanément avant l'expiration du délai de reprise** de l'administration, bonne foi, **paiement des droits simples avec la déclaration** (pour un impôt de rôle : au plus tard à la date limite de l'avis d'imposition) ; ou plan de règlement accepté par le comptable public | 1727, V |
 | Prescription | fin de la 3e année suivant celle de l'imposition (revenus 2023 → 31/12/2026) ; 10 ans si activité occulte | LPF L. 169 |
 
-Sources : [1727](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051213330), [1758 A](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033815281). Le choix entre 1758 A et 1728 dépend de la situation (déclaration déposée incomplète ou non déposée) : à faire valider.
+Sources : [1727](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051213330), [1758 A](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033815281). Pour l'IR, le 10 % relève du 1758 A, que la déclaration soit incomplète ou non déposée ; seule la dispense change (rectification spontanée d'une déclaration déposée, pas premier dépôt tardif).
 
 ### Procédure
 
@@ -82,7 +82,7 @@ Sources : [1727](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI0000512
 2. **Déclaration papier** « ANNULE ET REMPLACE » : uniquement **avant la date limite de dépôt**. Passé cette date, il faut une **réclamation** (messagerie sécurisée ou courrier). https://www.impots.gouv.fr/particulier/questions/je-veux-corriger-la-declaration-que-jai-deja-deposee-comment-proceder
 3. **Années antérieures non prescrites** : 2042 + 2042 C PRO rectificatives par réclamation, année par année.
 4. **Pièces** : relevés de versements de la plateforme (export, API), relevés bancaires, total par année civile.
-5. **Courrier** (facultatif, utile) : bonne foi, demande d'application du 1727 V, délai de paiement si besoin.
+5. **Courrier** (facultatif, utile) : bonne foi, demande d'application du 1727 V (seulement s'il s'agit d'une rectification d'une déclaration déposée dans les délais), délai de paiement si besoin.
 
 ### Payer en plusieurs fois
 

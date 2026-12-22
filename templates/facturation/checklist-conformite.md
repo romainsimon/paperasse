@@ -39,7 +39,7 @@ Taille : {{taille}} (micro / PME / ETI / GE)
 ## Étape 3 : Émission (avant sept. 2026 ou 2027)
 
 ```
-- [ ] Mettre à jour les modèles de factures (nouvelles mentions 2026)
+- [ ] Mettre à jour les modèles de factures (nouvelles mentions : sept. 2026 si GE/ETI, sept. 2027 si PME/micro)
      - [ ] SIREN du client (B2B)
      - [ ] Catégorie d'opération (biens / services / mixte)
      - [ ] Adresse de livraison (si différente)
@@ -58,7 +58,7 @@ Taille : {{taille}} (micro / PME / ETI / GE)
      - [ ] Ventes à des entreprises étrangères
      - [ ] Encaissements (si TVA à l'encaissement)
 - [ ] Configurer l'e-reporting sur la PA
-- [ ] Définir la fréquence de transmission (mensuelle / trimestrielle / semestrielle)
+- [ ] Définir la fréquence de transmission selon le régime de TVA (par décade, mensuelle ou par bimestre civil)
 - [ ] Tester une transmission de test
 ```
 

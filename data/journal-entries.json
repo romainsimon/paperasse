@@ -13,12 +13,12 @@
   {
     "num": 2,
     "date": "2025-01-01",
-    "journal": "AN",
-    "ref": "AN-002",
-    "label": "A-nouveaux - Solde Stripe (balance transactions anterieures)",
+    "journal": "OD",
+    "ref": "ATT-001",
+    "label": "Ecart Stripe non justifie, compte d'attente (a apurer : releves Stripe, bilan 2024)",
     "lines": [
-      { "account": "5113", "debit": 9387.21, "credit": 0 },
-      { "account": "110", "debit": 0, "credit": 9387.21 }
+      { "account": "517", "debit": 9387.21, "credit": 0 },
+      { "account": "471", "debit": 0, "credit": 9387.21 }
     ]
   },
   {
@@ -39,7 +39,7 @@
     "ref": "txn_001",
     "label": "Abonnement mensuel - Client A (brut)",
     "lines": [
-      { "account": "5113", "debit": 29.00, "credit": 0 },
+      { "account": "517", "debit": 29.00, "credit": 0 },
       { "account": "706", "debit": 0, "credit": 29.00 }
     ]
   },
@@ -51,7 +51,7 @@
     "label": "Frais Stripe - Client A jan",
     "lines": [
       { "account": "6278", "debit": 1.18, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 1.18 }
+      { "account": "517", "debit": 0, "credit": 1.18 }
     ]
   },
   {
@@ -61,7 +61,7 @@
     "ref": "txn_002",
     "label": "Abonnement annuel - Client B (brut)",
     "lines": [
-      { "account": "5113", "debit": 290.00, "credit": 0 },
+      { "account": "517", "debit": 290.00, "credit": 0 },
       { "account": "706", "debit": 0, "credit": 290.00 }
     ]
   },
@@ -73,7 +73,7 @@
     "label": "Frais Stripe - Client B",
     "lines": [
       { "account": "6278", "debit": 8.41, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 8.41 }
+      { "account": "517", "debit": 0, "credit": 8.41 }
     ]
   },
   {
@@ -83,7 +83,7 @@
     "ref": "txn_003",
     "label": "Abonnement mensuel - Client C (brut)",
     "lines": [
-      { "account": "5113", "debit": 29.00, "credit": 0 },
+      { "account": "517", "debit": 29.00, "credit": 0 },
       { "account": "706", "debit": 0, "credit": 29.00 }
     ]
   },
@@ -95,7 +95,7 @@
     "label": "Frais Stripe - Client C jan",
     "lines": [
       { "account": "6278", "debit": 1.18, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 1.18 }
+      { "account": "517", "debit": 0, "credit": 1.18 }
     ]
   },
   {
@@ -116,7 +116,7 @@
     "ref": "txn_004",
     "label": "Abonnement annuel - Client D (brut)",
     "lines": [
-      { "account": "5113", "debit": 540.00, "credit": 0 },
+      { "account": "517", "debit": 540.00, "credit": 0 },
       { "account": "706", "debit": 0, "credit": 540.00 }
     ]
   },
@@ -128,7 +128,7 @@
     "label": "Frais Stripe - Client D",
     "lines": [
       { "account": "6278", "debit": 12.84, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 12.84 }
+      { "account": "517", "debit": 0, "credit": 12.84 }
     ]
   },
   {
@@ -138,7 +138,7 @@
     "ref": "qto-002",
     "label": "GitHub Team - Outils developpement",
     "lines": [
-      { "account": "6135", "debit": 49.00, "credit": 0 },
+      { "account": "651", "debit": 49.00, "credit": 0 },
       { "account": "5121", "debit": 0, "credit": 49.00 }
     ]
   },
@@ -150,7 +150,7 @@
     "label": "Stripe Payout po_stripe_001",
     "lines": [
       { "account": "5121", "debit": 850.00, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 850.00 }
+      { "account": "517", "debit": 0, "credit": 850.00 }
     ]
   },
   {
@@ -160,7 +160,7 @@
     "ref": "txn_005",
     "label": "Abonnement mensuel - Client A fev (brut)",
     "lines": [
-      { "account": "5113", "debit": 29.00, "credit": 0 },
+      { "account": "517", "debit": 29.00, "credit": 0 },
       { "account": "706", "debit": 0, "credit": 29.00 }
     ]
   },
@@ -172,7 +172,7 @@
     "label": "Frais Stripe - Client A fev",
     "lines": [
       { "account": "6278", "debit": 1.18, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 1.18 }
+      { "account": "517", "debit": 0, "credit": 1.18 }
     ]
   },
   {
@@ -193,7 +193,7 @@
     "ref": "txn_006",
     "label": "Abonnement mensuel - Client C fev (brut)",
     "lines": [
-      { "account": "5113", "debit": 29.00, "credit": 0 },
+      { "account": "517", "debit": 29.00, "credit": 0 },
       { "account": "706", "debit": 0, "credit": 29.00 }
     ]
   },
@@ -205,7 +205,7 @@
     "label": "Frais Stripe - Client C fev",
     "lines": [
       { "account": "6278", "debit": 1.18, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 1.18 }
+      { "account": "517", "debit": 0, "credit": 1.18 }
     ]
   },
   {
@@ -215,7 +215,7 @@
     "ref": "txn_007",
     "label": "Abonnement annuel - Client E (brut)",
     "lines": [
-      { "account": "5113", "debit": 1650.00, "credit": 0 },
+      { "account": "517", "debit": 1650.00, "credit": 0 },
       { "account": "706", "debit": 0, "credit": 1650.00 }
     ]
   },
@@ -227,7 +227,7 @@
     "label": "Frais Stripe - Client E",
     "lines": [
       { "account": "6278", "debit": 37.65, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 37.65 }
+      { "account": "517", "debit": 0, "credit": 37.65 }
     ]
   },
   {
@@ -249,7 +249,7 @@
     "label": "Stripe Payout po_stripe_002",
     "lines": [
       { "account": "5121", "debit": 1620.00, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 1620.00 }
+      { "account": "517", "debit": 0, "credit": 1620.00 }
     ]
   },
   {
@@ -259,7 +259,7 @@
     "ref": "txn_008",
     "label": "Abonnement mensuel - Client A mars (brut)",
     "lines": [
-      { "account": "5113", "debit": 29.00, "credit": 0 },
+      { "account": "517", "debit": 29.00, "credit": 0 },
       { "account": "706", "debit": 0, "credit": 29.00 }
     ]
   },
@@ -271,7 +271,7 @@
     "label": "Frais Stripe - Client A mars",
     "lines": [
       { "account": "6278", "debit": 1.18, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 1.18 }
+      { "account": "517", "debit": 0, "credit": 1.18 }
     ]
   },
   {
@@ -315,7 +315,7 @@
     "label": "Remboursement - Client A (mai)",
     "lines": [
       { "account": "706", "debit": 29.00, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 29.00 }
+      { "account": "517", "debit": 0, "credit": 29.00 }
     ]
   },
   {
@@ -326,7 +326,7 @@
     "label": "Stripe Payout po_stripe_003",
     "lines": [
       { "account": "5121", "debit": 2430.00, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 2430.00 }
+      { "account": "517", "debit": 0, "credit": 2430.00 }
     ]
   },
   {
@@ -348,7 +348,7 @@
     "label": "Stripe Payout po_stripe_004",
     "lines": [
       { "account": "5121", "debit": 3200.00, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 3200.00 }
+      { "account": "517", "debit": 0, "credit": 3200.00 }
     ]
   },
   {
@@ -369,7 +369,7 @@
     "ref": "txn_010",
     "label": "Abonnement annuel - Client F oct 2025 - sept 2026 (brut)",
     "lines": [
-      { "account": "5113", "debit": 290.00, "credit": 0 },
+      { "account": "517", "debit": 290.00, "credit": 0 },
       { "account": "706", "debit": 0, "credit": 290.00 }
     ]
   },
@@ -381,7 +381,7 @@
     "label": "Frais Stripe - Client F",
     "lines": [
       { "account": "6278", "debit": 8.41, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 8.41 }
+      { "account": "517", "debit": 0, "credit": 8.41 }
     ]
   },
   {
@@ -392,7 +392,7 @@
     "label": "Stripe Payout po_stripe_005",
     "lines": [
       { "account": "5121", "debit": 4100.00, "credit": 0 },
-      { "account": "5113", "debit": 0, "credit": 4100.00 }
+      { "account": "517", "debit": 0, "credit": 4100.00 }
     ]
   },
   {
@@ -402,7 +402,7 @@
     "ref": "qto-015",
     "label": "GitHub Team - Outils developpement",
     "lines": [
-      { "account": "6135", "debit": 49.00, "credit": 0 },
+      { "account": "651", "debit": 49.00, "credit": 0 },
       { "account": "5121", "debit": 0, "credit": 49.00 }
     ]
   },
@@ -422,10 +422,10 @@
     "date": "2025-12-31",
     "journal": "OD",
     "ref": "PCA-001",
-    "label": "PCA Abonnement annuel Client F (273j/365 x 290 EUR = part N+1)",
+    "label": "PCA abonnements annuels B, D, E, F (12 mois depuis le paiement : 7.15 + 28.11 + 226.03 + 216.90)",
     "lines": [
-      { "account": "706", "debit": 216.90, "credit": 0 },
-      { "account": "487", "debit": 0, "credit": 216.90 }
+      { "account": "706", "debit": 478.19, "credit": 0 },
+      { "account": "487", "debit": 0, "credit": 478.19 }
     ]
   },
   {
@@ -435,8 +435,8 @@
     "ref": "IS-001",
     "label": "Impot sur les societes exercice 2025 (taux reduit 15%)",
     "lines": [
-      { "account": "695", "debit": 346.60, "credit": 0 },
-      { "account": "444", "debit": 0, "credit": 346.60 }
+      { "account": "695", "debit": 307.41, "credit": 0 },
+      { "account": "444", "debit": 0, "credit": 307.41 }
     ]
   }
 ]

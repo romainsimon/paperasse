@@ -75,7 +75,8 @@ node integrations/stripe/fetch.js --start 2025-01-01 --end 2025-12-31
 | Type de dépense | Compte PCG | Exemples |
 |----------------|------------|----------|
 | API / services cloud | 604 | Anthropic, OpenAI, fal.ai |
-| Hébergement / SaaS | 6135 | Hetzner, Vercel, MongoDB, GitHub |
+| Hébergement (serveurs, cloud) | 6135 | Hetzner, Vercel, MongoDB |
+| Abonnements logiciels (SaaS) | 651 (6511) | GitHub (redevances de solutions informatiques, PCG art. 1221-61/62 ; 6135 reste courant en pratique) |
 | Bureau domicile | 6132 | Quote-part charges locatives |
 | Documentation | 6181 | Livres, formations |
 | Intermédiaires | 622 | Comptable, freelances |
@@ -93,6 +94,7 @@ node integrations/stripe/fetch.js --start 2025-01-01 --end 2025-12-31
 
 - **Amazon** : distinguer fournitures (<500 EUR → 606) des immobilisations (>500 EUR → 2183)
 - **Stripe fees** : enregistrer le CA brut en 706 et les frais en 6278 (pas le net)
+- **Solde chez Stripe, PayPal, Mollie** : compte 517 pour les encaissements non encore virés ; pas le 5113, réservé aux effets à l'encaissement (PCG art. 1215-51)
 - **Transferts internes** : Neutraliser (débit banque A, crédit banque B)
 - **Devises** : Convertir en EUR au taux du jour ou au taux de change de la plateforme de paiement
 
@@ -127,7 +129,7 @@ Le rapprochement peut être largement automatisé en croisant les données des d
 
 ### Étape 4 : Immobilisations et amortissements
 
-**Seuil d'immobilisation** : 500 EUR HT (ou TTC si franchise TVA).
+**Seuil d'immobilisation** : passage en charges admis jusqu'à 500 EUR HT de prix unitaire (BOI-BIC-CHG-20-30-10 § 20 à 40). C'est une faculté, sous conditions (mobilier et matériel de bureau : renouvellement courant). La doctrine ne traite pas expressément la franchise en base : immobiliser quand le TTC dépasse 500 EUR reste le choix prudent. En franchise, un bien immobilisé s'inscrit pour son montant TTC.
 
 **Méthode standard** : Linéaire. Durées usuelles :
 - Matériel informatique : 3 ans
@@ -160,6 +162,8 @@ Les PCA représentent la part des revenus encaissés sur l'exercice N mais qui c
 ```
 PCA = Montant total x (Jours couvrant N+1 / Durée totale de la période)
 ```
+
+Tout abonnement annuel encaissé en cours d'exercice déborde sur N+1, même souscrit en janvier : calculer le PCA pour chacun.
 
 **Pour les abonnements en devise étrangère (USD)** :
 Utiliser le montant EUR réel reçu (taux de change appliqué à la transaction par la plateforme de paiement), pas une conversion théorique.
@@ -229,7 +233,9 @@ Résultat comptable (avant IS)
 
 **Prorata pour exercice court** :
 ```
-Seuil taux réduit = 42 500 x (Jours exercice / 365)
+Seuil taux réduit = 42 500 x (mois entiers + jours résiduels / 30) / 12   (BOI-IS-LIQ-20-20 § 50)
+Exemple 25/02 au 31/12/2025 : 42 500 x (10 + 4/30) / 12 = 35 888,89 EUR
+calc.js : passer --plafond=35888.89 sans --jours-exercice (qui prorate en jours / 365)
 ```
 
 **Écriture** :
@@ -245,6 +251,8 @@ Seuil taux réduit = 42 500 x (Jours exercice / 365)
 ### Étape 8 : Journal des écritures
 
 Consolider toutes les écritures dans `data/journal-entries.json`.
+
+**À-nouveaux** : le bilan d'ouverture reprend le bilan de clôture précédent (C. com. art. L123-19) et chaque écriture cite sa pièce (art. R123-174). Ne jamais créer un à-nouveau pour équilibrer un écart : l'inscrire à titre exceptionnel au compte 471, l'imputer au compte définitif dans les moindres délais, et reclasser le solde au bilan à la clôture (PCG art. 1214-47).
 
 **Format standard** :
 ```json
@@ -351,16 +359,16 @@ Convertit tous les .md du dossier `output/` en PDFs professionnels avec en-tête
 
 | Date | Déclaration | Formulaire |
 |------|-------------|------------|
-| J+90 (3 mois après clôture) | Liasse fiscale | 2065 + 2033 A/B/C/D via EDI-TDFC |
+| 3 mois après clôture (31/12 : 2e jour ouvré après le 1er mai), + 15 jours en téléprocédure | Liasse fiscale | 2065 + 2033 A/B/C/D via EDI-TDFC |
 | 15 mai (exercice cal.) | Paiement IS solde | 2572-SD (télépaiement) |
-| J+180 (6 mois après clôture) | Approbation comptes | Décision associé unique ou PV d'AG |
-| J+180 + 30j | Dépôt greffe | Comptes annuels + PV + décl. confidentialité |
+| J+180 (SASU ; SAS à plusieurs associés : délai des statuts) | Approbation comptes | Décision associé unique ou PV d'AG |
+| Approbation + 1 mois (2 mois en ligne) | Dépôt greffe | Comptes annuels + PV + décl. confidentialité |
 
 Pour un exercice clos le 31/12 :
-- Liasse fiscale : **2e jour ouvré après le 1er mai** (~3-4 mai)
+- Liasse fiscale : **2e jour ouvré après le 1er mai** (5 mai 2026), plus 15 jours calendaires en téléprocédure (EDI-TDFC ou EFI), soit le **20 mai 2026**
 - Paiement IS : **15 mai**
 - Approbation : **30 juin** au plus tard
-- Dépôt greffe : **30 juillet** au plus tard
+- Dépôt greffe, pour une approbation le 30 juin : **30 juillet** sur papier, **30 août** par voie électronique (art. L232-23 C. com.)
 
 ---
 
@@ -368,13 +376,15 @@ Pour un exercice clos le 31/12 :
 
 ### Premier exercice
 
-- L'exercice peut être différent de 12 mois (ex: 25/02 au 31/12 = 309 jours)
+- L'exercice peut être différent de 12 mois (ex: 25/02 au 31/12 = 310 jours, bornes incluses)
 - Prorata pour les amortissements ET pour le seuil IS à taux réduit
-- Les dépenses payées avant la création (max 6 mois) peuvent être reprises via le compte courant d'associé (455)
+- Prorata aussi pour les seuils de franchise TVA, en jours / 365 à compter du début d'activité (voir tva.md), sauf activité saisonnière ou intermittente
+- Achats et ventes réalisés pour la société en formation : ils entrent dans les comptes du premier exercice s'ils sont régulièrement repris (état annexé aux statuts, mandat déterminé ou décision des associés après immatriculation ; C. com. art. L210-6 et R210-6). Pas de délai légal d'antériorité (6 mois est un repère pratique). Si un associé a avancé les fonds, le rembourser par son compte courant (455)
 
 ### Franchise TVA
 
 - Pas de TVA collectée ni déductible
+- Mais services achetés à un prestataire étranger (UE ou hors UE) : TVA française à autoliquider et à payer, sans déduction (art. 283, 2 et 293 E CGI)
 - Seuil : 37 500 EUR pour les services (tolérance 41 250 EUR)
 - Surveiller le CA cumulé mois par mois
 - Dépassement du seuil (37 500 EUR) sans dépasser la tolérance (41 250 EUR) : franchise maintenue jusqu'au 31/12, TVA due à compter du 1er janvier suivant
@@ -383,7 +393,7 @@ Pour un exercice clos le 31/12 :
 ### Compte courant d'associé (455)
 
 Le compte courant enregistre les avances et remboursements entre l'associé et la société :
-- Charges pré-constitution (délai : 6 mois après création)
+- Dépenses engagées avant la création, reprises par la société et avancées par un associé (voir Premier exercice)
 - Bureau domicile (quote-part justifiée par surface et charges)
 - Dépenses professionnelles payées sur compte personnel
 

@@ -61,8 +61,8 @@ Pour un exercice de moins de 12 mois :
 ### Pénalités
 
 **Art. 1727 CGI** — Intérêts de retard
-> L'intérêt de retard est calculé au taux de 0,20 % par mois. Il s'applique de plein droit.
-> Période : du premier jour du mois suivant l'exigibilité jusqu'au dernier jour du mois du paiement.
+> L'intérêt de retard est calculé au taux de 0,20 % par mois. Il s'applique de plein droit, sauf notamment tolérance légale : hors manquement délibéré, aucun intérêt à l'IR ou à l'IS si l'insuffisance n'excède pas le vingtième de la base retenue après rectification (art. 1727, II, 3 et 4 ; BOI-CF-INF-10-10-10, § 210 à 230).
+> Période : du premier jour du mois suivant l'exigibilité jusqu'au dernier jour du mois du paiement. En cas de rectification, arrêt au dernier jour du mois de la proposition de rectification, ou de l'émission du rôle si échelonnement (art. 1727, IV, 4 ; BOI-CF-INF-10-10-20, § 130).
 
 **Art. 1729 CGI** — Majorations
 > a) Manquement délibéré : majoration de 40%
@@ -158,7 +158,7 @@ Le vérificateur peut accepter :
 
 - Droit à un débat oral et contradictoire (art. L. 47 LPF)
 - Charte du contribuable vérifié
-- Recours hiérarchique (interlocuteur départemental)
+- Recours hiérarchique (supérieur du vérificateur), puis, si le désaccord persiste, interlocuteur désigné par le directeur : deux niveaux distincts, chacun à demander dans les 30 jours (de la réponse aux observations, puis du compte rendu du recours hiérarchique ; BOI-CF-PGR-20-10, § 340 et 370)
 - Saisine de la commission départementale des impôts
 - Durée maximale du contrôle : 3 mois pour les PME (art. L. 52 LPF)
 

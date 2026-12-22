@@ -30,15 +30,19 @@
 **Caractéristiques:**
 - Pas de TVA collectée ni facturée
 - Pas de TVA déductible
+- Exception à l'absence de TVA : les services (règle générale, art. 259, 1° CGI) achetés à un prestataire non établi en France, UE ou hors UE, sont autoliquidés par le preneur en franchise (art. 283, 2 CGI ; BOI-TVA-DECLA-10-10-20 § 140). TVA due au taux français, non déductible (art. 293 E CGI). Exemple au taux de 20 % : 214 € HT donnent 42,80 € dus
 - Mention obligatoire sur factures: "TVA non applicable, art. 293 B du CGI"
 
 **Dépassement du seuil:**
 - Dépassement du seuil de base (85 000 € / 37 500 €) sans dépasser le seuil majoré : franchise maintenue jusqu'au 31 décembre, TVA due à compter du 1er janvier suivant
 - Dépassement du seuil majoré (93 500 € / 41 250 €) : TVA applicable dès le jour du dépassement (et non plus au 1er jour du mois de dépassement, règle en vigueur depuis le 1er janvier 2025)
 - Demander un numéro de TVA intracommunautaire
+- Activité débutée en cours d'année : plafonds ajustés à proportion de la durée restant à courir, en jours / 365 (CGI art. 293 D, III ; BOI-TVA-DECLA-40-10-10 § 285 à 295, version du 01/07/2026), sauf activité saisonnière ou intermittente. Pour 310 jours : 41 250 € devient 35 034 € l'année de création (TVA due dès le dépassement) ; 37 500 € devient 31 849 € pour conserver la franchise l'année suivante. Les pages impots.gouv.fr et F21746 présentent ces tests autrement : signaler la divergence
 - Source : https://entreprendre.service-public.gouv.fr/vosdroits/F21746 (vérifié le 01/01/2026)
 
 ### 2. Régime Réel Simplifié
+
+> **Supprimé à compter du 1er janvier 2027** (loi de finances pour 2025, art. 38), pour la TVA. Remplacé par le réel normal (CA3) : trimestrielle si le CA majoré des acquisitions taxables n'excède pas 1 M€ l'année précédente et 1,1 M€ l'année en cours, mensuelle au-delà (option mensuelle possible). Exercice civil : dernière CA12 au titre de 2026, au plus tard le 4 mai 2027, aucun acompte en 2027. Exercice décalé : dernière CA12E dans les 3 mois de la clôture 2026/2027, première CA3 au titre du mois ou trimestre suivant ; acompte de juillet 2027 dû pour les clôtures de juillet à novembre 2027 si la TVA exigible de l'exercice précédent excède 1 000 € ; aucun acompte en décembre 2027. Source : https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027
 
 **Seuils (2026):**
 - Services (dont location meublée): 37 500 € à 286 000 € (seuil majoré en cours d'année : 323 000 €)

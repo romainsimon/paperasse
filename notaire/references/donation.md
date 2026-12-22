@@ -54,7 +54,7 @@ Donation de la nue-propriété avec conservation de l'usufruit par le donateur.
 | Point | Détail |
 |-------|--------|
 | Définition | Remise matérielle d'un bien meuble (argent, titres, objets) sans acte notarié |
-| Déclaration | Obligatoire auprès de l'administration fiscale (formulaire 2735) |
+| Déclaration | Obligatoire, en ligne sur impots.gouv.fr depuis le 1er janvier 2026 (formulaire papier 2735 par exception) |
 | Délai | 1 mois après la révélation du don |
 | Droits | Mêmes barèmes et abattements que les donations classiques |
 
@@ -69,6 +69,7 @@ Donation de la nue-propriété avec conservation de l'usufruit par le donateur.
 | Renouvellement | Tous les 15 ans |
 | Cumulable | Avec les abattements classiques (100 000 EUR parent/enfant, etc.) |
 | Bénéficiaires | Enfants, petits-enfants, arrière-petits-enfants, neveux/nièces (si pas de descendants) |
+| Déclaration | Dans le mois qui suit la date du don (et non sa révélation) ; au-delà, exonération perdue |
 
 ## Abattements
 
@@ -91,6 +92,8 @@ Donation de la nue-propriété avec conservation de l'usufruit par le donateur.
 **Base légale** : art. 784 CGI
 
 Toute donation consentie depuis moins de 15 ans est **rapportée** fiscalement : l'abattement déjà utilisé vient en déduction de l'abattement disponible pour la nouvelle donation (ou pour la succession).
+
+**Exception** : les dons de sommes d'argent exonérés au titre de l'art. 790 G et régulièrement déclarés ne sont pas rappelés (BOI-ENR-DMTG-20-20-20 § 230). Le plafond de 31 865 EUR lui-même ne se reconstitue que tous les 15 ans.
 
 **Calcul :**
 ```
@@ -225,6 +228,6 @@ En plus des droits de donation classiques, les donations d'immeubles sont soumis
 
 | Formulaire | Usage |
 |-----------|-------|
-| 2735 | Déclaration de don manuel ou don familial |
+| 2735 | Déclaration de don manuel ou don familial (en ligne depuis 2026 ; papier par exception) |
 | 2734 | Révélation de don manuel |
 | 2725 | Déclaration IFI (si le patrimoine du donataire dépasse le seuil après donation) |

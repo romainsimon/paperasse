@@ -2,7 +2,7 @@
 
 ## Numérotation
 
-Base légale : article 242 nonies A, I-5° du CGI.
+Base légale : article 242 nonies A, I-7° de l'annexe II au CGI.
 
 ### Règles
 
@@ -39,7 +39,7 @@ Dans les deux cas, la séquence doit être chronologique et continue.
 
 ### Erreurs de numérotation
 
-- **Ne jamais supprimer** une facture émise. En cas d'erreur, émettre un avoir.
+- **Ne jamais supprimer** une facture émise. En cas d'erreur, émettre soit une facture rectificative qui annule et remplace l'originale (référence exacte à la facture initiale, mention expresse de l'annulation, mentions obligatoires), soit un avoir qui y fait référence (BOI-TVA-DECLA-30-20-20-20, § 180 à 260).
 - **Ne jamais réutiliser** un numéro annulé.
 - Si un trou est constaté, le documenter (lettre interne, note dans le journal).
 

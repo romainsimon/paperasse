@@ -31,12 +31,12 @@ L'URSSAF cite nommément parmi les activités éligibles : **écrivain** (romans
 
 Journalistes professionnels, chroniqueurs/éditorialistes réguliers, conseillers éditoriaux, correcteurs, traducteurs techniques, interprètes, **formateurs**, animateurs socioculturels, **consultants**, rédacteurs publicitaires ; toute activité « assimilable à du salariat » ou de **prestation de service**.
 
-→ La **formation**, le **coaching**, le **conseil**, les **stages** ne sont jamais des revenus d'artiste-auteur, même quand l'auteur les donne : ils relèvent d'une autre structure (micro-entreprise, société). D'où, pour un auteur-formateur, **deux casquettes et deux comptabilités**.
+→ La **formation**, le **coaching**, le **conseil**, les **stages** ne sont pas des revenus d'artiste-auteur, même quand l'auteur les donne : ils relèvent d'une autre structure (micro-entreprise, société). Seule exception : les cours, ateliers et la transmission à ses pairs listés au §5 (revenus accessoires). D'où, pour un auteur-formateur, **deux casquettes et deux comptabilités**.
 
 ## 5. Revenus accessoires (R. 382-1-2, version 27/09/2026)
 
 Admis dans le régime, à titre accessoire, **quatre catégories seulement** :
-1. cours donnés dans l'atelier ou le studio de l'auteur, ateliers artistiques ou **ateliers d'écriture** ;
+1. cours donnés dans l'atelier ou le studio de l'auteur, ateliers artistiques ou **ateliers d'écriture**, **transmission du savoir de l'auteur à ses pairs**, hors salariat (L. 311-2) ;
 2. rencontres publiques et débats **hors** présentation de l'œuvre (la présentation de l'œuvre est un revenu principal) ;
 3. participation à l'œuvre d'un autre artiste-auteur sans création originale ;
 4. représentation dans les instances de gouvernance (non plafonnée).

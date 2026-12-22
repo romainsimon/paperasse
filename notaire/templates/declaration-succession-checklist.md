@@ -3,7 +3,7 @@
 Aide à la préparation de la déclaration de succession (formulaires 2705, 2705-S, 2706).
 
 **Délai** : 6 mois à compter du décès (12 mois si décès hors métropole).
-**Pénalité** : intérêts de retard 0,2%/mois + majoration 10% si dépôt tardif > 6 mois.
+**Pénalité** : intérêts de retard 0,2%/mois ; majoration 10% à compter du 1er jour du 13e mois suivant le décès (délai de 6 mois).
 
 ---
 
@@ -108,7 +108,7 @@ Aide à la préparation de la déclaration de succession (formulaires 2705, 2705
 ### Mobilier
 
 - [ ] Inventaire réalisé : ☐ Oui (montant : {{mobilier.inventaire}} EUR) ☐ Non (forfait 5%)
-- [ ] Forfait 5% de l'actif brut : {{mobilier.forfait}} EUR
+- [ ] Forfait 5% des autres biens, avant passif : {{mobilier.forfait}} EUR
 - [ ] **Valeur retenue** : {{mobilier.valeur}} EUR
 
 ### Véhicules
@@ -134,7 +134,7 @@ Aide à la préparation de la déclaration de succession (formulaires 2705, 2705
 
 | # | Nature | Montant | Justificatif |
 |---|--------|:-------:|-------------|
-| 1 | Frais funéraires | EUR | Factures (ou forfait 1 500 EUR) |
+| 1 | Frais funéraires | EUR | 1 500 EUR maximum, sans justificatif (art. 775 CGI) |
 | 2 | Emprunt immobilier | EUR | Attestation banque |
 | 3 | Impôts dus (IR, TF) | EUR | Avis d'imposition |
 | 4 | Factures impayées | EUR | Factures |

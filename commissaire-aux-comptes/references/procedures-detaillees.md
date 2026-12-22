@@ -100,7 +100,7 @@ Pour chaque source de revenus :
    ```
 
 4. **PCA** : pour les abonnements annuels chevauchant la clôture
-   - Calculer la part exercice suivant au prorata du nombre de jours
+   - Calculer la part exercice suivant au prorata de la prestation restant à réaliser (PCG art. 323-9), en jours ou en mois, avec une méthode constante
    - Passer en 487 (Produits constatés d'avance)
 
 ### Cessions d'actifs

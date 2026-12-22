@@ -22,7 +22,7 @@ Ce skill reproduit le travail d'un commissaire aux comptes (CAC) pour la validat
 
 - **Normes applicables** : NEP (Normes d'Exercice Professionnel) de la CNCC
 - **Référentiel comptable** : Plan Comptable Général (PCG, ANC 2014-03)
-- **Seuils d'obligation CAC** : bilan 4M, CA 8M, effectif 50 (2 des 3 seuils)
+- **Seuils d'obligation CAC (SAS)** : total bilan 5M, CA HT 10M, effectif 50 (2 des 3 seuils), exercices ouverts à compter du 1er janvier 2024 (art. L. 227-9-1, D. 227-1 et D. 221-5 C. com., décret n° 2024-152). Seuils plus bas pour certaines sociétés contrôlées au sein d'un groupe (2,5M / 5M / 25). Des associés représentant au moins le tiers du capital peuvent aussi demander la nomination sous les seuils
 
 Même sans obligation légale, cet audit apporte une assurance raisonnable sur la fiabilité des comptes.
 
@@ -67,7 +67,7 @@ L'audit suit 7 phases séquentielles. Chaque phase produit un livrable et une co
 Lire le fichier FEC et vérifier :
 
 1. **Format** : 18 colonnes obligatoires séparées par `|`
-2. **Colonnes requises** : JournalCode, JournalLib, EcritureNum, EcritureDate, CompteNum, CompteLib, CompteAuxNum, CompteAuxLib, PieceRef, PieceDate, EcritureLib, Debit, Credit, EcritureLet, DateLet, ValidDate, Montantdevise, Idevise
+2. **Colonnes requises** : JournalCode, JournalLib, EcritureNum, EcritureDate, CompteNum, CompteLib, CompAuxNum, CompAuxLib, PieceRef, PieceDate, EcritureLib, Debit, Credit, EcritureLet, DateLet, ValidDate, Montantdevise, Idevise
 3. **Équilibre** : Total Débit = Total Crédit (à 0,01 près)
 4. **Numérotation** : séquence continue des EcritureNum
 5. **Dates** : cohérence EcritureDate dans la période de l'exercice
@@ -180,7 +180,7 @@ Lire la balance et le grand livre.
 - [ ] Charges payées d'avance : néant ou justifiées
 
 **Conventions réglementées (L. 227-10 C. com.)** :
-- [ ] Compte courant 455 : convention approuvée par l'associé unique / l'AG
+- [ ] Compte courant 455 : hors convention courante conclue à des conditions normales (L. 227-11), en SASU simple mention au registre des décisions pour les conventions avec le dirigeant ou l'associé unique, sans approbation sur rapport (L. 227-10, dernier alinéa) ; à plusieurs associés, rapport puis approbation des associés
 - [ ] Taux d'intérêt du compte courant conforme
 
 **Événements postérieurs** :
@@ -253,7 +253,7 @@ Le repo inclut des données open source dans `data/` :
 Pour vérifier la conformité PCG d'un compte (Phase 2) :
 ```
 Lire data/pcg_YYYY.json → chercher dans le tableau "flat" par "number"
-Vérifier que le CompteNum existe et que le libellé correspond à l'usage
+Vérifier que le CompteNum, ou le compte qu'il subdivise (PCG art. 1131-1, ex. 28183 sous 2818), existe et que le libellé correspond à l'usage
 ```
 
 Pour contrôler la liasse fiscale (Phase 6) :

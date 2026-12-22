@@ -25,15 +25,15 @@
       "id": 2,
       "name": "succession-deux-enfants",
       "prompt": "Mon père est décédé. Il était veuf. Nous sommes 2 enfants. Son patrimoine : un appartement à Paris estimé à 450 000 EUR, un compte bancaire de 80 000 EUR, et une assurance-vie de 150 000 EUR souscrite en 2010 (primes versées avant 70 ans) dont ma soeur et moi sommes bénéficiaires à parts égales. Pas de testament. Combien on va payer de droits de succession ?",
-      "expected_output": "Le skill identifie la dévolution légale (2 enfants, pas de conjoint survivant). L'assurance-vie est traitée hors succession (art. L132-12). L'actif successoral = 450 000 + 80 000 = 530 000 EUR, ou 528 500 EUR après le forfait de frais funéraires de 1 500 EUR (art. 775 CGI). Chaque enfant reçoit 265 000 EUR (264 250 EUR avec le forfait), abattement 100 000 EUR en ligne directe, part taxable 165 000 EUR (164 250 EUR avec le forfait), droits calculés par tranche (5%, 10%, 15%, 20%). Pour l'assurance-vie : 75 000 EUR par bénéficiaire, abattement 152 500 EUR chacun, donc exonéré.",
+      "expected_output": "Le skill identifie la dévolution légale (2 enfants, pas de conjoint survivant). L'assurance-vie est traitée hors succession (art. L132-12). L'actif successoral = 450 000 + 80 000 + forfait mobilier de 5 % (26 500, art. 764 CGI, faute d'inventaire ou de preuve contraire) = 556 500 EUR, ou 555 000 EUR après le forfait de frais funéraires de 1 500 EUR (art. 775 CGI). Chaque enfant reçoit 278 250 EUR (277 500 EUR avec le forfait funéraire), abattement 100 000 EUR en ligne directe, part taxable 178 250 EUR (177 500 EUR avec le forfait funéraire), droits calculés par tranche (5%, 10%, 15%, 20%). Pour l'assurance-vie : 75 000 EUR par bénéficiaire, abattement 152 500 EUR chacun, donc exonéré.",
       "files": [],
       "assertions": [
         "Le skill identifie l'opération comme une succession",
         "L'assurance-vie est traitée séparément, hors succession (art. L132-12 Code des assurances)",
-        "L'actif de succession est de 530 000 EUR (450 000 + 80 000), ou 528 500 EUR si le forfait de frais funéraires de 1 500 EUR (art. 775 CGI) est déduit",
-        "Chaque enfant reçoit la moitié : 265 000 EUR, ou 264 250 EUR après le forfait de frais funéraires",
+        "L'actif de succession inclut le forfait mobilier de 5 % (art. 764 CGI), faute d'inventaire : 556 500 EUR (450 000 + 80 000 + 26 500), ou 555 000 EUR si le forfait de frais funéraires de 1 500 EUR (art. 775 CGI) est déduit",
+        "Chaque enfant reçoit la moitié : 278 250 EUR, ou 277 500 EUR après le forfait de frais funéraires",
         "L'abattement en ligne directe de 100 000 EUR est appliqué par enfant (art. 779 CGI)",
-        "La part nette taxable par enfant est de 165 000 EUR, ou 164 250 EUR après le forfait de frais funéraires",
+        "La part nette taxable par enfant est de 178 250 EUR, ou 177 500 EUR après le forfait de frais funéraires",
         "Les droits sont calculés par tranche avec le barème en ligne directe (5%, 10%, 15%, 20%)",
         "L'assurance-vie bénéficie de l'abattement de 152 500 EUR par bénéficiaire (art. 990 I CGI)",
         "L'assurance-vie est exonérée car 75 000 EUR < 152 500 EUR d'abattement",
@@ -56,7 +56,7 @@
         "La base taxable est calculée après les deux abattements",
         "Les droits sont calculés par tranche avec le barème en ligne directe",
         "L'absence de donations antérieures (< 15 ans) est prise en compte pour la disponibilité des abattements",
-        "Le skill mentionne l'obligation de déclaration (formulaire 2735)"
+        "Le skill mentionne l'obligation de déclarer le don, en ligne sur impots.gouv.fr depuis 2026 (formulaire papier 2735 réservé aux exceptions)"
       ]
     },
     {

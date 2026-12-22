@@ -51,6 +51,8 @@ La confusion la plus fréquente concerne le "salaire net imposable".
 
 ## Abattements par catégorie de revenu
 
+Après le revenu net global, abattement de l'art. 157 bis CGI (plus de 65 ans au 31/12/2025 ou invalide) : 2 822 € par personne si ce revenu est ≤ 17 670 €, 1 411 € jusqu'à 28 430 € ; doublé si les deux époux ou partenaires remplissent la condition (brochure IR 2026).
+
 | Revenu | Case 2042 | Abattement | Source |
 |--------|-----------|-----------|--------|
 | Salaires | 1AJ/1BJ | 10% (min 509 €, max 14 555 €) ou frais réels | data/bareme-ir-2025.json |

@@ -14,7 +14,7 @@ RNI avant PER
 = Quotient → barème → impôt brut réduit
 ```
 
-**Économie d'impôt immédiate** = versement × TMI.
+**Économie d'impôt immédiate** = impôt avant déduction − impôt après déduction (barème, quotient familial et son plafond, décote). Le raccourci versement × TMI n'est exact que si le versement reste dans la même tranche et ne modifie ni la décote ni le plafonnement.
 
 Exemple : versement 5 000 €, TMI 30% → économie IR = 1 500 €.
 

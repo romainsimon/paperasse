@@ -21,7 +21,7 @@ Les plafonds concernent les **versements**, pas la valeur du plan. Un plan peut 
 #### Avant 5 ans
 
 - **Tout retrait entraîne la clôture** du plan
-- Imposition des gains : 12,8 % IR (ou barème sur option globale) + PS produits de placement, 17,2 % pour un retrait en 2025 puis **18,6 % à compter du 01/01/2026** (LFSS 2026), soit PFU 31,4 %
+- Imposition des gains : 12,8 % IR (ou barème sur option globale) + PS, 17,2 % pour un retrait en 2025 puis **18,6 % à compter du 01/01/2026** (LFSS 2026), soit 31,4 % ; à la clôture, IR et PS sont établis par voie de rôle après déclaration en 3VT, sans retenue par l'établissement (BOI-RPPM-RCM-40-50-40 § 250 et 290)
 
 **Exceptions** (BOI-ANNX-000072, version du 30/07/2024 ; BOI-RPPM-RCM-40-50-40) : deux cas évitent la clôture, avec des effets différents.
 - **Création ou reprise d'entreprise** (par le titulaire, son conjoint ou partenaire, un ascendant ou un descendant), sommes affectées dans les 3 mois : pas de clôture, gain **exonéré d'IR**, prélèvements sociaux dus, mais **plus aucun versement possible** ensuite.
@@ -34,7 +34,7 @@ Les plafonds concernent les **versements**, pas la valeur du plan. Un plan peut 
 - **Prélèvements sociaux** dus sur les gains à chaque retrait, au taux applicable à la date du retrait :
   - **Retraits avant le 01/01/2026** : 17,2 %
   - **Retraits à partir du 01/01/2026** : **18,6 %** (LFSS 2026, art. 12, modifiant L. 136-7 CSS) sur le gain constaté au retrait, sous réserve des « taux historiques » ci-dessous
-- Référence : les gains PEA sont qualifiés de "produits de placement" (PS prélevés à la source au moment du retrait), pas de "revenus du patrimoine"
+- Référence : après 5 ans, les gains PEA sont des "produits de placement" (PS prélevés par l'établissement au moment du retrait) ; à la clôture avant 5 ans, les PS sont recouvrés par voie de rôle
 
 ### Taux historiques PS
 
@@ -130,7 +130,7 @@ Taux dégressif selon ancienneté du contrat. Prélèvement libératoire (PFL) o
 
 **Avantageuse surtout pour un foyer non imposable (TMI 0 %)**. Sur un contrat de moins de 8 ans (12,8 %), elle l'est aussi à TMI 11 %, hors zone de décote : dans cette zone, chaque euro imposé coûte 11 % × 1,4525 ≈ 16 %, ce qui est toujours le cas d'une personne seule avec une part à TMI 11 %. Après 8 ans, à TMI 11 %, le barème (11 % moins l'économie de CSG déductible, soit environ 10,25 %) reste plus cher que le PFU à 7,5 % ; il ne devient intéressant que sur la fraction des produits taxée à 12,8 % (primes au-delà de 150 000 €). L'option étant globale, chiffrer sur l'ensemble des revenus du capital de l'année.
 
-Option **globale** pour l'année (tous les revenus de capitaux mobiliers et plus-values). Irrévocable jusqu'aux revenus 2025 ; la LFI 2026 (loi n° 2026-103, art. 126 ; art. 200 A CGI) a supprimé ce caractère irrévocable (brochure IR 2026, nouveautés).
+Option **globale** pour l'année (tous les revenus de capitaux mobiliers et plus-values). Irrévocable pour les revenus 2025 et antérieurs après la date limite de déclaration ; la LFI 2026 (loi n° 2026-103, art. 126 ; art. 200 A CGI) permet d'y renoncer à partir des revenus 2026 (service-public.gouv.fr F34913).
 
 **Important** : l'abattement annuel (4 600 EUR / 9 200 EUR après 8 ans) s'applique **aussi bien au PFU qu'au barème** — ce n'est pas un avantage propre à l'option barème. La comparaison PFU vs barème se fait donc à abattement égal : seul le taux d'IR diffère : 7,5 % sous PFU sur les produits liés aux primes jusqu'à 150 000 € et 12,8 % au-delà, contre la TMI sous barème, avec en plus la CSG déductible de 6,8 points sous barème.
 
@@ -198,9 +198,9 @@ L'ancienneté compte. Un contrat ouvert avec 100 € prend date → 8 ans plus t
 1. **Oublier la proportionnalité** → surévaluer ce qu'on peut retirer "sans impôt"
 2. **8 ans du versement** au lieu du contrat → mauvais calcul
 3. **Seuil 150 000 €** : personnel (par bénéficiaire, pas par foyer ni par contrat), apprécié sur les primes non remboursées au 31/12 N-1, tous contrats du bénéficiaire confondus
-4. **Option barème globale** : elle engage tous les revenus du capital de l'année (plus irrévocable depuis la LFI 2026)
+4. **Option barème globale** : elle engage tous les revenus du capital de l'année (irrévocable pour les revenus 2025 ; renonciation possible à partir des revenus 2026, LFI 2026)
 5. **Retrait PEA avant 5 ans** pour un petit besoin → clôture automatique (sauf les deux cas d'exception, aux effets différents)
-6. **PEA composé d'actions non éligibles** → régularisation DGFIP possible
+6. **Titres non éligibles inscrits au PEA** → clôture du plan à la date du manquement (art. 1765 CGI) : gain imposé (IR et PS avant 5 ans, PS seuls après), intérêt de retard, majoration de 40 % si manquement délibéré (80 % si manœuvres frauduleuses). Pas de clôture pour des titres régulièrement acquis devenus inéligibles par un événement indépendant du titulaire, s'ils sont cédés ou compensés sous 2 mois (BOI-RPPM-RCM-40-50-50 § 10, 40, 45, 80, 90, 130, 140)
 
 ## Références CGI / BOFiP
 

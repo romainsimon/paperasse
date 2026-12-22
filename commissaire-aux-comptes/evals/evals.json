@@ -15,7 +15,7 @@
         "Le FEC est contrôlé : format 18 colonnes, équilibre global, numérotation séquentielle",
         "Chaque écriture est vérifiée équilibrée (débit = crédit par EcritureNum)",
         "L'amortissement du MacBook Pro est vérifié (1800 EUR, 3 ans, prorata depuis juin = ~350 EUR)",
-        "Le PCA est identifié pour l'abonnement annuel Client Alpha (12 000 EUR en décembre, 11/12 mois sur N+1)",
+        "Le PCA est identifié pour l'abonnement annuel Client Alpha (12 000 EUR en décembre, part N+1 au prorata : 11/12 mois soit 11 000 EUR, ou 334/365 jours soit 10 980,82 EUR)",
         "L'abonnement Netflix (15,99 EUR en 6181) est questionné comme charge potentiellement personnelle",
         "Le bureau domicile (250 EUR en mai seulement) est signalé comme incomplet ou à justifier",
         "Les frais Stripe ne sont enregistrés que pour T2 (127,50 EUR), les autres trimestres manquent",

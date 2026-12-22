@@ -49,13 +49,14 @@
 
 ### Classe 5 — Financiers
 - **512** Banques (5121 euros, 5124 devises)
+- **517** Autres organismes financiers (solde chez un prestataire de paiement, non encore viré)
 - **580** Virements internes
 
 ### Classe 6 — Charges
 - **604** Achats d'études et prestations de services
 - **606** Achats non stockés (6061 énergie, 6063 petit équipement, 6064 fournitures admin)
 - **6132** Locations immobilières (bureau)
-- **6135** Locations mobilières (SaaS, hosting)
+- **6135** Locations mobilières (hébergement de serveurs)
 - **614** Charges locatives et de copropriété
 - **6161** Assurance multirisques
 - **6181** Documentation générale
@@ -67,7 +68,7 @@
 - **635** Autres impôts (6351 CFE)
 - **641** Rémunérations du personnel
 - **645** Charges sociales (6451 URSSAF)
-- **651** Redevances, licences, noms de domaine
+- **651** Redevances (licences, solutions informatiques dont abonnements SaaS, 6511), noms de domaine
 - **654** Pertes sur créances irrécouvrables
 - **661** Charges d'intérêts
 - **666** Pertes de change

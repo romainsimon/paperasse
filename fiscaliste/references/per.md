@@ -248,14 +248,14 @@ Plafond = **10% du bénéfice imposable** (dans la limite de 8 PASS) **+ 15% de 
 | Composante | Calcul | Plafond 2025 |
 |------------|--------|--------------|
 | Fraction 10% | 10% × bénéfice (max 8 PASS) | Max 37 680 € |
-| Fraction 15% | 15% × (bénéfice − 47 100 €) si bénéfice > PASS | Variable |
+| Fraction 15% | 15% × (bénéfice − 47 100 €) si bénéfice > PASS, bénéfice retenu dans la limite de 8 PASS | Max 49 455 € (50 463 € en 2026) |
 | Plancher | 10% × PASS de l'année | 4 710 € |
 
-Contrairement au plafond 163 quatervicies (PASS N-1, revenus N-1), le plafond 154 bis se calcule sur le **bénéfice et le PASS de l'année de versement**. Il est donc potentiellement **supérieur** pour les bénéfices élevés. Le plafond 154 bis ne figure pas sur l'avis d'imposition : il se calcule à partir du bénéfice de l'année.
+Contrairement au plafond 163 quatervicies (PASS N-1, revenus N-1), le plafond 154 bis se calcule sur le **bénéfice et le PASS de l'année de versement**. Il est donc potentiellement **supérieur** pour les bénéfices élevés. Le plafond 154 bis ne figure pas sur l'avis d'imposition : il se calcule à partir du bénéfice de l'année. L'abondement PERECO exonéré vient en diminution de cette limite (BOI-BIC-CHG-40-50-40-20).
 
 ### Effet sur l'IR seulement
 
-Les cotisations versées au titre de l'art. 154 bis sont déductibles du revenu professionnel **pour l'IR**. Elles sont en revanche **réintégrées dans l'assiette des cotisations sociales TNS** (assiette de l'art. L. 136-3 CSS, à laquelle renvoie l'art. L. 131-6 depuis la réforme de l'assiette des indépendants, LFSS 2024, art. 18 ; rédaction consolidée à vérifier sur Légifrance) : elles ne réduisent pas les cotisations URSSAF. L'économie se limite donc à la TMI, comme pour le PER individuel ; l'intérêt du 154 bis tient à son plafond plus élevé.
+Les cotisations versées au titre de l'art. 154 bis sont déductibles du revenu professionnel **pour l'IR**. Elles sont en revanche **non déductibles de l'assiette des cotisations sociales TNS** (assiette de l'art. L. 136-3 CSS, à laquelle renvoie l'art. L. 131-6 depuis la réforme de l'assiette des indépendants, LFSS 2024, art. 18) : elles ne réduisent pas les cotisations URSSAF. L'économie se limite donc à la TMI, comme pour le PER individuel ; l'intérêt du 154 bis tient à son plafond plus élevé.
 
 ### Arbitrage PER TNS vs PEE/PERECO pour le dirigeant TNS
 

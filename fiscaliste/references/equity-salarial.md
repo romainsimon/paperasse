@@ -154,15 +154,15 @@ Cas limitativement énumérés à l'art. R. 3324-22 C. trav. La demande doit êt
 | Naissance ou arrivée d'un enfant adopté | Le foyer compte déjà au moins 2 enfants à charge |
 | Divorce, séparation, dissolution du PACS | Résidence habituelle d'au moins un enfant au domicile du bénéficiaire |
 | Violences conjugales | Ordonnance de protection, ou faits ayant donné lieu à une poursuite pénale ou à une condamnation |
-| Invalidité | Bénéficiaire, enfant, conjoint ou partenaire de PACS ; taux d'incapacité d'au moins 80 % et absence d'activité professionnelle |
+| Invalidité | Bénéficiaire, enfant, conjoint ou partenaire de PACS ; invalidité de 2e ou 3e catégorie (art. L. 341-4, 2° et 3° CSS), ou reconnue par la CDAPH ou le président du conseil départemental, « à condition que le taux d'incapacité atteigne au moins 80 % et que l'intéressé n'exerce aucune activité professionnelle » (art. R. 3324-22, 4°) |
 | Décès | Bénéficiaire, conjoint ou partenaire de PACS |
 | Fin du contrat de travail ou de l'activité | Rupture du contrat de travail, cessation d'activité de l'entrepreneur individuel, fin du mandat social, perte du statut de conjoint collaborateur ou associé |
 | Création ou reprise d'entreprise | Bénéficiaire, enfant, conjoint ou partenaire de PACS |
 | Résidence principale | Acquisition, agrandissement créant de la surface habitable nouvelle, remise en état après catastrophe naturelle |
 | Rénovation énergétique de la résidence principale | Au sens du code de la construction |
 | Surendettement | Sur demande de la commission de surendettement ou du juge |
-| Activité de proche aidant | Pour un proche au sens du code du travail |
-| Achat d'un véhicule propre | Voiture ou camionnette utilisant l'électricité ou l'hydrogène **comme source exclusive d'énergie** (art. R. 3324-22, 11° C. trav. ; les hybrides, rechargeables compris, sont exclus — service-public F2142), deux-roues ou trois-roues électrique, vélo à assistance électrique neuf |
+| Activité de proche aidant | Exercée par le bénéficiaire, son conjoint ou partenaire de PACS, auprès d'un proche au sens des art. L. 3142-16 et L. 3142-17 C. trav. |
+| Achat d'un véhicule propre | Voiture ou camionnette utilisant l'électricité, l'hydrogène ou une combinaison des deux **comme source exclusive d'énergie** (art. R. 3324-22, 11° C. trav. ; les hybrides thermiques, rechargeables compris, sont exclus : service-public F2142), deux-roues ou trois-roues électrique, vélo à assistance électrique neuf |
 
 La rénovation énergétique, l'activité de proche aidant et l'achat d'un véhicule propre ont été ajoutés par le décret du 5 juillet 2024 (applicables aux faits générateurs, ou aux demandes pour le proche aidant, postérieurs à son entrée en vigueur).
 
@@ -282,7 +282,7 @@ Voir `data/equity-salarial.json` → `pee_perco_tns` pour les paramètres chiffr
 
 **Un dirigeant seul, sans aucun salarié, ne peut pas bénéficier d'un PEE ni d'un PERECO.**
 
-L'art. L. 3332-2 du Code du travail ouvre le plan au chef d'entreprise (et, pour une personne morale, au président, directeur général, gérant ou membre du directoire) **uniquement dans les entreprises employant habituellement au moins un salarié et moins de 250 salariés**. La fiche officielle le formule ainsi : au moins un salarié **en plus du dirigeant lui-même** (service-public F2142). Les mêmes bénéficiaires sont visés pour le PERECO.
+L'art. L. 3332-2 du Code du travail ouvre le plan au chef d'entreprise (et, pour une personne morale, au président, directeur général, gérant ou membre du directoire) **uniquement dans les entreprises employant au moins un salarié et moins de 250 salariés**. La fiche officielle le formule ainsi : au moins un salarié **en plus du dirigeant lui-même** (service-public F2142). Les mêmes bénéficiaires sont visés pour le PERECO.
 
 Pour l'intéressement, l'art. L. 3312-3 est encore plus explicite : aucun accord ne peut être conclu si le seul salarié de l'entreprise est aussi son président, directeur général, gérant ou membre du directoire.
 
@@ -329,11 +329,11 @@ L'abondement de la société ne peut dépasser 3× le versement du dirigeant (r�
 **Versements volontaires PERECO (compartiment 1) :** le dirigeant peut aussi alimenter volontairement le PERECO. Le déblocage anticipé pour **achat de la résidence principale** porte sur ces versements comme sur l'abondement (compartiment 2).
 
 **Déductibilité IS :**
-L'abondement est une charge déductible du résultat (compte 6474 — charges de personnel liées à la participation et à l'intéressement, ou assimilé). Économie IS = abondement × taux IS (25%, ou 15% sur les 42 500 premiers € pour les PME éligibles).
+L'abondement est une charge déductible du résultat. Économie IS = abondement × taux IS (25%, ou 15% sur les 42 500 premiers € pour les PME éligibles).
 
 **Exonération cotisations sociales dans les plafonds :**
 - Côté société : pas de cotisations patronales sur l'abondement ; forfait social 0 % sous 50 salariés
-- Côté dirigeant TNS : l'abondement est exonéré d'IR et donc absent du revenu professionnel qui sert d'assiette aux cotisations TNS ; la CSG/CRDS (9,7 %) est prélevée. L'art. L. 3332-27 C. trav. ne vise expressément que l'assiette des salariés (L. 242-1 CSS) : faire confirmer le traitement par l'URSSAF ou l'expert-comptable, notamment depuis la réforme de l'assiette sociale des indépendants (LFSS 2024, art. 18, appliquée aux revenus 2025)
+- Côté dirigeant TNS : l'abondement est exonéré d'IR et donc absent du revenu professionnel qui sert d'assiette aux cotisations TNS ; la CSG/CRDS (9,7 %) est prélevée. PEE : les sommes de l'art. L. 3332-27 C. trav. viennent en diminution de l'assiette des cotisations des indépendants (art. L. 131-6, I CSS, périodes courant à compter du 01/01/2025). PERECO : son abondement n'est pas cité par l'art. L. 131-6 ; faire confirmer le traitement par l'URSSAF
 - Côté IR : abondement exclu du revenu imposable (art. 81-18° CGI)
 
 **Exemple chiffré — gérant SARL IS avec un salarié, IS 25 %, cotisations TNS ≈ 42 % (hypothèses à adapter) :**
@@ -352,7 +352,7 @@ Deux enveloppes concurrentes pour l'optimisation fiscale du dirigeant TNS :
 | Critère | PEE / PERECO (abondement) | PER TNS (ex-Madelin, art. 154 bis CGI) |
 |---------|--------------------------|----------------------------------------|
 | Déduction du résultat société | Oui (charge IS) | Indirecte : déduites du revenu imposable du gérant (art. 62 CGI pour une SARL à l'IS) |
-| Économie cotisations TNS | Oui, dans plafonds | Non : les cotisations PER 154 bis sont réintégrées dans l'assiette des cotisations sociales (assiette de l'art. L. 136-3 CSS, à laquelle renvoie l'art. L. 131-6 depuis la réforme de l'assiette des indépendants) |
+| Économie cotisations TNS | Oui, dans plafonds | Non : les cotisations PER 154 bis ne sont pas déductibles de l'assiette des cotisations sociales (assiette de l'art. L. 136-3 CSS, à laquelle renvoie l'art. L. 131-6 depuis la réforme de l'assiette des indépendants) |
 | Exonération IR entrée | Oui (abondement exclu du revenu) | Oui (déduction revenu professionnel) |
 | Plafond annuel | 24% × PASS (PEE + PERECO — voir equity-salarial.json) | 10% bénéfice + 15% fraction > PASS (plafond souvent plus élevé pour fort bénéfice) |
 | Liquidité | PEE : déblocage après 5 ans (cas anticipés nombreux) | Bloqué jusqu'à la retraite |
@@ -381,6 +381,8 @@ L'abondement PERECO versé par la société est déclaré en **case 6QS** et dim
 | Abondement employeur PERECO (6QS) | **Oui** — réduit le plafond de l'année suivante |
 | Intéressement / participation placés en PERECO | **Non** — exonération séparée |
 
+Pour un TNS, l'abondement PERECO exonéré réduit aussi le plafond de l'art. 154 bis (BOI-BIC-CHG-40-50-40-20).
+
 Un abondement PERECO au plafond (16% × PASS) peut donc épuiser une grande partie du plafond annuel, laissant peu de marge pour un PER individuel complémentaire. À simuler avant de souscrire un PER individuel en parallèle.
 
 ### Conjoint salarié : leviers additionnels
@@ -395,7 +397,7 @@ Dispositif issu de la loi n° 2022-1158 du 16 août 2022, pérennisé par la loi
 - **Plafond d'exonération** : 3 000 € par bénéficiaire et par année civile (6 000 € si un accord d'intéressement ou de participation est en vigueur)
 - **Dans le plafond, quel que soit le salaire et l'effectif** : exonérée de cotisations sociales patronales et salariales
 - **Salarié rémunéré moins de 3 SMIC dans une entreprise de moins de 50 salariés** (régime temporaire, versements jusqu'au 31/12/2026) : exonérée en outre d'IR et de CSG/CRDS
-- **Salarié rémunéré au moins 3 SMIC, ou entreprise de 50 salariés et plus** : seuls l'IR et la CSG/CRDS sont dus, les cotisations restant exonérées dans le plafond
+- **Salarié rémunéré au moins 3 SMIC, ou entreprise de 50 salariés et plus** : seuls l'IR et la CSG/CRDS sont dus, les cotisations restant exonérées dans le plafond ; l'IR reste exonéré si la prime est affectée à un plan d'épargne salariale ou retraite (F35235)
 - **Au-delà du plafond** : la fraction excédentaire est traitée comme une prime ordinaire (cotisations, CSG/CRDS et IR) — service-public F35235
 - **Pas de condition d'accord** : versable par décision unilatérale de l'employeur
 
@@ -443,7 +445,7 @@ La fraction d'abondement excédant 8% PASS (PEE) ou 16% PASS (PERECO) est réint
 Le versement volontaire du dirigeant sur le PEE provient de sa rémunération nette déjà taxée — il n'est pas lui-même exonéré. Seul l'abondement versé par la société bénéficie de l'exonération. Ne pas confondre les deux flux.
 
 **3. Dividendes SARL et seuil 10% du capital**
-Pour un gérant majoritaire de SARL, les dividendes excédant 10% du (capital + comptes courants + primes d'émission) sont soumis aux cotisations sociales TNS (art. L. 136-3 CSS, auquel renvoie l'art. L. 131-6 pour l'assiette des cotisations depuis la réforme de la LFSS 2024 ; vérifier la rédaction consolidée sur Légifrance). Mécanisme indépendant du PEE/PERECO, mais à intégrer dans l'optimisation globale — des dividendes élevés déjà soumis aux cotisations réduisent l'intérêt de certaines stratégies.
+Pour un gérant majoritaire de SARL, les dividendes excédant 10% du (capital + comptes courants + primes d'émission) sont soumis aux cotisations sociales TNS (art. L. 136-3 CSS, auquel renvoie l'art. L. 131-6 pour l'assiette des cotisations depuis la réforme de la LFSS 2024). Mécanisme indépendant du PEE/PERECO, mais à intégrer dans l'optimisation globale — des dividendes élevés déjà soumis aux cotisations réduisent l'intérêt de certaines stratégies.
 
 **4. EURL à l'IR : déductibilité indirecte**
 Si l'EURL est soumise à l'IR (transparence fiscale), l'abondement réduit le bénéfice de la société qui remonte directement dans le revenu de l'associé unique. L'effet est réel mais mécanique moins lisible. Vérifier le régime IS/IR de l'EURL avant la mise en place.
@@ -466,8 +468,8 @@ Le président de SAS/SASU est assimilé salarié. Pas de cotisations TNS sur les
 - **Fiches officielles** : service-public F2142 (PEE, condition d'au moins un salarié en plus du dirigeant), F34982 (PER)
 - **PPV** : loi n° 2022-1158 du 16 août 2022 ; loi n° 2023-1107 du 29 novembre 2023 ; service-public F35235
 - **CGI** : art. 81-18° (exonération IR abondement), art. 83-1° quater (prévoyance collective), art. 154 bis (PER TNS / Madelin)
-- **CSS** : art. L. 131-6 (cotisations des indépendants, renvoi à l'assiette de L. 136-3) et L. 136-3 (assiette : réintégration des cotisations facultatives 154 bis, dividendes SARL > 10%), D. 242-1 (limite d'exonération prévoyance et santé), L. 911-7 (mutuelle obligatoire), R. 242-1-6 (dispense d'adhésion)
-- **BOFiP** : BOI-RSA-ES-10-10-20 (épargne salariale, abondement)
+- **CSS** : art. L. 131-6 (cotisations des indépendants, renvoi à l'assiette de L. 136-3) et L. 136-3 (assiette : cotisations facultatives 154 bis non déductibles, dividendes SARL > 10%), D. 242-1 (limite d'exonération prévoyance et santé), L. 911-7 (mutuelle obligatoire), R. 242-1-6 (dispense d'adhésion)
+- **BOFiP** : BOI-RSA-ES-10-30-10 § 40 à 45 (abondement au PEE), BOI-RSA-ES-10-40-10 (PERECO), BOI-BIC-PTP-20-30 (côté entreprise)
 
 ## Quotient pour revenus exceptionnels
 

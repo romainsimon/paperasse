@@ -156,9 +156,9 @@
       "eligibilite_mandataires": "Art. L. 3332-2 Code du travail — chef d'entreprise et mandataires sociaux bénéficiaires si l'entreprise emploie au moins un salarié et moins de 250",
       "plafond_versements": "Art. L. 3332-10 C. trav. — un quart de la rémunération ou du revenu professionnel imposé à l'IR de l'année précédente",
       "exoneration_ir": "Art. 81-18° CGI — exonération IR sur abondement dans les plafonds",
-      "dividendes_tns": "Art. L. 136-3 CSS, auquel renvoie l'art. L. 131-6 pour l'assiette des cotisations des indépendants depuis la réforme de la LFSS 2024 (art. 18) — dividendes SARL > 10% capital+CC soumis aux cotisations TNS ; rédaction consolidée à vérifier sur Légifrance",
+      "dividendes_tns": "Art. L. 136-3 CSS, auquel renvoie l'art. L. 131-6 pour l'assiette des cotisations des indépendants depuis la réforme de la LFSS 2024 (art. 18) — dividendes SARL > 10% capital+CC soumis aux cotisations TNS",
       "per_tns_madelin": "Art. 154 bis CGI — PER TNS (ex-Madelin), déduction cotisations du revenu professionnel",
-      "bofip": "BOI-RSA-ES-10-10-20 — épargne salariale, abondement"
+      "bofip": "BOI-RSA-ES-10-30-10 § 40 à 45 (abondement au PEE), BOI-RSA-ES-10-40-10 (PERECO), BOI-BIC-PTP-20-30 (côté entreprise)"
     },
     "eligibilite_formes_juridiques": {
       "note": "Toutes les formes : éligible seulement avec au moins un salarié en plus du dirigeant",
@@ -205,7 +205,7 @@
     },
     "fiscalite_abondement": {
       "deductibilite_is": "Charge déductible du résultat de la société (IS 25% ou 15% PME sur les 42 500 premiers €)",
-      "exoneration_cotisations_tns": "Abondement exonéré d'IR, donc absent du revenu professionnel servant d'assiette TNS ; L. 3332-27 C. trav. ne vise expressément que l'assiette salariale (L. 242-1 CSS) — à faire confirmer par l'URSSAF, notamment depuis la réforme de l'assiette des indépendants (LFSS 2024, art. 18)",
+      "exoneration_cotisations_tns": "PEE : les sommes de l'art. L. 3332-27 C. trav. viennent en diminution de l'assiette des cotisations des indépendants (art. L. 131-6, I CSS, périodes courant à compter du 01/01/2025). PERECO : son abondement n'est pas cité par l'art. L. 131-6 ; faire confirmer le traitement par l'URSSAF",
       "csg_crds": "9,7 % dues sur l'abondement",
       "forfait_social": "0 % sous 50 salariés",
       "cout_salaries": "Le même abondement est dû à chaque salarié qui effectue le même versement",
@@ -238,7 +238,7 @@
         "plafond_standard": 3000,
         "plafond_avec_accord_interessement_ou_participation": 6000,
         "exoneration_cotisations": "Totale (patronales + salariales) dans le plafond, quels que soient le salaire et l'effectif",
-        "exoneration_ir_csg_crds": "Salarié < 3 SMIC (≈ 5 405 €/mois brut en 2025) dans une entreprise de moins de 50 salariés, versements jusqu'au 31/12/2026 : exonérée aussi d'IR et de CSG/CRDS. Salarié ≥ 3 SMIC ou entreprise de 50 salariés et plus : seuls l'IR et la CSG/CRDS sont dus.",
+        "exoneration_ir_csg_crds": "Salarié < 3 SMIC (≈ 5 405 €/mois brut en 2025) dans une entreprise de moins de 50 salariés, versements jusqu'au 31/12/2026 : exonérée aussi d'IR et de CSG/CRDS. Salarié ≥ 3 SMIC ou entreprise de 50 salariés et plus : seuls l'IR et la CSG/CRDS sont dus ; l'IR reste exonéré si la prime est affectée à un plan d'épargne salariale ou retraite (F35235).",
         "au_dela_plafond": "Fraction excédentaire traitée comme une prime ordinaire (cotisations, CSG/CRDS, IR)",
         "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35235",
         "mise_en_place": "Décision unilatérale de l'employeur (DUE) — pas d'accord requis",

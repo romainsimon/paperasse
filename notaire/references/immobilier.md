@@ -119,6 +119,16 @@ Un DPE de 2019 ou de 2020 a moins de dix ans mais n'est plus valable : il faut l
 
 Outre-mer, vérifier le texte local avant de conclure à la péremption. En Guadeloupe, le DPEG d'un bâtiment existant vaut 10 ans à compter de son émission (3 ans pour le neuf) : délibération du conseil régional du 31 octobre 2019, art. 27.
 
+### Facteur de conversion de l'électricité (DPE et audits)
+
+| DPE ou audit réalisé | Facteur de l'électricité |
+|----------------------|--------------------------|
+| Jusqu'au 31 décembre 2025 | 2,3 |
+| Du 1er janvier au 31 décembre 2026 | 1,9 |
+| À partir du 1er janvier 2027 | 1,7 (arrêté du 19 août 2026) |
+
+La baisse peut améliorer la classe d'un logement qui utilise l'électricité pour le chauffage ou l'eau chaude ; aucune étiquette ne se dégrade. Un DPE ou un audit antérieur reste valable. Si le nouveau calcul améliore la classe, une mise à jour gratuite, sans nouvelle visite, se télécharge sur l'Observatoire DPE-Audit de l'Ademe. À vérifier avant une vente ou une location, surtout près d'un seuil : la classe commande l'audit énergétique et l'interdiction de louer. Ne pas estimer soi-même la nouvelle classe.
+
 **Audit énergétique outre-mer** : le contenu de l'audit n'est défini que pour la France métropolitaine (arrêté du 4 mai 2022, art. 1). Vérifier qu'un arrêté outre-mer est paru avant de présenter l'audit comme exigible ; l'ANIL indique l'obligation reportée dans l'attente de ce texte.
 
 ### Passoires thermiques (interdiction de location)

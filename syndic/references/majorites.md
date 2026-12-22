@@ -25,6 +25,7 @@ Les abstentions ne comptent PAS dans le calcul.
 - Travaux nécessaires à la préservation de la santé et de la sécurité des occupants
 - Adaptation, suppression ou ajout de boîtes aux lettres
 - Autorisation de travaux d'accessibilité
+- Modalités de réalisation et d'exécution des travaux rendus obligatoires par la loi, le règlement ou un arrêté de police (art. 24, II ; [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F2137))
 - Travaux d'économies d'énergie rendus obligatoires par la réglementation, par exemple l'isolation imposée lors d'un ravalement (art. 24, II)
 - Décision d'engager un diagnostic technique global (DTG)
 - Suppression du poste de gardien ou de concierge (si pas de changement d'affectation du local)
@@ -41,13 +42,12 @@ Les abstentions ne comptent PAS dans le calcul.
 - Élection et révocation du syndic
 - Élection et révocation des membres du conseil syndical
 - Autorisation donnée au syndic de contracter un emprunt au nom du syndicat
-- Travaux d'amélioration (sauf ceux de l'art. 26)
+- Travaux de transformation, d'addition ou d'amélioration
 - Installation d'un réseau de communications électroniques
 - Modification de la répartition des charges résultant de travaux
 - Individualisation des contrats de fourniture d'eau
 - Installation de compteurs individuels (eau, chauffage)
 - Suppression du service de gardiennage avec changement d'affectation du local
-- Modalités de réalisation et d'exécution des travaux obligatoires (ravalement, mise en conformité)
 - Décision de constituer une provision spéciale pour travaux
 - Travaux d'économies d'énergie ou de réduction des émissions de gaz à effet de serre, avec ou sans changement d'équipement collectif (art. 25 f), sauf s'ils sont rendus obligatoires (art. 24)
 
@@ -74,7 +74,6 @@ Si la résolution n'a pas recueilli la majorité de l'art. 25 mais a obtenu au m
 
 - Actes d'acquisition immobilière ou de disposition (vente de parties communes)
 - Modification du règlement de copropriété (si elle porte sur la jouissance, l'usage et l'administration des parties communes)
-- Travaux comportant transformation, addition ou amélioration
 - Demande d'individualisation des contrats (eau, énergie)
 - Suppression du poste de gardien avec vente du local
 - Installation d'un ascenseur

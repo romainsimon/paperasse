@@ -24,7 +24,7 @@
 
 ## Qu'est-ce que Paperasse ?
 
-<b>Paperasse est une collection de skills pour agents IA ([Claude Code](https://claude.com/product/claude-code), [Claude Cowork](https://claude.com/product/cowork), [ChatGPT](https://chatgpt.com), [Codex](https://openai.com/codex/), [Grok Bot](https://x.ai/bot), [GitHub Copilot](https://github.com/features/copilot), [Gemini CLI](https://geminicli.com), [Mistral Vibe](https://vibe.mistral.ai), [Cursor](https://cursor.com), [Windsurf](https://windsurf.com), [Cline](https://cline.bot), [Aider](https://aider.chat), [Hermes Agent](https://hermes-agent.nousresearch.com)) spécialisés dans la comptabilité, la fiscalité, la facturation, le notariat et l'audit des entreprises françaises.</b>
+<b>Paperasse est une collection de skills pour agents IA ([Claude Code](https://claude.com/product/claude-code), [Claude Cowork](https://claude.com/product/cowork), [ChatGPT](https://chatgpt.com), [Codex](https://openai.com/codex/), [Grok Bot](https://x.ai/bot), [GitHub Copilot](https://github.com/features/copilot), [Gemini CLI](https://geminicli.com), [Mistral Vibe](https://vibe.mistral.ai), [Cursor](https://cursor.com), [Windsurf](https://windsurf.com), [Cline](https://cline.bot), [Aider](https://aider.chat), [Hermes Agent](https://hermes-agent.nousresearch.com), [Pi](https://pi.dev)) spécialisés dans la comptabilité, la fiscalité, la facturation, le notariat et l'audit des entreprises françaises.</b>
 
 Chaque skill transforme votre agent en copilote expert d'un métier de la paperasse : comptabilité (PCG, TVA, IS, clôture annuelle, FEC, liasse fiscale), facturation (mentions obligatoires, facturation électronique 2026, plateformes agréées, e-reporting), contrôle fiscal, audit CAC, fiscalité des particuliers (IR, IFI, PFU, PEA, AV, LMNP, RSU, BSPCE, crypto, PER), droit notarial (immobilier, succession, donation), et gestion de copropriété (AG, charges, travaux, impayés). Il connaît les textes (CGI, BOFiP, NEP, loi 1965), les formulaires, les échéances, et ne se trompe pas de case dans la liasse fiscale.
 
@@ -59,9 +59,19 @@ L'agent va cloner le repo, installer les skills, et lancer le setup guidé qui v
 
 #### Installation manuelle
 
-Chaque dossier de skill est autonome : il contient ses données, scripts et templates. Copier un dossier suffit. Voir [l'installation manuelle](docs/manual-install.md) pour les commandes Codex.
+Chaque dossier de skill est autonome : il contient ses données, scripts et templates. Copier un dossier suffit. Voir [l'installation manuelle](docs/manual-install.md) pour les commandes Codex et Pi.
 
-### Option 3 : Claude Code et Claude Cowork (marketplace de plugins)
+### Option 3 : Pi
+
+Le dépôt est un paquet Pi : ses six skills s'installent directement dans votre installation Pi.
+
+```bash
+pi install https://github.com/romainsimon/paperasse
+```
+
+Mettre à jour les skills plus tard avec `pi update --extensions`.
+
+### Option 4 : Claude Code et Claude Cowork (marketplace de plugins)
 
 Le dépôt est aussi une marketplace de plugins Claude. Le plugin `paperasse` installe les six skills d'un coup : `comptable`, `fiscaliste`, `notaire`, `controleur-fiscal`, `commissaire-aux-comptes`, `syndic`. Chaque skill ne se charge que lorsque votre question le concerne.
 
@@ -80,7 +90,7 @@ Avec une version plus ancienne :
 
 **Claude Cowork** : dans Plugins, choisir **Add marketplace**, saisir `romainsimon/paperasse`, puis cliquer sur **Install** sur le plugin `paperasse`.
 
-### Option 4 : Grok Bot, installation en un clic
+### Option 5 : Grok Bot, installation en un clic
 
 Chaque skill existe en template [Grok Bot](https://x.ai/bot) prêt à l'emploi. Ouvrez le lien, puis cliquez sur **Add to Grok Bot** :
 
@@ -253,6 +263,7 @@ Les skills sont du Markdown. Ils marchent partout où un agent peut lire des fic
 | **Mistral Vibe** | `~/.vibe/skills/` |
 | **Cline** | `~/.cline/skills/` |
 | **Aider** | `~/.aider/skills/` |
+| **Pi** | `~/.pi/agent/skills/` |
 
 ### Claude Desktop / claude.ai
 

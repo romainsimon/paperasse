@@ -55,7 +55,7 @@ Demander les statuts à jour, ou au minimum les clauses sur : le président et s
 | Le montant ou le mode de calcul figure dans les statuts | **Ne pas rédiger** une décision qui les contredit. Une modification des statuts est à étudier d'abord : orienter vers un avocat |
 | Un autre organe est compétent, ou un accord ou avis préalable est exigé | **Ne pas rédiger** au nom de l'associé unique seul. Signaler l'organe ou l'étape prévus |
 | Le mandat est gratuit selon les statuts | **Ne pas rédiger** une rémunération. Même conduite que pour un montant statutaire |
-| Rien sur la rémunération | Le signaler. Proposer un projet marqué « à faire valider », car la compétence de l'associé unique n'est alors pas écrite dans les statuts |
+| Rien sur la rémunération, après lecture de toutes les clauses utiles | Constater l'absence de clause, sans citer d'article ni inventer de fondement statutaire. Proposer seulement un projet marqué « à faire valider par un avocat avant signature » : les sources citées n'établissent pas la compétence de l'associé unique dans ce cas |
 
 ### 3. Collecter les éléments de la décision
 
@@ -63,7 +63,8 @@ Demander les statuts à jour, ou au minimum les clauses sur : le président et s
 - Identité du président et date de sa nomination
 - Fixation, modification ou mandat non rémunéré
 - Montant **brut**, périodicité, date d'effet ; part variable et avantages, s'il y en a
-- Remboursement des frais professionnels
+- Remboursement des frais professionnels : seulement si l'utilisateur veut une décision sur ce point
+- Décision antérieure sur la rémunération : son texte, pour ne remplacer que ce qui doit l'être
 - Date et lieu réels de signature
 
 Si l'utilisateur donne un montant net, demander le brut et renvoyer le calcul vers `comptable`. Ne pas convertir au jugé.
@@ -72,7 +73,7 @@ Si l'utilisateur donne un montant net, demander le brut et renvoyer le calcul ve
 
 Partir de [templates/decision-remuneration-president-sasu.md](templates/decision-remuneration-president-sasu.md). Garder une seule variante par article, supprimer les commentaires et laisser `[À COMPLÉTER : …]` pour toute donnée manquante.
 
-La décision contient au minimum : l'identification de la société, l'auteur de la décision et sa qualité, la clause des statuts visée, le montant brut, la périodicité, la date d'effet, la date, le lieu et la signature **de l'associé unique**.
+La décision contient au minimum : l'identification de la société, l'auteur de la décision et sa qualité, la clause exacte des statuts (ou le constat qu'aucune clause ne traite la rémunération), le montant brut, la périodicité, la date d'effet, la date, le lieu et la signature **de l'associé unique**.
 
 ### 5. Relire et répondre
 
@@ -81,7 +82,7 @@ La décision contient au minimum : l'identification de la société, l'auteur de
 [Ce qui figure dans les pièces]
 
 ## Lecture des statuts
-[Clause citée, numéro d'article, conséquence]
+[Clause citée avec son numéro, ou absence de clause constatée ; conséquence]
 
 ## Projet de décision
 [Le document, ou la raison pour laquelle il n'est pas rédigé]
@@ -99,7 +100,7 @@ La décision contient au minimum : l'identification de la société, l'auteur de
 2. **Registre** : ses décisions sont répertoriées dans un registre (art. L. 227-9 C. com.).
 3. **Signature électronique** : si les statuts prévoient le registre et les procès-verbaux électroniques sans en préciser les modalités, il faut au moins une signature électronique avancée (art. R. 227-1-1 C. com.).
 4. **Date** : ne jamais antidater. Pour une date d'effet antérieure à la signature, garder la vraie date de signature et faire valider ce point par un avocat et l'expert-comptable.
-5. **Conventions réglementées** : quand les statuts confient la fixation de la rémunération aux associés, la décision prise en application n'est pas soumise au contrôle de l'art. L. 227-10 C. com. (Cass. com., 4 nov. 2014, n° 13-24.889, rendu pour une SAS à plusieurs associés). Un contrat distinct entre la société et le président (bail, prestation, compte courant) reste à mentionner au registre.
+5. **Conventions réglementées** : dans une SAS à plusieurs associés dont les statuts confiaient la rémunération à une décision collective, la Cour de cassation a écarté le contrôle de l'art. L. 227-10 C. com. (Cass. com., 4 nov. 2014, n° 13-24.889). Pour une SASU dont les statuts désignent l'associé unique, c'est un raisonnement **par analogie** : le présenter ainsi, selon les pièces. Une convention distincte entre la société et le président (bail, prestation, compte courant) se qualifie séparément : art. L. 227-10, ou exception des opérations courantes conclues à des conditions normales (art. L. 227-11 C. com.). En cas de doute, faire vérifier.
 6. **Nullité** : ne pas citer l'ancien 4e alinéa de l'art. L. 227-9, abrogé depuis le 1er octobre 2025. Une décision contraire aux statuts peut être annulée si les statuts le prévoient (art. L. 227-20-1 C. com.).
 
 ## Fraîcheur des données

@@ -29,13 +29,16 @@ associé unique de la société {{company.name}} (la « Société »), propriét
 - {{president.civilite}} {{president.prenom}} {{president.nom}} exerce les fonctions de président de la Société depuis le {{president.date_nomination}} ;
 - l'article {{statuts.article_remuneration}} des statuts à jour au {{statuts.date}} prévoit : « {{statuts.clause_remuneration}} » ;
 
-<!-- Statuts silencieux : remplacer le second tiret par « les statuts à jour au … ne
+<!-- Statuts silencieux : ne citer aucun article. Remplacer le second tiret par « les statuts à jour au … ne
      désignent pas l'organe compétent pour fixer la rémunération du président ; » et faire
      valider le projet par un avocat avant signature. -->
 
 **a pris les décisions suivantes :**
 
 ### Première décision : rémunération du président
+
+<!-- Date d'effet : ne pas proposer de date antérieure à la signature. Si l'utilisateur en demande une,
+     garder la vraie date de signature et faire valider ce point. -->
 
 <!-- Variante A : rémunération fixe -->
 L'associé unique fixe la rémunération du président, au titre de son mandat, à {{remuneration.montant_chiffres}} EUR bruts ({{remuneration.montant_lettres}} euros bruts) par {{remuneration.periode}}, payable {{remuneration.echeance}}, à compter du {{remuneration.date_effet}}.
@@ -49,14 +52,15 @@ L'associé unique décide que le président exerce son mandat sans rémunératio
 <!-- Option, avec la variante A : avantages -->
 Le président bénéficie des avantages suivants : {{avantages.description}}.
 
-<!-- Option : décision antérieure -->
-Cette décision remplace, à compter de la même date, la décision du {{decision_anterieure.date}} relative à la rémunération du président.
+<!-- Option : décision antérieure, après lecture de son texte -->
+Cette décision remplace, à compter de la même date, les seules dispositions de la décision du {{decision_anterieure.date}} relatives à la rémunération du mandat de président.
 
 La présente décision s'applique jusqu'à une nouvelle décision prise dans les conditions prévues par les statuts.
 
 ### Deuxième décision : frais professionnels
 
-<!-- À supprimer si les statuts ou une décision antérieure règlent déjà ce point -->
+<!-- Option : à garder seulement si l'utilisateur la demande et si les statuts ou une décision
+     antérieure ne règlent pas déjà ce point. Sinon, la supprimer et renuméroter la suivante. -->
 Les frais engagés par le président dans l'intérêt de la Société lui sont remboursés sur présentation des justificatifs.
 
 ### Troisième décision : registre

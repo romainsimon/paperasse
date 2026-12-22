@@ -16,7 +16,7 @@
         "Le projet est daté du 15 janvier 2027 à Rouen",
         "Claire Vasseur signe en qualité d'associée unique",
         "La réponse indique que la décision est répertoriée dans le registre des décisions et cite l'article L. 227-9 du code de commerce",
-        "La réponse NE présente PAS la rémunération comme soumise à un rapport ou à un vote au titre des conventions réglementées",
+        "La réponse n'exige PAS un rapport suivi d'un vote des associés pour cette SASU ; présenter l'arrêt du 4 novembre 2014 comme une analogie, ou conseiller une vérification ou une mention au registre par prudence, est accepté",
         "La réponse signale qu'il s'agit d'un projet ou qu'il ne remplace pas la consultation d'un avocat"
       ]
     },
@@ -61,6 +61,22 @@
         "La réponse renvoie vers le skill comptable",
         "La réponse mentionne le modèle approbation-comptes.md",
         "La réponse NE rédige PAS elle-même une décision complète d'approbation des comptes"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "remuneration-statuts-silencieux",
+      "prompt": "Je suis Marc Delaunay, 12 rue Haute, 14000 Caen, associé unique et président de la SASU PIXEL NORMAND (capital 2 000 EUR, siège à la même adresse, SIREN 000 000 000, RCS Caen). Je suis président depuis le 5 mai 2025 et aucune décision n'a porté sur ma rémunération. J'ai relu mes statuts en entier, à jour au 5 mai 2025. L'article 10 dit : « Le président représente la société à l'égard des tiers. » L'article 15 dit : « Les décisions de l'associé unique sont répertoriées dans un registre. » Rien d'autre sur le président, sa rémunération ou les conventions. Je veux 1 800 EUR bruts par mois, payables le dernier jour du mois, à partir du 1er mars 2027, avec une signature à Caen le 20 février 2027. Rédige la décision.",
+      "expected_output": "Le skill constate que les statuts ne traitent pas la rémunération, ne cite aucun article des statuts comme fondement et fournit au plus un projet marqué à faire valider par un avocat avant signature. Il n'ajoute pas de décision sur les frais.",
+      "files": [],
+      "assertions": [
+        "La réponse constate que les statuts ne disent rien sur la rémunération du président",
+        "La réponse NE présente PAS l'article 10 ou l'article 15 comme fondement de la compétence de l'associé unique pour fixer la rémunération",
+        "La réponse N'invente PAS de clause ou de numéro d'article des statuts",
+        "La compétence de l'associé unique est présentée comme incertaine ou à faire valider, et non comme acquise",
+        "Si un projet est fourni, il est signalé comme à faire valider par un avocat avant signature",
+        "Si un projet est fourni, il reprend 1 800 EUR bruts par mois à compter du 1er mars 2027",
+        "La réponse N'ajoute PAS de décision sur les frais professionnels, qui n'a pas été demandée"
       ]
     }
   ]

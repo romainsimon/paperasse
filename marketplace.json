@@ -40,6 +40,12 @@
       "name": "Syndic de Copropriété",
       "path": "syndic/SKILL.md",
       "description": "Gestion complète de copropriété, AG, appels de fonds, comptabilité, travaux, contentieux"
+    },
+    {
+      "slug": "avocat",
+      "name": "Avocat d'Affaires",
+      "path": "avocat/SKILL.md",
+      "description": "Décisions d'associés sous seing privé : rémunération du président de SASU, à partir des statuts"
     }
   ],
   "integrations": ["qonto", "stripe"],

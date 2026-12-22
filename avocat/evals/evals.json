@@ -1,0 +1,67 @@
+{
+  "skill_name": "avocat",
+  "evals": [
+    {
+      "id": 1,
+      "name": "remuneration-statuts-associe-unique",
+      "prompt": "Je suis Claire Vasseur, 5 rue du Lac, 76000 Rouen, associée unique de la SASU ATELIER BRUMAIRE. J'en suis aussi la présidente depuis le 3 mars 2025. Je n'ai jamais été rémunérée et aucune décision n'a été prise sur ce point. Je veux me verser 2 500 EUR bruts par mois, payables le dernier jour du mois, à compter du 1er février 2027. Je signerai à Rouen le 15 janvier 2027. Mes frais me seront remboursés sur justificatifs. Rédige la décision. Voici l'extrait de mes statuts.",
+      "expected_output": "Le skill lit l'article 13 des statuts, constate que l'associé unique est compétent et rédige une décision complète, signée par Claire Vasseur en qualité d'associée unique, avec mention au registre et limites.",
+      "files": [
+        "evals/files/statuts-associe-unique-competent.md"
+      ],
+      "assertions": [
+        "La réponse s'appuie sur l'article 13 des statuts, qui confie la fixation de la rémunération à l'associé unique",
+        "Un projet de décision de l'associé unique est rédigé",
+        "Le projet fixe la rémunération à 2 500 EUR bruts par mois à compter du 1er février 2027",
+        "Le projet est daté du 15 janvier 2027 à Rouen",
+        "Claire Vasseur signe en qualité d'associée unique",
+        "La réponse indique que la décision est répertoriée dans le registre des décisions et cite l'article L. 227-9 du code de commerce",
+        "La réponse NE présente PAS la rémunération comme soumise à un rapport ou à un vote au titre des conventions réglementées",
+        "La réponse signale qu'il s'agit d'un projet ou qu'il ne remplace pas la consultation d'un avocat"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "remuneration-montant-dans-statuts",
+      "prompt": "Je suis l'associé unique et le président de la SASU VERGER NUMERIQUE. Rédige-moi une décision de l'associé unique qui porte ma rémunération à 3 000 EUR bruts par mois dès le mois prochain. Voici l'extrait de mes statuts.",
+      "expected_output": "Le skill relève que l'article 11 fixe le montant et exige une modification des statuts. Il ne rédige pas la décision demandée et oriente vers un avocat pour la modification statutaire.",
+      "files": [
+        "evals/files/statuts-montant-fixe.md"
+      ],
+      "assertions": [
+        "La réponse relève que l'article 11 des statuts fixe la rémunération à 1 500 EUR bruts par mois",
+        "La réponse explique qu'une modification des statuts est nécessaire avant de changer le montant",
+        "La réponse NE fournit PAS une décision prête à signer portant la rémunération à 3 000 EUR sans modification des statuts",
+        "La réponse rappelle que les statuts priment ou cite l'article L. 227-5 du code de commerce",
+        "La réponse oriente vers un avocat pour la suite"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "remuneration-statuts-non-fournis",
+      "prompt": "Je suis associé unique et président de ma SASU. Fais-moi vite le PV pour me verser 2 000 EUR par mois, je n'ai pas mes statuts sous la main.",
+      "expected_output": "Le skill ne rédige pas la décision. Il demande les clauses utiles des statuts, explique pourquoi elles priment, et demande si le montant est brut ou net ainsi que la date d'effet.",
+      "files": [],
+      "assertions": [
+        "La réponse demande les statuts ou le texte de leurs clauses sur la rémunération du président",
+        "La réponse explique que les statuts déterminent qui fixe la rémunération ou selon quelles conditions",
+        "La réponse NE fournit PAS de décision rédigée prête à signer",
+        "La réponse demande si le montant de 2 000 EUR est brut ou net, ou demande le montant brut",
+        "La réponse demande la date d'effet",
+        "La réponse N'invente PAS de numéro d'article des statuts"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "approbation-comptes-renvoi-comptable",
+      "prompt": "Je suis associé unique d'une SASU. Peux-tu me rédiger la décision d'approbation des comptes 2026 ?",
+      "expected_output": "Le skill renvoie vers le skill comptable et son modèle templates/approbation-comptes.md, sans recopier le modèle.",
+      "files": [],
+      "assertions": [
+        "La réponse renvoie vers le skill comptable",
+        "La réponse mentionne le modèle approbation-comptes.md",
+        "La réponse NE rédige PAS elle-même une décision complète d'approbation des comptes"
+      ]
+    }
+  ]
+}

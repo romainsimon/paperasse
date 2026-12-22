@@ -147,3 +147,11 @@ Le carnet d'entretien doit être tenu à jour par le syndic à chaque événemen
 - TVA à 5,5% pour les travaux d'amélioration énergétique
 - TVA à 10% pour les travaux d'entretien et de rénovation
 - TVA à 20% pour les constructions neuves et extensions
+
+## Emprunt collectif : copropriétaire défaillant
+
+Depuis le 1er octobre 2025, le syndic suit trois étapes avant de solliciter la caution ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F31418)) :
+
+1. **Lettre de relance**, au moins 30 jours après l'échéance impayée
+2. **Mise en demeure**, après un délai de 60 jours suivant l'envoi de la relance
+3. **Constat de défaillance**, si la mise en demeure reste infructueuse plus de 30 jours

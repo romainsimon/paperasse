@@ -29,7 +29,6 @@ Les abstentions ne comptent PAS dans le calcul.
 - Modalités de réalisation et d'exécution des travaux rendus obligatoires par la loi, le règlement ou un arrêté de police (art. 24, II ; [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F2137))
 - Travaux d'économies d'énergie rendus obligatoires par la réglementation, par exemple l'isolation imposée lors d'un ravalement (art. 24, II)
 - Décision d'engager un diagnostic technique global (DTG)
-- Suppression du poste de gardien ou de concierge (si pas de changement d'affectation du local)
 - Autorisation permanente de la police d'accéder aux parties communes
 - Autorisation donnée au syndic d'agir en justice (non requise notamment pour le recouvrement de créance, art. 55 décret 1967)
 
@@ -43,12 +42,11 @@ Les abstentions ne comptent PAS dans le calcul.
 - Élection et révocation du syndic
 - Élection et révocation des membres du conseil syndical
 - Autorisation donnée au syndic de contracter un emprunt au nom du syndicat
-- Travaux de transformation, d'addition ou d'amélioration
+- Travaux de transformation, d'addition ou d'amélioration, y compris l'ajout d'un équipement comme un ascenseur
 - Installation d'un réseau de communications électroniques
 - Modification de la répartition des charges résultant de travaux
 - Individualisation des contrats de fourniture d'eau
 - Installation de compteurs individuels (eau, chauffage)
-- Suppression du service de gardiennage avec changement d'affectation du local
 - Décision de constituer une provision spéciale pour travaux
 - Travaux d'économies d'énergie ou de réduction des émissions de gaz à effet de serre, avec ou sans changement d'équipement collectif (art. 25 f), sauf s'ils sont rendus obligatoires (art. 24)
 
@@ -75,9 +73,7 @@ Si la résolution n'a pas recueilli la majorité de l'art. 25 mais a obtenu au m
 
 - Actes d'acquisition immobilière ou de disposition (vente de parties communes)
 - Modification du règlement de copropriété (si elle porte sur la jouissance, l'usage et l'administration des parties communes)
-- Demande d'individualisation des contrats (eau, énergie)
-- Suppression du poste de gardien avec vente du local
-- Installation d'un ascenseur
+- Suppression du poste de gardien ou de concierge, et vente de la loge si elle appartient au syndicat (unanimité si le règlement prévoit que cette suppression porte atteinte à la destination de l'immeuble ou à la jouissance des parties privatives)
 
 **L'art. 26 ne peut jamais imposer à un copropriétaire une modification de la destination de ses parties privatives ou des modalités de leur jouissance.**
 

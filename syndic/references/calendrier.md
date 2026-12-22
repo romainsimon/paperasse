@@ -32,7 +32,7 @@ Le calendrier doit être **adapté** à l'exercice comptable de chaque copropri�
 | Action | Détail | Obligatoire |
 |--------|--------|------------|
 | Appel de fonds T2 | Envoi avant le 1er avril | Oui |
-| Convocation AG | Envoi LRAR 21 jours avant la date | Oui |
+| Convocation AG | Notification 21 jours au moins avant la date (en LRAR, délai à compter du lendemain de la 1re présentation) | Oui |
 | Joindre documents | Comptes, annexes, budget, devis, contrats syndic | Oui |
 | Mise à jour RNC | Si pas fait après la dernière AG | Oui |
 
@@ -111,7 +111,7 @@ Le calendrier doit être **adapté** à l'exercice comptable de chaque copropri�
 | Signature du PV | À la fin de la séance ou dans les 8 jours suivant l'AG | Art. 17 décret 1967 |
 | Notification PV | Dans le mois suivant l'AG | Art. 18 décret 1967 et art. 42 loi 1965 |
 | Mise à jour RNC | 2 mois après l'AG ayant approuvé les comptes | Art. R. 711-10 CCH |
-| Transmission archives (changement syndic) | 3 mois | Art. 18-2 loi 1965 |
+| Transmission (changement de syndic) | 15 jours (trésorerie), 1 mois (archives), puis 2 mois (comptes) | Art. 18-2 loi 1965 |
 | Contestation décision AG | 2 mois après notification PV | Art. 42 loi 1965 |
 | Prescription actions personnelles | 5 ans | Art. 42 loi 1965 |
 

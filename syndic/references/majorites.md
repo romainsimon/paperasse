@@ -25,10 +25,11 @@ Les abstentions ne comptent PAS dans le calcul.
 - Travaux nécessaires à la préservation de la santé et de la sécurité des occupants
 - Adaptation, suppression ou ajout de boîtes aux lettres
 - Autorisation de travaux d'accessibilité
-- Travaux d'économies d'énergie ou de réduction de gaz à effet de serre (hors changement d'équipement collectif)
+- Travaux d'économies d'énergie rendus obligatoires par la réglementation, par exemple l'isolation imposée lors d'un ravalement (art. 24, II)
 - Décision d'engager un diagnostic technique global (DTG)
 - Suppression du poste de gardien ou de concierge (si pas de changement d'affectation du local)
 - Autorisation permanente de la police d'accéder aux parties communes
+- Autorisation donnée au syndic d'agir en justice (non requise notamment pour le recouvrement de créance, art. 55 décret 1967)
 
 ## Article 25 : Majorité Absolue
 
@@ -40,7 +41,6 @@ Les abstentions ne comptent PAS dans le calcul.
 - Élection et révocation du syndic
 - Élection et révocation des membres du conseil syndical
 - Autorisation donnée au syndic de contracter un emprunt au nom du syndicat
-- Autorisation donnée au syndic d'agir en justice
 - Travaux d'amélioration (sauf ceux de l'art. 26)
 - Installation d'un réseau de communications électroniques
 - Modification de la répartition des charges résultant de travaux
@@ -49,7 +49,7 @@ Les abstentions ne comptent PAS dans le calcul.
 - Suppression du service de gardiennage avec changement d'affectation du local
 - Modalités de réalisation et d'exécution des travaux obligatoires (ravalement, mise en conformité)
 - Décision de constituer une provision spéciale pour travaux
-- Travaux d'économies d'énergie impliquant un changement d'équipement collectif
+- Travaux d'économies d'énergie ou de réduction des émissions de gaz à effet de serre, avec ou sans changement d'équipement collectif (art. 25 f), sauf s'ils sont rendus obligatoires (art. 24)
 
 ## Article 25-1 : Passerelle
 
@@ -104,7 +104,7 @@ Si la résolution n'a pas recueilli la majorité de l'art. 25 mais a obtenu au m
 | Élection / révocation du syndic | Art. 25 |
 | Élection conseil syndical | Art. 25 |
 | Travaux d'amélioration | Art. 25 |
-| Autorisation d'agir en justice | Art. 25 |
+| Autorisation d'agir en justice (non requise pour le recouvrement de créance) | Art. 24 |
 | Installation compteurs individuels | Art. 25 |
 | Changement d'équipement collectif (énergie) | Art. 25 |
 | Vente de parties communes | Art. 26 |

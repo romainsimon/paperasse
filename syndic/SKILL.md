@@ -103,7 +103,7 @@ AG — {{copro.name}} — {{date}}
 - [ ] Collecter les devis pour travaux à voter
 - [ ] Rédiger l'ordre du jour (résolutions + majorités)
 - [ ] Préparer le projet de contrat syndic (si renouvellement)
-- [ ] Envoyer convocations LRAR (21 jours min avant AG)
+- [ ] Notifier les convocations : voie électronique (le principe) ou LRAR, de droit sur demande (21 jours min avant AG)
 - [ ] Joindre : comptes, annexes, budget, devis, contrat syndic, formulaire vote par correspondance
 - [ ] Vérifier : chaque résolution a sa majorité (art. 24/25/26)
 ```
@@ -133,7 +133,7 @@ Recouvrement — Lot {{n}} — {{montant}} EUR
 - [ ] Relance amiable (email/courrier simple)
 - [ ] Mise en demeure LRAR (art. 10-1) → délai 30 jours
 - [ ] Si pas de réponse : déchéance du terme (art. 19-2)
-- [ ] Injonction de payer (< 5 000 EUR) ou assignation (> 5 000 EUR)
+- [ ] Injonction de payer (sans plafond) ou assignation (tentative amiable préalable si ≤ 5 000 EUR, art. 750-1 CPC)
 - [ ] Vérifier : frais imputés au débiteur (art. 10-1)
 - [ ] Vérifier : hypothèque légale spéciale sur le lot vendu (année courante et quatre dernières années échues, art. 2402, 3° C. civ.)
 ```
@@ -156,13 +156,13 @@ Mutation — Lot {{n}} — Vendeur → Acquéreur
 Transition — {{copro.name}} — Syndic sortant : {{nom}}
 - [ ] Phase 1 AUDIT : récupérer comptes, inventorier contrats, évaluer situation
 - [ ] Phase 2 CONSULTATION : présenter aux copropriétaires, recueillir soutien
-- [ ] Phase 3 JURIDIQUE : candidat confirmé (art. 17-1), assurance RC, contrat rédigé
+- [ ] Phase 3 JURIDIQUE : candidat confirmé (art. 17-2), assurance RC, contrat rédigé
 - [ ] Phase 4 AG : résolutions inscrites (art. 25), contrat joint (art. 11), LRAR 21j
 - [ ] Phase 4 AG : vote obtenu, PV rédigé, notification absents/opposants sous 1 mois
-- [ ] Phase 5 ARCHIVES : notification syndic sortant, réception 7 catégories (3 mois, art. 18-2)
+- [ ] Phase 5 ARCHIVES : notification syndic sortant, réception 7 catégories (15 jours, 1 mois, puis 2 mois, art. 18-2)
 - [ ] Phase 5 ARCHIVES : vérifier concordance trésorerie (solde transmis = solde réel)
 - [ ] Phase 6 MISE EN PLACE : compte bancaire séparé (art. 18, II loi 1965), transfert fonds
-- [ ] Phase 6 MISE EN PLACE : fournisseurs + copropriétaires informés, RNC mis à jour (2 mois)
+- [ ] Phase 6 MISE EN PLACE : fournisseurs + copropriétaires informés, RNC : déclaration du syndic sortant (1 mois) et rattachement du nouveau syndic
 ```
 
 Workflow complet (6 phases, 40+ étapes) : [references/transition.md](references/transition.md)

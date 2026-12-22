@@ -16,11 +16,11 @@ L'AG est l'organe souverain de la copropriété. Elle seule peut voter le budget
 
 ### Délai
 
-**21 jours minimum** entre l'envoi de la convocation et la date de l'AG (art. 9 décret 1967).
+**21 jours calendaires minimum** avant la date de l'AG (art. 9 décret 1967), sauf délai plus long prévu au règlement de copropriété. La date d'envoi d'une LRAR papier ne fait pas courir le délai.
 
 Le délai court à compter :
 - Du lendemain de la première présentation de la LRAR
-- Ou de la réception de la notification électronique (si le copropriétaire a accepté ce mode)
+- Ou du lendemain de l'envoi par le prestataire qualifié en cas de lettre recommandée électronique
 
 ### Contenu de la convocation
 
@@ -37,8 +37,8 @@ Le délai court à compter :
 
 ### Mode d'envoi
 
-- **LRAR** (lettre recommandée avec accusé de réception) — mode par défaut
-- **Notification électronique** (si le copropriétaire a donné son accord express, art. 64-1 à 64-5 décret 1967)
+- **Voie électronique** : mode par défaut, sans accord exprès préalable (art. 42-1 loi 1965 ; décret n° 2025-1292), par recommandé électronique ou prestataire de confiance qualifié, à l'adresse communiquée par le copropriétaire
+- **LRAR papier** (lettre recommandée avec accusé de réception) : si le copropriétaire a demandé la voie postale
 - **Remise contre émargement** (possible en complément)
 
 Voir template : [templates/convocation-ag.md](../templates/convocation-ag.md)
@@ -95,7 +95,7 @@ Voir template : [templates/pv-ag.md](../templates/pv-ag.md)
 
 **Délai** : dans le mois suivant l'AG (art. 42 loi 1965).
 
-**Mode** : LRAR ou notification électronique (si accord).
+**Mode** : notification électronique (le principe) ou LRAR (voie postale, de droit sur demande du copropriétaire).
 
 **Importance** : le délai de contestation de 2 mois (art. 42 loi 1965) court à compter de la notification.
 

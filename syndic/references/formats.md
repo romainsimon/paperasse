@@ -164,7 +164,7 @@ Délais courants :
 - Convocation AG : 21 jours à compter du lendemain de la 1ère présentation (art. 9 décret 1967)
 - Notification PV : contestation 2 mois à compter de la réception (art. 42)
 - Mise en demeure : 30 jours pour régulariser
-- Transmission archives : 3 mois à compter de la cessation (art. 18-2)
+- Transmission au nouveau syndic : 15 jours (trésorerie), 1 mois (archives), puis 2 mois (comptes), à compter de la cessation (art. 18-2)
 ```
 
 ## Évolution des Charges Pluriannuelle

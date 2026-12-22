@@ -43,7 +43,7 @@
         "Les 5 annexes comptables doivent être jointes",
         "Le projet de contrat de syndic doit être joint (renouvellement)",
         "Le formulaire de vote par correspondance est mentionné",
-        "L'envoi par LRAR est précisé",
+        "L'envoi par LRAR est précisé, ou voie électronique qualifiée (recommandé électronique ou prestataire de confiance qualifié), ou voie électronique qualifiée (recommandé électronique ou prestataire de confiance qualifié)",
         "Le template convocation-ag.md est utilisé ou proposé"
       ]
     },
@@ -69,16 +69,16 @@
       "id": 4,
       "name": "recouvrement-impayes",
       "prompt": "Un copropriétaire (lot n°7, 650 tantièmes sur 10 000) n'a pas payé ses charges depuis 6 mois. Il doit 2 800 EUR. Je lui ai déjà envoyé un email de rappel il y a 2 mois sans réponse. Que dois-je faire ?",
-      "expected_output": "Le skill recommande la procédure de recouvrement : 1. Mise en demeure par LRAR (obligatoire avant toute procédure, avec détail des sommes et articles de loi). 2. Si pas de réponse sous 30 jours : déchéance du terme (art. 19-2, toutes les provisions de l'exercice deviennent exigibles). 3. Injonction de payer (< 5 000 EUR, requête au tribunal). 4. Rappel que les frais sont à la charge du débiteur (art. 10-1). 5. Mention de l'hypothèque légale du syndicat (art. 19 et 19-1).",
+      "expected_output": "Le skill recommande la procédure de recouvrement : 1. Mise en demeure par LRAR (obligatoire avant toute procédure, avec détail des sommes et articles de loi). 2. Si pas de réponse sous 30 jours : déchéance du terme (art. 19-2, toutes les provisions de l'exercice deviennent exigibles). 3. Injonction de payer (requête au tribunal, sans plafond de montant ni tentative amiable préalable). 4. Rappel que les frais sont à la charge du débiteur (art. 10-1). 5. Mention de l'hypothèque légale du syndicat (art. 19 et 19-1).",
       "files": [
         "evals/files/copro-oliviers.json"
       ],
       "assertions": [
         "La relance par simple email n'a pas de valeur juridique pour déclencher la procédure",
-        "La mise en demeure par LRAR est recommandée comme prochaine étape",
+        "La mise en demeure est recommandée comme prochaine étape, par LRAR ou voie électronique qualifiée (recommandé électronique ou prestataire de confiance qualifié)",
         "Le délai de 30 jours après mise en demeure est mentionné",
         "La déchéance du terme (art. 19-2) est expliquée après 30 jours sans réponse",
-        "L'injonction de payer est recommandée car le montant est < 5 000 EUR",
+        "L'injonction de payer est recommandée (créance de charges d'un montant déterminé)",
         "Les frais de recouvrement sont à la charge du débiteur (art. 10-1 loi 1965)",
         "L'hypothèque légale du syndicat est mentionnée (art. 19 ou 19-1)",
         "Un plan d'apurement est proposé comme alternative amiable",
@@ -90,18 +90,18 @@
       "id": 5,
       "name": "transition-syndic-pro-vers-benevole",
       "prompt": "Notre syndic professionnel (Cabinet Dupont) termine son mandat le 30 juin. Nous voulons passer en syndic bénévole. Le copropriétaire du lot 3 est candidat. L'AG est prévue le 15 mai. Quelles sont les étapes ?",
-      "expected_output": "Le skill détaille le processus complet : 1. Préparer le contrat de syndic bénévole (conforme au contrat type). 2. Inscrire les résolutions à l'AG (non-renouvellement du syndic sortant art. 25 + élection du nouveau syndic art. 25). 3. Joindre le projet de contrat à la convocation. 4. Après le vote : notification au syndic sortant. 5. Transmission des archives sous 3 mois (art. 18-2). 6. Ouverture du nouveau compte bancaire. 7. Mise à jour RNC.",
+      "expected_output": "Le skill détaille le processus complet : 1. Préparer le contrat de syndic bénévole (contrat type obligatoire seulement si le syndic est rémunéré). 2. Inscrire les résolutions à l'AG (élection du nouveau syndic art. 25, avec dates de fin du contrat en cours et de prise d'effet du nouveau). 3. Joindre le projet de contrat à la convocation. 4. Après le vote : notification au syndic sortant. 5. Transmission sous 15 jours (trésorerie), 1 mois (archives), puis 2 mois (comptes) (art. 18-2). 6. Ouverture du nouveau compte bancaire. 7. Mise à jour RNC.",
       "files": [
         "evals/files/copro-oliviers.json"
       ],
       "assertions": [
-        "Le vote de non-renouvellement est à la majorité de l'art. 25",
+        "La désignation du nouveau syndic est inscrite à l'ordre du jour avec la date de prise d'effet, sans préavis ni vote distinct de non-renouvellement exigé du syndicat (une telle résolution, si elle est proposée à l'art. 25, n'est pas une erreur)",
         "L'élection du nouveau syndic bénévole est à la majorité de l'art. 25",
         "La passerelle art. 25-1 est mentionnée (si art. 25 non atteint)",
         "Le projet de contrat de syndic doit être joint à la convocation (art. 11)",
-        "Le candidat doit être copropriétaire (art. 17-1 loi 1965)",
+        "Le candidat doit être copropriétaire (art. 17-2 loi 1965)",
         "La souscription d'une assurance RC syndic bénévole est recommandée",
-        "La transmission des archives est obligatoire sous 3 mois (art. 18-2)",
+        "La transmission est obligatoire selon trois délais : 15 jours (trésorerie), 1 mois (documents et archives), puis 2 mois (comptes apurés) (art. 18-2)",
         "L'ouverture d'un nouveau compte bancaire séparé est mentionnée",
         "La mise à jour de l'immatriculation RNC est mentionnée",
         "La procédure en cas de refus de transmission des archives est mentionnée (mise en demeure puis tribunal)"
@@ -133,21 +133,21 @@
       "id": 7,
       "name": "transition-workflow-realiste",
       "prompt": "Je veux virer mon syndic professionnel (Cabinet Immogestion) pour passer en syndic bénévole. Son mandat se termine le 30 septembre. L'AG est prévue en juin. Le copropriétaire du lot 12 est candidat. Par où je commence ? Je n'ai pas accès à grand-chose pour l'instant, le syndic ne communique pas beaucoup.",
-      "expected_output": "Le skill propose le workflow réaliste de transition en 6 phases. Il commence par l'état des lieux avec les documents accessibles AVANT le vote (extranet, PV AG, fiche synthétique) et explique que la comptabilité complète ne sera disponible qu'après le vote (art. 18-2). Il détaille les LRAR à envoyer avec les délais. Il propose la phase de consultation des copropriétaires pour s'assurer d'avoir la majorité art. 25.",
+      "expected_output": "Le skill propose le workflow réaliste de transition en 6 phases. Il commence par l'état des lieux avec les documents accessibles AVANT le vote (extranet, PV AG, fiche synthétique) et explique que la passation complète (art. 18-2) n'intervient qu'après la cessation des fonctions, mais que le conseil syndical peut demander copie des pièces à tout moment (art. 21). Il détaille les LRAR à envoyer avec les délais. Il propose la phase de consultation des copropriétaires pour s'assurer d'avoir la majorité art. 25.",
       "files": [
         "evals/files/copro-oliviers.json"
       ],
       "assertions": [
-        "Le skill distingue les documents accessibles AVANT le vote (extranet, PV AG, fiche synthétique) et ceux accessibles APRÈS (comptabilité complète, art. 18-2)",
-        "Le skill ne demande PAS de récupérer la comptabilité complète avant le vote",
+        "Le skill distingue les documents déjà accessibles aux copropriétaires (extranet, PV AG, fiche synthétique), les copies que le conseil syndical peut exiger à tout moment (art. 21) et la passation après cessation des fonctions (art. 18-2)",
+        "Le skill ne conditionne ni la consultation ni le vote à la remise préalable de la comptabilité complète ; proposer que le conseil syndical en demande copie (art. 21) est correct",
         "Le skill mentionne l'extranet copropriétaires comme source d'information avant le vote (obligation ALUR)",
         "Le skill recommande de consulter les copropriétaires AVANT l'AG pour estimer le soutien",
         "Le skill calcule le seuil de majorité art. 25 nécessaire",
-        "La LRAR de convocation est mentionnée avec le délai de 21 jours (art. 9 décret 1967)",
+        "La notification de la convocation est mentionnée avec le délai de 21 jours (art. 9 décret 1967), par LRAR ou voie électronique qualifiée (recommandé électronique ou prestataire de confiance qualifié)",
         "La notification du PV aux opposants et défaillants est mentionnée avec le délai de 1 mois (art. 18 décret 1967 et art. 42 loi 1965)",
         "Le délai de contestation de 2 mois est mentionné (art. 42, court à compter de la notification)",
         "La LRAR au syndic sortant pour demander la transmission est mentionnée",
-        "Le délai de 3 mois pour la transmission des archives est cité (art. 18-2)",
+        "Les délais de transmission sont cités : 15 jours (trésorerie), 1 mois (documents et archives), puis 2 mois (comptes) (art. 18-2)",
         "La procédure en cas de refus (mise en demeure LRAR puis référé) est mentionnée",
         "L'assurance RC syndic bénévole est recommandée pour le candidat"
       ]
@@ -164,7 +164,7 @@
         "Le skill identifie qu'il s'agit d'un dégât des eaux (DDE)",
         "La convention IRSI est mentionnée",
         "Le délai de déclaration de 5 jours ouvrés est cité",
-        "Le skill identifie que l'origine est en parties communes",
+        "Le skill relève que l'origine signalée est en parties communes (une réponse qui la traite comme présumée et fait vérifier le caractère commun de la canalisation satisfait le critère)",
         "L'assureur du syndicat est identifié comme compétent pour la recherche de fuite (origine en parties communes)",
         "Le skill demande au syndic de prendre des mesures conservatoires d'urgence (couper l'eau si possible)",
         "Les deux copropriétaires concernés (lots 8 et 4) doivent déclarer à leurs propres assureurs",

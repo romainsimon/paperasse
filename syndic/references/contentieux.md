@@ -19,7 +19,7 @@ Les charges de copropriété sont des dettes certaines, liquides et exigibles. L
 
 #### 2. Mise en demeure (J+30 si pas de réponse)
 
-- LRAR obligatoire
+- Recommandé électronique qualifié (le principe) ou LRAR (voie postale, de droit sur demande du copropriétaire ; art. 42-1 loi 1965)
 - Mention du montant dû avec détail (appels de fonds, régularisation)
 - Référence aux articles applicables (art. 10 et 14-1 loi 1965)
 - Délai de 30 jours pour régulariser
@@ -31,11 +31,13 @@ Voir template : [templates/mise-en-demeure.md](../templates/mise-en-demeure.md)
 
 #### 3. Déchéance du terme (après mise en demeure restée sans effet)
 
-**Art. 19-2 loi 1965** : après mise en demeure restée infructueuse pendant plus de 30 jours, le syndic peut rendre immédiatement exigibles les provisions non encore échues.
+**Art. 19-2 loi 1965** : après mise en demeure restée infructueuse pendant plus de 30 jours, les autres provisions non encore échues, ainsi que les sommes restant dues appelées au titre des exercices précédents après approbation des comptes, deviennent immédiatement exigibles.
 
-Toutes les provisions de l'exercice deviennent exigibles (pas seulement l'impayé en cours).
+La mise en demeure précise la nature et le montant des provisions réclamées (Cass. 3e civ., avis, 12 déc. 2024, n° 24-70.007).
 
-#### 4. Injonction de payer (si < 5 000 EUR)
+#### 4. Injonction de payer (créance d'un montant déterminé, sans plafond)
+
+Art. 1405 CPC. Aucune tentative amiable préalable n'est exigée, ni à la requête ni après opposition (Cass. avis, 25 sept. 2025, n° 25-70.013).
 
 - Requête au tribunal judiciaire (pôle de proximité)
 - Procédure non contradictoire (sans audience)
@@ -43,7 +45,9 @@ Toutes les provisions de l'exercice deviennent exigibles (pas seulement l'impay�
 - Coût : frais de greffe (~40 EUR)
 - Le copropriétaire a 1 mois pour faire opposition
 
-#### 5. Assignation en paiement (si > 5 000 EUR ou opposition)
+#### 5. Assignation en paiement (ou suite de l'opposition)
+
+Si la demande n'excède pas 5 000 EUR, l'assignation est précédée d'une tentative amiable (conciliation, médiation ou procédure participative), à peine d'irrecevabilité, sauf exceptions (art. 750-1 CPC).
 
 - Assignation devant le tribunal judiciaire
 - Représentation par avocat obligatoire si > 10 000 EUR
@@ -61,14 +65,14 @@ Si le jugement est obtenu :
 
 **Principe fondamental** : les frais nécessaires au recouvrement sont à la charge du copropriétaire débiteur, et non de la copropriété.
 
-Cela inclut :
+Cela inclut, s'ils sont nécessaires et exposés à compter de la mise en demeure (art. 10-1, a) :
 - Frais de mise en demeure (LRAR)
-- Frais de relance
+- Frais de relance postérieurs à la mise en demeure (les relances antérieures ne sont pas imputables au débiteur)
 - Frais d'huissier
 - Frais de procédure (injonction, assignation)
-- Honoraires d'avocat (dans la limite de l'art. 700 CPC)
+- Honoraires d'avocat : non imputables au titre de l'art. 10-1, ils sont demandés au juge au titre de l'art. 700 CPC, qui en fixe le montant
 
-**Exception** : les frais d'action en justice engagée par le syndic au nom du syndicat (honoraires d'avocat, frais d'huissier) restent à la charge du syndicat en premier lieu, puis sont récupérés auprès du débiteur.
+**Exception** : les frais d'action en justice engagée par le syndic au nom du syndicat (honoraires d'avocat, frais d'huissier) restent à la charge du syndicat en premier lieu, puis ne sont récupérés auprès du débiteur que dans la mesure où le juge les met à sa charge.
 
 ## Hypothèque légale spéciale du syndicat (art. 19-1 loi 1965 ; art. 2402, 3° C. civ.)
 

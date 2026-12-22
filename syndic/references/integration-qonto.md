@@ -73,4 +73,4 @@ GET https://www.registre-coproprietes.gouv.fr/api/public/annuaire/coproannuaired
 - ~437 Mo, ~620 000 copropriétés, trimestriel (ANAH)
 - Licence Etalab
 
-**Déclaration/mise à jour** : https://www.registre-coproprietes.gouv.fr (authentification requise, dans les 2 mois suivant l'AG).
+**Déclaration/mise à jour** : https://www.registre-coproprietes.gouv.fr (authentification requise ; actualisation annuelle dans les 2 mois suivant l'AG approuvant les comptes, fin de mandat déclarée par le syndic sortant sous 1 mois).

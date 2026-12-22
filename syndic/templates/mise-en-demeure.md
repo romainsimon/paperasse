@@ -35,15 +35,15 @@ Malgré nos précédentes relances {{en date(s) du {{dates_relances}}}}, nous co
 
 Conformément aux dispositions de l'article 10 de la loi n65-557 du 10 juillet 1965, les charges de copropriété sont des obligations légales auxquelles chaque copropriétaire est tenu à proportion de ses tantièmes.
 
-Par la présente, **nous vous mettons en demeure de régler la somme de {{montant_total}} EUR dans un délai de 30 jours** à compter de la réception de ce courrier.
+Par la présente, **nous vous mettons en demeure de régler la somme de {{montant_total}} EUR dans un délai de 30 jours** à compter du lendemain de la première présentation de la présente lettre recommandée à votre domicile.
 
 ## Conséquences en cas de non-paiement
 
 À défaut de règlement dans le délai imparti, nous serons contraints de :
 
-1. **Rendre exigibles** l'ensemble des provisions non encore échues de l'exercice en cours, conformément à l'article 19-2 de la loi du 10 juillet 1965 (déchéance du terme)
+1. **Constater l'exigibilité immédiate** des autres provisions non encore échues et des sommes restant dues au titre des exercices précédents après approbation des comptes, conformément à l'article 19-2 de la loi du 10 juillet 1965 (déchéance du terme)
 2. **Engager une procédure judiciaire** de recouvrement (injonction de payer ou assignation devant le tribunal judiciaire)
-3. **Les frais de recouvrement** (frais d'huissier, frais de procédure, honoraires d'avocat) seront à votre charge exclusive, conformément à l'article 10-1 de la loi du 10 juillet 1965
+3. **Les frais nécessaires de recouvrement** exposés à compter de la présente mise en demeure (notamment actes de commissaire de justice) vous seront imputés, conformément à l'article 10-1 de la loi du 10 juillet 1965. Les honoraires d'avocat pourront être demandés au juge au titre de l'article 700 du code de procédure civile
 
 Nous vous rappelons que le syndicat des copropriétaires bénéficie d'une **hypothèque légale** sur votre lot, garantissant le recouvrement des charges (articles 19 et 19-1 de la loi du 10 juillet 1965).
 

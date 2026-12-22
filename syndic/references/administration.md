@@ -107,9 +107,9 @@ Contenu :
 
 ## Extranet Copropriétaires
 
-**Obligatoire depuis la loi ALUR** (art. 18, II de la loi 1965).
+**Obligatoire pour le seul syndic professionnel** (art. 18, I de la loi 1965), sauf décision contraire de l'AG à la majorité de l'art. 25. Facultatif pour un syndic non professionnel.
 
-Le syndic doit mettre à disposition un espace en ligne sécurisé donnant accès :
+Le syndic professionnel propose un espace en ligne sécurisé donnant accès :
 - Au règlement de copropriété et à l'état descriptif de division
 - Aux PV des 3 dernières AG
 - Aux contrats en cours
@@ -136,8 +136,8 @@ Le syndic doit mettre à disposition un espace en ligne sécurisé donnant accè
 ## Assurances
 
 Le syndic doit souscrire et maintenir :
-- **Assurance multirisques immeuble** (obligatoire, art. 9-1 loi 1965)
-- **Responsabilité civile du syndicat**
+- **Assurance multirisques immeuble** (recommandée ; obligatoire seulement si le règlement de copropriété l'impose)
+- **Responsabilité civile du syndicat** (obligatoire, art. 9-1 loi 1965)
 - **Responsabilité civile du syndic non professionnel** (recommandé)
 
 Vérifications annuelles :

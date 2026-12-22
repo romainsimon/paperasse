@@ -2,7 +2,7 @@
 
 ## Cadre Réglementaire
 
-**Décret n° 2005-240 du 14 mars 2005** : toute copropriété tient une comptabilité en partie double, selon un plan comptable qui lui est propre.
+**Décret n° 2005-240 du 14 mars 2005** : la copropriété tient une comptabilité en partie double, selon un plan comptable qui lui est propre. Exception (art. 41-8 et suivants loi 1965) : au plus 5 lots à usage de logements, bureaux ou commerces, ou budget prévisionnel moyen sur 3 exercices consécutifs inférieur à 15 000 €, les engagements pouvant alors être constatés en fin d'exercice.
 
 **Arrêté du 14 mars 2005, article 7** : fixe la nomenclature des comptes (texte en vigueur depuis le 31/12/2020) :
 https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000042413155

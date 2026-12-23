@@ -24,10 +24,20 @@
     "test:pennylane": "node integrations/pennylane/fetch.test.js",
     "test:syndic": "node scripts/test-syndic-plan.js"
   },
-  "dependencies": {
+  "devDependencies": {
     "marked": "^15.0.0",
     "pdf-lib": "^1.17.1",
     "puppeteer": "^24.0.0",
     "stripe": "^17.0.0"
+  },
+  "pi": {
+    "skills": [
+      "./comptable",
+      "./fiscaliste",
+      "./notaire",
+      "./controleur-fiscal",
+      "./commissaire-aux-comptes",
+      "./syndic"
+    ]
   }
 }

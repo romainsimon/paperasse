@@ -1,6 +1,6 @@
 # Installation manuelle
 
-Cette page concerne les installations sans agentskill.sh ni marketplace, par exemple pour Codex.
+Cette page concerne les installations sans agentskill.sh, marketplace ni paquet Pi, par exemple pour Codex.
 
 ## Chaque skill est autonome
 
@@ -15,10 +15,20 @@ mkdir -p ~/.codex/skills
 cp -R comptable controleur-fiscal commissaire-aux-comptes fiscaliste notaire syndic ~/.codex/skills/
 ```
 
+## Installation Pi
+
+Depuis la racine du repo Paperasse cloné :
+
+```bash
+mkdir -p ~/.pi/agent/skills
+cp -R comptable controleur-fiscal commissaire-aux-comptes fiscaliste notaire syndic ~/.pi/agent/skills/
+```
+
 ## Vérification
 
 ```bash
 ls ~/.codex/skills/comptable/data ~/.codex/skills/comptable/scripts
+ls ~/.pi/agent/skills/comptable/data ~/.pi/agent/skills/comptable/scripts
 ```
 
 Les dossiers doivent lister des fichiers (par exemple `pcg_2026.json`, `calc.js`).

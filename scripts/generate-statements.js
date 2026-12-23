@@ -4,7 +4,8 @@
  * Generateur d'etats financiers (Bilan + Compte de Resultat)
  *
  * Lit data/journal-entries.json et company.json
- * Produit : output/bilan.md, output/compte-de-resultat.md, output/balance.md
+ * Produit : output/bilan.md, output/compte-de-resultat.md, output/balance.md,
+ *           output/balance-mouvements.csv
  *
  * Usage:
  *   node scripts/generate-statements.js
@@ -669,6 +670,27 @@ function generateBalance(accounts, company, pcgNames) {
   return md;
 }
 
+/**
+ * Balance CSV : soldes d'ouverture (journal AN), mouvements de l'exercice (tous les
+ * autres journaux) et soldes de cloture, compte par compte.
+ */
+function generateBalanceMouvements(entries, pcgNames) {
+  const ouverture = computeBalances(entries.filter(e => e.journal === 'AN'));
+  const mouvements = computeBalances(entries.filter(e => e.journal !== 'AN'));
+  const montant = (n) => round2(n).toFixed(2).replace('.', ',');
+  const colonnes = (s) => [Math.max(s, 0), Math.max(-s, 0)];
+
+  const rows = ['Compte;Libelle;Solde debut debit;Solde debut credit;Mouvements debit;Mouvements credit;Solde fin debit;Solde fin credit'];
+  for (const acct of Object.keys({ ...ouverture, ...mouvements }).sort((a, b) => a.localeCompare(b))) {
+    const name = (pcgNames[acct] || acct).replace(/;/g, ',');
+    const debut = solde(ouverture, acct);
+    const { debit, credit } = mouvements[acct] || { debit: 0, credit: 0 };
+    const fin = round2(debut + round2(debit) - round2(credit));
+    rows.push([acct, name, ...[...colonnes(debut), debit, credit, ...colonnes(fin)].map(montant)].join(';'));
+  }
+  return rows.join('\n') + '\n';
+}
+
 // ---------------------------------------------------------------------------
 // Main
 // ---------------------------------------------------------------------------
@@ -715,6 +737,10 @@ function main() {
   fs.writeFileSync(path.join(outputDir, 'balance.md'), balanceMd);
   console.log('  Balance -> output/balance.md');
 
+  // Balance ouverture / mouvements / cloture
+  fs.writeFileSync(path.join(outputDir, 'balance-mouvements.csv'), generateBalanceMouvements(entries, pcgNames));
+  console.log('  Balance des mouvements -> output/balance-mouvements.csv');
+
   // Summary
   console.log('\nResume :');
   console.log('  Produits : ' + fmt(plResult.totalProduits) + ' EUR');
@@ -736,4 +762,4 @@ if (require.main === module) {
   main();
 }
 
-module.exports = { computeBalances, completerLibelles, generatePL, generateBilan, checkBilanEquilibre, generateBalance };
+module.exports = { computeBalances, completerLibelles, generatePL, generateBilan, checkBilanEquilibre, generateBalance, generateBalanceMouvements };

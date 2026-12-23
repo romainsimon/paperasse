@@ -37,6 +37,7 @@ output/                        # Fichiers générés (états financiers, FEC, PD
 ├── bilan.md
 ├── compte-de-resultat.md
 ├── balance.md
+├── balance-mouvements.csv
 ├── [SIREN]FEC[YYYYMMDD].txt
 └── pdf/
     ├── bilan.pdf

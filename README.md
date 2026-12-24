@@ -63,7 +63,7 @@ Chaque dossier de skill est autonome : il contient ses données, scripts et temp
 
 ### Option 3 : Claude Code et Claude Cowork (marketplace de plugins)
 
-Le dépôt est aussi une marketplace de plugins Claude. Le plugin `paperasse` installe les six skills d'un coup : `comptable`, `fiscaliste`, `notaire`, `controleur-fiscal`, `commissaire-aux-comptes`, `syndic`. Chaque skill ne se charge que lorsque votre question le concerne.
+Le dépôt est aussi une marketplace de plugins Claude. Le plugin `paperasse` installe les sept skills d'un coup : `comptable`, `fiscaliste`, `notaire`, `controleur-fiscal`, `commissaire-aux-comptes`, `syndic`, `avocat`. Chaque skill ne se charge que lorsque votre question le concerne.
 
 **Claude Code** (2.1.275 ou plus récent) :
 
@@ -95,7 +95,7 @@ Chaque skill existe en template [Grok Bot](https://x.ai/bot) prêt à l'emploi. 
 
 ---
 
-## Les 6 skills
+## Les 7 skills
 
 | Skill | Rôle | Ce qu'il fait |
 |-------|------|---------------|
@@ -105,6 +105,7 @@ Chaque skill existe en template [Grok Bot](https://x.ai/bot) prêt à l'emploi. 
 | **`fiscaliste`** | Fiscaliste Particuliers | Fiscalité personnelle : IR (barème, QF, décote, plafonnement), IFI, PFU vs barème, PEA, assurance-vie, LMNP (micro/réel), RSU/BSPCE/stock-options, crypto (PAMC), PER, quotient revenus exceptionnels, CEHR |
 | **`notaire`** | Notaire | Frais de notaire, plus-value immobilière, successions, donations, SCI, PACS, diagnostics, conseil patrimonial |
 | **`syndic`** | Syndic de Copropriété | Gestion d'un parc de copropriétés : AG, appels de fonds, comptabilité (décret 2005), travaux, fournisseurs, impayés, transition de syndic |
+| **`avocat`** | Avocat d'Affaires | Décisions d'associés sous seing privé. Premier document : décision de l'associé unique sur la rémunération du président de SASU, rédigée après lecture des statuts |
 
 ---
 
@@ -144,6 +145,8 @@ Chaque skill existe en template [Grok Bot](https://x.ai/bot) prêt à l'emploi. 
 > Vesting RSU 100 000 EUR cette année : puis-je utiliser le quotient pour revenus exceptionnels ?
 
 > Mon patrimoine immobilier net est de 1,4 M EUR, suis-je redevable de l'IFI ?
+
+> Rédige la décision fixant ma rémunération de président de SASU. Voici mes statuts.
 ```
 
 ---
@@ -261,7 +264,7 @@ Claude Desktop et claude.ai supportent les skills via upload :
 1. Activer la capacité : Réglages → Capabilities → activer **Code execution and file creation** (sans ça, l'upload échoue).
 2. Puis : Customize → Skills → uploader un `.zip` dont le dossier racine contient un `SKILL.md`.
 
-Chaque dossier de skill est autonome (données, scripts et templates inclus) : un zip d'un seul dossier fonctionne pour les six skills.
+Chaque dossier de skill est autonome (données, scripts et templates inclus) : un zip d'un seul dossier fonctionne pour les sept skills.
 
 ### ChatGPT
 
@@ -325,7 +328,7 @@ Le format `evals.json` est compatible avec le [framework officiel anthropics/ski
 
 ## Avertissement légal
 
-**Ces skills ne remplacent pas un expert-comptable inscrit à l'Ordre, un commissaire aux comptes certifié, ou un notaire en exercice.** Ils sont conçus comme outils d'aide à la décision et de préparation.
+**Ces skills ne remplacent pas un expert-comptable inscrit à l'Ordre, un commissaire aux comptes certifié, un notaire en exercice ou un avocat.** Ils sont conçus comme outils d'aide à la décision et de préparation.
 
 Pour les situations complexes (litiges, montages fiscaux, contrôles en cours), consultez un professionnel avec une assurance RC Pro et un numéro SIRET.
 

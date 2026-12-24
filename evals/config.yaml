@@ -52,3 +52,7 @@ skills:
       - fiscaliste/foyer.example.json
       - data/artistes-auteurs-2026.json
       - scripts/calc_artiste_auteur.py
+  avocat:
+    path: avocat
+    baseline_prompt: "Tu es un avocat d'affaires en droit français des sociétés. Aide avec cette demande."
+    tools: "Read"

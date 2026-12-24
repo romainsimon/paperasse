@@ -63,7 +63,7 @@ Les ressources communes à plusieurs skills vivent à la racine du repo : `data/
 
 La liste des copies est dans `scripts/sync-skill-copies.js` : `data/` dans comptable, controleur-fiscal et commissaire-aux-comptes ; `scripts/`, `integrations/` et `templates/` dans comptable ; `company.example.json` dans ces trois skills ; les scripts notaire dans `notaire/scripts/` ; le millésime 2025 du fiscaliste (`fiscaliste/data/revenus-2025/`) copié depuis `fiscaliste/data/`.
 
-**Chevauchement ≠ duplication** : si `notaire` et un futur `avocat` font tous les deux des modifications statutaires, c'est fidèle à la réalité (les deux professions le font). La *logique* est partagée via les symlinks, le *framing métier* diffère dans chaque `SKILL.md` (le notaire rédige un acte authentique, l'avocat un acte SSP).
+**Chevauchement ≠ duplication** : si `notaire` et `avocat` font tous les deux des modifications statutaires, c'est fidèle à la réalité (les deux professions le font). La *logique* est partagée via les symlinks, le *framing métier* diffère dans chaque `SKILL.md` (le notaire rédige un acte authentique, l'avocat un acte SSP).
 
 ## Structure d'un skill
 

@@ -5,6 +5,9 @@
 
 # Décision de l'associé unique
 
+<!-- Statuts silencieux : garder la mention suivante jusqu'à la validation. Sinon, la supprimer. -->
+**PROJET À FAIRE VALIDER PAR UN AVOCAT AVANT SIGNATURE**
+
 ## Rémunération du président
 
 **{{company.name}}**
@@ -30,8 +33,8 @@ associé unique de la société {{company.name}} (la « Société »), propriét
 - l'article {{statuts.article_remuneration}} des statuts à jour au {{statuts.date}} prévoit : « {{statuts.clause_remuneration}} » ;
 
 <!-- Statuts silencieux : ne citer aucun article des statuts. Remplacer le second tiret par « les statuts à jour au … ne
-     désignent pas l'organe compétent pour fixer la rémunération du président ; » et faire
-     valider le projet par un avocat avant signature. -->
+     désignent pas l'organe compétent pour fixer la rémunération du président ; » et garder
+     la mention en tête du projet. -->
 
 **a pris les décisions suivantes :**
 

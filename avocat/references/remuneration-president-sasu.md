@@ -4,16 +4,17 @@ Champ : décision de l'associé unique d'une SASU, président personne physique.
 
 ## Sources
 
-Date de vérification : **24 décembre 2026**, sur le texte intégral publié par Légifrance.
+Date de vérification : **24 décembre 2026**, sur le texte intégral publié par Légifrance, sauf l'ordonnance n° 2025-229, vérifiée sur un extrait officiel.
 
 | Source | Version | Ce qu'on en retient |
 |--------|---------|---------------------|
 | [Art. L. 227-1 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048535177) | Depuis le 01/01/2025 | L'associé unique exerce les pouvoirs des associés lorsque le chapitre sur les SAS prévoit une décision collective ; les règles de la SA sur le conseil d'administration ne s'appliquent pas à la SAS |
 | [Art. L. 227-5 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006227032) | Depuis le 21/09/2000 | Les conditions de direction de la société relèvent des statuts |
-| [Art. L. 227-9 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322706) | Depuis le 01/10/2025 | Pas de délégation par l'associé unique ; ses décisions sont répertoriées dans un registre |
+| [Art. L. 227-9 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322706) | Depuis le 01/10/2025 | Les statuts déterminent les décisions prises collectivement par les associés ; pas de délégation par l'associé unique ; ses décisions sont répertoriées dans un registre |
 | [Art. L. 227-10 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034584108) | Depuis le 06/05/2017 | Société à associé unique : simple mention au registre des conventions avec le dirigeant ou l'associé |
 | [Art. L. 227-11 C. com.](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000005634379/LEGISCTA000006146048/) | Depuis le 19/05/2011 | L'art. L. 227-10 ne s'applique pas aux opérations courantes conclues à des conditions normales |
 | [Art. L. 227-20-1 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051318161) | Depuis le 01/10/2025 | Les statuts peuvent prévoir la nullité des décisions qui violent leurs règles ; l'action suit alors les art. 1844-10-1 à 1844-17 C. civ. |
+| [Ordonnance n° 2025-229 du 12 mars 2025, art. 42](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051316108) | Applicable depuis le 01/10/2025, extrait officiel seulement | Supprime le 4e alinéa de l'art. L. 227-9, qui permettait à tout intéressé de demander l'annulation |
 | [Art. R. 227-1-1 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039307822) | Depuis le 04/11/2019 | Registre et procès-verbaux électroniques prévus par les statuts : signature avancée au moins, si les modalités ne sont pas précisées, et horodatage offrant toute garantie de preuve |
 | [Cass. com., 4 nov. 2014, n° 13-24.889](https://www.legifrance.gouv.fr/juri/id/JURITEXT000029741588/) | Publié au bulletin | SAS à plusieurs associés, rémunération fixée par décision collective en application des statuts : pas de contrôle au titre de l'art. L. 227-10. Par analogie seulement pour une SASU |
 
@@ -30,6 +31,8 @@ Clauses à rechercher, sous des intitulés variables :
 - « Nullité » ou « Sanction » des décisions irrégulières
 
 Lire aussi la décision de nomination : elle peut déjà fixer une rémunération ou prévoir un mandat gratuit. La nouvelle décision doit alors dire ce qu'elle remplace, sans toucher aux autres dispositions.
+
+Si les statuts visent « la collectivité des associés », l'associé unique décide seul : les statuts déterminent les décisions collectives (art. L. 227-9) et, dans ce cas, il exerce les pouvoirs des associés (art. L. 227-1).
 
 ### Statuts silencieux
 
@@ -49,7 +52,7 @@ Un bail, une prestation ou un compte courant avec le président est une conventi
 
 ## Sanction d'une décision contraire aux statuts
 
-L'ordonnance n° 2025-229 du 12 mars 2025 a abrogé, à compter du 1er octobre 2025, l'alinéa de l'art. L. 227-9 qui permettait à tout intéressé de demander l'annulation. Elle a créé l'art. L. 227-20-1 : chercher dans les statuts une clause de nullité. L'absence de clause ne rend pas la décision régulière et n'écarte pas les autres risques.
+L'ordonnance n° 2025-229 du 12 mars 2025 (art. 42) a supprimé, à compter du 1er octobre 2025, l'alinéa de l'art. L. 227-9 qui permettait à tout intéressé de demander l'annulation. Elle a créé l'art. L. 227-20-1 : chercher dans les statuts une clause de nullité. L'absence de clause ne rend pas la décision régulière et n'écarte pas les autres risques.
 
 ## Hors champ
 
@@ -60,7 +63,7 @@ L'ordonnance n° 2025-229 du 12 mars 2025 a abrogé, à compter du 1er octobre 2
 
 ## Contrôle final
 
-- [ ] Statuts à jour lus. Clause applicable : citée avec son numéro exact. Aucune clause : absence constatée, aucun article des statuts cité, projet marqué « à faire valider », mention au registre au titre de l'art. L. 227-10 prévue par prudence
+- [ ] Statuts à jour lus. Clause applicable : citée avec son numéro exact. Aucune clause : absence constatée, aucun article des statuts cité, mention « à faire valider » gardée en tête du projet, mention au registre au titre de l'art. L. 227-10 prévue par prudence
 - [ ] Un seul associé, président personne physique
 - [ ] Décision au nom de l'associé unique, signée en cette qualité
 - [ ] Montant brut, périodicité et date d'effet cohérents ; chiffres et lettres identiques

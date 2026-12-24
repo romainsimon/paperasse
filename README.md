@@ -112,8 +112,6 @@ Chaque skill existe en template [Grok Bot](https://x.ai/bot) prêt à l'emploi. 
 ## Exemples d'utilisation
 
 ```
-> Rédige la décision fixant ma rémunération de président de SASU. Voici mes statuts.
-
 > Voici mes transactions bancaires. Catégorise-les et génère les écritures.
 
 > Fais la clôture annuelle de ma société pour l'exercice 2025.
@@ -147,6 +145,8 @@ Chaque skill existe en template [Grok Bot](https://x.ai/bot) prêt à l'emploi. 
 > Vesting RSU 100 000 EUR cette année : puis-je utiliser le quotient pour revenus exceptionnels ?
 
 > Mon patrimoine immobilier net est de 1,4 M EUR, suis-je redevable de l'IFI ?
+
+> Rédige la décision fixant ma rémunération de président de SASU. Voici mes statuts.
 ```
 
 ---

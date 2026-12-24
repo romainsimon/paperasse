@@ -4,7 +4,7 @@ Champ : décision de l'associé unique d'une SASU, président personne physique.
 
 ## Sources
 
-Date de vérification : **24 décembre 2026**, sur le texte intégral publié par Légifrance, sauf l'art. L. 227-11, vérifié sur un extrait.
+Date de vérification : **24 décembre 2026**, sur le texte intégral publié par Légifrance.
 
 | Source | Version | Ce qu'on en retient |
 |--------|---------|---------------------|

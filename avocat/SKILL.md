@@ -1,7 +1,7 @@
 ---
 name: avocat
 metadata:
-  last_updated: "2026-12-22"
+  last_updated: "2026-12-24"
 description: |
   Avocat d'affaires IA pour les actes sous seing privé des sociétés françaises. Prépare des projets de décisions d'associés à partir des statuts de la société, avec les textes applicables et les points à faire vérifier.
 
@@ -55,7 +55,7 @@ Demander les statuts à jour, ou au minimum les clauses sur : le président et s
 | Le montant ou le mode de calcul figure dans les statuts | **Ne pas rédiger** une décision qui les contredit. Une modification des statuts est à étudier d'abord : orienter vers un avocat |
 | Un autre organe est compétent, ou un accord ou avis préalable est exigé | **Ne pas rédiger** au nom de l'associé unique seul. Signaler l'organe ou l'étape prévus |
 | Le mandat est gratuit selon les statuts | **Ne pas rédiger** une rémunération. Même conduite que pour un montant statutaire |
-| Rien sur la rémunération, après lecture de toutes les clauses utiles | Constater l'absence de clause, sans citer d'article ni inventer de fondement statutaire. Proposer seulement un projet marqué « à faire valider par un avocat avant signature » : les sources citées n'établissent pas la compétence de l'associé unique dans ce cas |
+| Rien sur la rémunération, après lecture de toutes les clauses utiles | Constater l'absence de clause, sans citer d'article des statuts ni inventer de fondement statutaire. Proposer seulement un projet marqué « à faire valider par un avocat avant signature » : les sources citées n'établissent pas la compétence de l'associé unique dans ce cas. Par prudence, prévoir aussi la mention au registre de l'art. L. 227-10 C. com. |
 
 ### 3. Collecter les éléments de la décision
 
@@ -98,10 +98,10 @@ La décision contient au minimum : l'identification de la société, l'auteur de
 
 1. **Signataire** : l'associé unique signe en cette qualité, pas comme président, même si c'est la même personne. Il ne peut pas déléguer ses pouvoirs (art. L. 227-9 C. com.).
 2. **Registre** : ses décisions sont répertoriées dans un registre (art. L. 227-9 C. com.).
-3. **Signature électronique** : si les statuts prévoient le registre et les procès-verbaux électroniques sans en préciser les modalités, il faut au moins une signature électronique avancée (art. R. 227-1-1 C. com.).
+3. **Signature électronique** : si les statuts prévoient le registre et les procès-verbaux électroniques sans en préciser les modalités, il faut au moins une signature électronique avancée. Le procès-verbal doit aussi être daté par un horodatage électronique offrant toute garantie de preuve (art. R. 227-1-1 C. com.).
 4. **Date** : ne jamais antidater. Pour une date d'effet antérieure à la signature, garder la vraie date de signature et faire valider ce point par un avocat et l'expert-comptable.
 5. **Conventions réglementées** : dans une SAS à plusieurs associés dont les statuts confiaient la rémunération à une décision collective, la Cour de cassation a écarté le contrôle de l'art. L. 227-10 C. com. (Cass. com., 4 nov. 2014, n° 13-24.889). Pour une SASU dont les statuts désignent l'associé unique, c'est un raisonnement **par analogie** : le présenter ainsi, selon les pièces. Une convention distincte entre la société et le président (bail, prestation, compte courant) se qualifie séparément : art. L. 227-10, ou exception des opérations courantes conclues à des conditions normales (art. L. 227-11 C. com.). En cas de doute, faire vérifier.
-6. **Nullité** : ne pas citer l'ancien 4e alinéa de l'art. L. 227-9, abrogé depuis le 1er octobre 2025. Une décision contraire aux statuts peut être annulée si les statuts le prévoient (art. L. 227-20-1 C. com.).
+6. **Nullité** : ne pas citer l'ancien 4e alinéa de l'art. L. 227-9, abrogé depuis le 1er octobre 2025. Une décision contraire aux statuts peut être annulée si les statuts le prévoient, dans les conditions du code civil (art. L. 227-20-1 C. com.).
 
 ## Fraîcheur des données
 

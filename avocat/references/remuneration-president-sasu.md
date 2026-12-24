@@ -4,17 +4,17 @@ Champ : décision de l'associé unique d'une SASU, président personne physique.
 
 ## Sources
 
-Date de vérification : **22 décembre 2026**, d'après les extraits de Légifrance. Les pages n'ont pas été lues en entier : ouvrir les liens avant de s'appuyer sur un point de détail.
+Date de vérification : **24 décembre 2026**, sur le texte intégral publié par Légifrance, sauf l'art. L. 227-11, vérifié sur un extrait.
 
 | Source | Version | Ce qu'on en retient |
 |--------|---------|---------------------|
-| [Art. L. 227-1 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047591332) | Depuis le 01/01/2025 | L'associé unique exerce les pouvoirs des associés lorsque le chapitre sur les SAS prévoit une décision collective |
+| [Art. L. 227-1 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048535177) | Depuis le 01/01/2025 | L'associé unique exerce les pouvoirs des associés lorsque le chapitre sur les SAS prévoit une décision collective ; les règles de la SA sur le conseil d'administration ne s'appliquent pas à la SAS |
 | [Art. L. 227-5 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006227032) | Depuis le 21/09/2000 | Les conditions de direction de la société relèvent des statuts |
 | [Art. L. 227-9 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322706) | Depuis le 01/10/2025 | Pas de délégation par l'associé unique ; ses décisions sont répertoriées dans un registre |
 | [Art. L. 227-10 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034584108) | Depuis le 06/05/2017 | Société à associé unique : simple mention au registre des conventions avec le dirigeant ou l'associé |
 | [Art. L. 227-11 C. com.](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000005634379/LEGISCTA000006146048/) | Depuis le 19/05/2011 | L'art. L. 227-10 ne s'applique pas aux opérations courantes conclues à des conditions normales |
-| [Art. L. 227-20-1 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051318161) | Depuis le 01/10/2025 | Les statuts peuvent prévoir la nullité des décisions qui violent leurs règles |
-| [Art. R. 227-1-1 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039307822) | Depuis le 04/11/2019 | Registre et procès-verbaux électroniques prévus par les statuts : signature avancée au moins, si les modalités ne sont pas précisées |
+| [Art. L. 227-20-1 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051318161) | Depuis le 01/10/2025 | Les statuts peuvent prévoir la nullité des décisions qui violent leurs règles ; l'action suit alors les art. 1844-10-1 à 1844-17 C. civ. |
+| [Art. R. 227-1-1 C. com.](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039307822) | Depuis le 04/11/2019 | Registre et procès-verbaux électroniques prévus par les statuts : signature avancée au moins, si les modalités ne sont pas précisées, et horodatage offrant toute garantie de preuve |
 | [Cass. com., 4 nov. 2014, n° 13-24.889](https://www.legifrance.gouv.fr/juri/id/JURITEXT000029741588/) | Publié au bulletin | SAS à plusieurs associés, rémunération fixée par décision collective en application des statuts : pas de contrôle au titre de l'art. L. 227-10. Par analogie seulement pour une SASU |
 
 ## Qui décide ?
@@ -33,11 +33,15 @@ Lire aussi la décision de nomination : elle peut déjà fixer une rémunératio
 
 ### Statuts silencieux
 
-Aucun texte cité ici ne règle expressément ce cas. L'art. L. 227-1 donne à l'associé unique les pouvoirs des associés lorsque le chapitre prévoit une décision collective, mais le chapitre ne cite pas la rémunération parmi ces décisions. Présenter la compétence de l'associé unique comme une solution **à faire valider**, pas comme une règle certaine. Écrire que les statuts sont muets ; ne citer aucun article comme fondement.
+Aucun texte cité ici ne règle expressément ce cas. L'art. L. 227-1 donne à l'associé unique les pouvoirs des associés lorsque le chapitre prévoit une décision collective, mais le chapitre ne cite pas la rémunération parmi ces décisions. Les règles de la SA sur le conseil d'administration sont écartées : elles ne comblent pas le silence des statuts. Présenter la compétence de l'associé unique comme une solution **à faire valider**, pas comme une règle certaine. Écrire que les statuts sont muets ; ne citer aucun article des statuts comme fondement.
 
 ## Conventions réglementées
 
-L'arrêt de 2014 concerne une SAS à plusieurs associés dont les statuts confiaient la fixation de la rémunération à une décision collective. Il sert d'appui par analogie quand les statuts d'une SASU désignent l'associé unique. Il ne tranche pas le cas de statuts silencieux. Citer la solution de la Cour, pas les arguments du pourvoi reproduits dans la même page.
+L'arrêt de 2014 concerne une SAS à plusieurs associés dont les statuts confiaient la fixation de la rémunération à une décision collective. Il sert d'appui par analogie quand les statuts d'une SASU désignent l'associé unique. La Cour rejette le pourvoi parce que les statuts prévoyaient une décision collective à la majorité simple.
+
+Elle ne tranche pas le cas de statuts silencieux. La cour d'appel, dont les motifs sont reproduits en annexe de l'arrêt, avait jugé que l'art. L. 227-10 avait « vocation à s'appliquer » sans disposition statutaire sur ce point. Ce n'est pas la réponse de la Cour de cassation, mais c'est une raison de prévoir, dans ce cas, la mention au registre prévue pour une société à associé unique.
+
+Bien distinguer dans cet arrêt la réponse de la Cour (« Mais attendu… »), les arguments du pourvoi et les motifs de la cour d'appel.
 
 Dans tous les cas, la décision est elle-même inscrite au registre. En cas de doute, y ajouter la mention prévue par l'art. L. 227-10 pour une société à associé unique.
 
@@ -56,7 +60,7 @@ L'ordonnance n° 2025-229 du 12 mars 2025 a abrogé, à compter du 1er octobre 2
 
 ## Contrôle final
 
-- [ ] Statuts à jour lus. Clause applicable : citée avec son numéro exact. Aucune clause : absence constatée, aucun article cité, projet marqué « à faire valider »
+- [ ] Statuts à jour lus. Clause applicable : citée avec son numéro exact. Aucune clause : absence constatée, aucun article des statuts cité, projet marqué « à faire valider », mention au registre au titre de l'art. L. 227-10 prévue par prudence
 - [ ] Un seul associé, président personne physique
 - [ ] Décision au nom de l'associé unique, signée en cette qualité
 - [ ] Montant brut, périodicité et date d'effet cohérents ; chiffres et lettres identiques

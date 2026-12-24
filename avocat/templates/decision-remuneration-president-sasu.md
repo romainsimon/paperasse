@@ -29,7 +29,7 @@ associé unique de la société {{company.name}} (la « Société »), propriét
 - {{president.civilite}} {{president.prenom}} {{president.nom}} exerce les fonctions de président de la Société depuis le {{president.date_nomination}} ;
 - l'article {{statuts.article_remuneration}} des statuts à jour au {{statuts.date}} prévoit : « {{statuts.clause_remuneration}} » ;
 
-<!-- Statuts silencieux : ne citer aucun article. Remplacer le second tiret par « les statuts à jour au … ne
+<!-- Statuts silencieux : ne citer aucun article des statuts. Remplacer le second tiret par « les statuts à jour au … ne
      désignent pas l'organe compétent pour fixer la rémunération du président ; » et faire
      valider le projet par un avocat avant signature. -->
 
@@ -66,6 +66,9 @@ Les frais engagés par le président dans l'intérêt de la Société lui sont r
 ### Troisième décision : registre
 
 La présente décision est répertoriée dans le registre des décisions de l'associé unique, conformément à l'article L. 227-9 du code de commerce.
+
+<!-- Statuts silencieux, par prudence -->
+Elle vaut également mention au registre au titre de l'article L. 227-10 du code de commerce, pour la rémunération accordée au président.
 
 ---
 

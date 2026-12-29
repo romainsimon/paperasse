@@ -35,9 +35,9 @@
 
 ### Conditions du taux réduit PME (15%)
 
-- [ ] CA HT < 10 000 000 EUR (prorata si exercice court)
+- [ ] CA HT <= 10 000 000 EUR (ramené à 12 mois si exercice court), apprécié sur l'ensemble du groupe si la société en fait partie, intégré ou non (CE, 13/03/2025, n° 481538)
 - [ ] Capital entièrement libéré
-- [ ] Capital détenu à 75%+ par des personnes physiques
+- [ ] Capital détenu à 75%+ par des personnes physiques, ou par une société qui remplit elle-même ces conditions (BOI-IS-LIQ-20-10 § 120)
 - [ ] Bénéfice imposé au taux réduit plafonné à 42 500 EUR (prorata si exercice court)
 
 ### Réintégrations courantes

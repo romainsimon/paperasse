@@ -35,7 +35,9 @@ Les charges sont déductibles si elles sont :
 > Le taux normal de l'IS est fixé à 25%.
 
 **Art. 219-I-b CGI** — Taux réduit PME
-> Pour les redevables ayant un CA < 10 M, dont le capital est entièrement libéré et détenu à 75% au moins par des personnes physiques : taux réduit de 15% dans la limite de 42 500 de bénéfice.
+> Pour les redevables ayant un CA ≤ 10 M, dont le capital est entièrement libéré et détenu de manière continue à 75% au moins par des personnes physiques, ou par une société qui respecte elle-même la condition de CA et dont le capital est détenu directement à 75% au moins par des personnes physiques : taux réduit de 15% dans la limite de 42 500 de bénéfice.
+
+Pour une société qui appartient à un groupe, intégré fiscalement ou non, le seuil de CA s'apprécie sur l'ensemble du groupe (CE, 13 mars 2025, n° 481538 ; BOI-IS-LIQ-20-10 § 120 pour la détention par une société).
 
 Pour un exercice de moins de 12 mois :
 > Le plafond de 42 500 est ajusté au prorata de la durée de l'exercice.

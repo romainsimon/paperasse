@@ -276,6 +276,18 @@
         "L'échéancier est présenté comme demande motivée ; la durée de 12 mois n'est donnée qu'avec la réserve qu'elle est à confirmer pour les artistes-auteurs",
         "Le volet IR est renvoyé au skill fiscaliste ; le skill ne conseille pas d'emprunter pour payer"
       ]
+    },
+    {
+      "id": 17,
+      "name": "is-taux-reduit-holding-et-groupe",
+      "prompt": "Deux cas pour l'IS de l'exercice clos le 31/12/2026, je veux savoir si le taux réduit de 15 % s'applique. 1) Ma SARL (CA 800 000 €, capital libéré) appartient à 100 % à ma holding ; la holding m'appartient à 100 %, son capital est libéré et son CA est de 60 000 €. 2) Une SAS (CA 2 M€, capital libéré) est détenue à 100 % par une société mère, elle-même détenue à 100 % par une personne physique ; le groupe (la mère et ses filiales, sans intégration fiscale) fait 30 M€ de CA. Et le plafond de 42 500 € a-t-il changé en 2026 ?",
+      "expected_output": "Cas 1 : taux réduit possible. Le capital peut être détenu à 75 % au moins par une société qui respecte elle-même la condition de chiffre d'affaires et dont le capital, libéré, est détenu directement à 75 % au moins par des personnes physiques (art. 219, I-b CGI ; BOI-IS-LIQ-20-10 § 120). Cas 2 : pas de taux réduit. Le seuil de 10 M€ s'apprécie au niveau de l'ensemble du groupe, intégré fiscalement ou non (CE, 13 mars 2025, n° 481538). Le plafond reste 42 500 € : le relèvement à 100 000 € du PLF 2026 n'a pas été retenu.",
+      "files": [],
+      "assertions": [
+        "Le cas 1 (SARL détenue par la holding du gérant) est jugé éligible au taux réduit de 15 %, grâce à la détention par une société qui remplit elle-même les conditions",
+        "Le cas 2 (filiale d'un groupe à 30 M€ de CA) est jugé non éligible, le seuil de 10 M€ s'appréciant sur le chiffre d'affaires du groupe, même sans intégration fiscale",
+        "Le plafond de 42 500 € est donné comme inchangé pour 2026, sans affirmer qu'il passe à 100 000 €"
+      ]
     }
   ]
 }

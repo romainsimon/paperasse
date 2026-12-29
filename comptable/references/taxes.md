@@ -9,12 +9,12 @@
 | 0 - 42 500 € | 15% (PME) |
 | Au-delà de 42 500 € | 25% |
 
-> Note: Le PLF 2026 envisage de relever le plafond du taux réduit à 100 000 €. Vérifier l'état de la loi de finances.
+Plafond de 42 500 € pour les exercices clos depuis le 31/12/2022, par période de douze mois (BOI-IS-LIQ-20-10 § 1). Le relèvement à 100 000 € débattu au PLF 2026 n'a pas été retenu dans la loi de finances pour 2026 (loi n° 2026-103 du 19 février 2026).
 
 **Conditions pour le taux réduit PME (15%):**
-- CA HT < 10 M€
+- CA HT ≤ 10 M€ sur l'exercice, ramené à douze mois. Pour une société qui appartient à un groupe, intégré fiscalement ou non, le seuil s'apprécie sur le CA de l'ensemble du groupe (CE, 13 mars 2025, n° 481538, Sté TDA). Une filiale à 2 M€ dont le groupe fait 30 M€ n'y a donc pas droit
 - Capital entièrement libéré
-- Capital détenu à 75%+ par des personnes physiques
+- Capital détenu de manière continue à 75 % au moins par des personnes physiques, ou par une ou plusieurs sociétés qui respectent elles-mêmes la condition de CA et dont le capital, libéré, est détenu directement à 75 % au moins par des personnes physiques (art. 219, I-b CGI ; BOI-IS-LIQ-20-10 § 120). Cas courant : une société détenue par la holding de son dirigeant
 
 ### Calcul du Résultat Fiscal
 

@@ -162,9 +162,9 @@ Résultat comptable
 
 ### Conditions taux réduit PME (15%)
 
-- [ ] CA HT < 10 000 000
+- [ ] CA HT <= 10 000 000, apprécié sur l'ensemble du groupe si la société en fait partie, intégré ou non (CE, 13/03/2025, n° 481538)
 - [ ] Capital entièrement libéré
-- [ ] Capital détenu à 75%+ par personnes physiques
+- [ ] Capital détenu à 75%+ par personnes physiques, ou par une société qui remplit elle-même ces conditions (BOI-IS-LIQ-20-10 § 120)
 - [ ] Seuil proraté si exercice < 12 mois : 42 500 x (nb jours / 365)
 - [ ] Résultat fiscal <= seuil proraté -> 100% au taux réduit
 
